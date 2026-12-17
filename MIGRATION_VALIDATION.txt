@@ -1,0 +1,30 @@
+RAPID Website — Combined project static QA
+
+NEW MAIN WEBSITE: RAPID Website(4).zip
+OLD INTERNAL PAGES: RAPID_Updated_Full_Website nav (1).zip
+
+Pages migrated:
+- Policy Brief archive and detail
+- Working Paper archive and detail
+- RAPID DISPATCH monthly newsletter and PDF archive
+- RAPID Spotlight video archive
+- RAPID Team directory, search/filter, individual profiles
+- RAPID Projects and all-publications/reports/authors supporting pages
+
+Integration changes:
+- Current new navbar is shared across migrated internal pages.
+- New website English labels and styling preserved.
+- Homepage publication links connect to migrated detail routes.
+- Missing homepage working paper preview paths repaired.
+- Missing newsletter cover and old SITE_DATA image paths repaired.
+
+Static validation:
+- 305 local HTML links/assets checked: 0 missing.
+- 153 JS image references and 16 newsletter PDF references checked: 0 missing.
+- 34 JavaScript syntax checks: 0 errors.
+- Old team data: 42 members (8 leadership, 15 fellows, 14 research, 5 operations).
+- Old archive data: 46 Policy Briefs, 7 Working Papers.
+
+Limitation: Live Chromium browser test could not be completed due to managed URLBlocklist policy, which blocks local URLs in the evaluation environment. Static paths and scripts were validated.
+
+Run using Live Server, e.g. http://127.0.0.1:5500/index.html.

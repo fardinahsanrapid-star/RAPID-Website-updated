@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <base href="../">
+  <link rel="stylesheet" href="./css/tailwind.css">
+<link rel="stylesheet" href="./css/rapid-new-site-bridge.css">
+<link rel="stylesheet" href="./css/rapid-publication-cover.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<link rel="stylesheet" href="./css/projects.css">
+<link rel="stylesheet" href="./css/newsletter.css">
+<title>Working Papers | RAPID</title><style>
+        /* =====================================
+       RAPID POLICY BRIEF FILTER
+       Full-width alignment with cards
+    ===================================== */
+
+        .rapid-policy-filters {
+            width: 100%;
+            max-width: none;
+            margin: 0 0 24px;
+
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1fr) 140px 215px 165px;
+
+            gap: 10px;
+            padding: 10px;
+
+            background: #ffffff;
+            border-radius: 15px;
+
+            box-shadow:
+                0 8px 26px rgba(28, 54, 95, 0.05);
+
+            align-items: center;
+        }
+
+        .rapid-policy-control {
+            width: 100%;
+            min-width: 0;
+            height: 43px;
+
+            border: 1px solid #dfe7f0;
+            border-radius: 9px;
+
+            background: #fbfcff;
+
+            padding: 0 13px;
+
+            color: #233e66;
+            font-size: 13px;
+
+            outline: none;
+            transition:
+                border-color 0.2s ease,
+                box-shadow 0.2s ease;
+        }
+
+        .rapid-policy-control:focus {
+            border-color: #20409a;
+            box-shadow:
+                0 0 0 2px rgba(32, 64, 154, 0.08);
+        }
+
+        .rapid-policy-search {
+            position: relative;
+            width: 100%;
+            min-width: 0;
+        }
+
+        .rapid-policy-search input {
+            padding-left: 42px;
+        }
+
+        .rapid-policy-search-icon {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            color: #74849a;
+            pointer-events: none;
+        }
+
+        /* Tablet */
+
+        @media (max-width: 900px) {
+
+            .rapid-policy-filters {
+                grid-template-columns:
+                    repeat(3, minmax(0, 1fr));
+            }
+
+            .rapid-policy-search {
+                grid-column: 1 / -1;
+            }
+        }
+
+        /* Mobile */
+
+        @media (max-width: 600px) {
+
+            .rapid-policy-filters {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+
+                gap: 8px;
+                padding: 9px;
+            }
+
+            .rapid-policy-search {
+                grid-column: 1 / -1;
+            }
+
+            .rapid-policy-control {
+                font-size: 12px;
+            }
+
+            .rapid-policy-author {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 380px) {
+
+            .rapid-policy-filters {
+                grid-template-columns: 1fr;
+            }
+
+            .rapid-policy-search,
+            .rapid-policy-author {
+                grid-column: auto;
+            }
+        }
+    </style>
+</head>
+<body data-page="working">
+<div id="navbar-root"></div>
+<div class="" id="working-papers-preview"><main class="min-h-[calc(100vh-60px)] bg-[#f8fafc] pb-24">
+<section class="rapid-publication-cover rapid-publication-cover--working">
+    <div class="rapid-publication-cover__art" aria-hidden="true">
+        <img src="./assets/images/img-07.webp" alt="" width="900" height="517" fetchpriority="high">
+    </div>
+    <div class="rapid-publication-cover__inner">
+        <h1>Working Paper</h1>
+    </div>
+</section>
+<section class="mx-auto max-w-[1200px] px-5 pt-9">
+<div class="rapid-policy-filters">
+  <div class="rapid-policy-search">
+    <label class="sr-only" for="working-paper-search">Search working papers</label>
+    <svg aria-hidden="true" class="rapid-policy-search-icon" fill="none" height="17" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="17"><circle cx="10.8" cy="10.8" r="7"></circle><path d="m16 16 5 5"></path></svg>
+    <input class="rapid-policy-control" id="working-paper-search" placeholder="Search title or topic..." type="search">
+  </div>
+  <div>
+    <label class="sr-only" for="working-paper-year">Filter working papers by year</label>
+    <select class="rapid-policy-control" id="working-paper-year"><option value="all">All years</option></select>
+  </div>
+  <div class="rapid-policy-author">
+    <label class="sr-only" for="working-paper-author">Filter working papers by author</label>
+    <select class="rapid-policy-control" id="working-paper-author"><option value="all">All RAPID Team authors</option></select>
+  </div>
+  <div>
+    <label class="sr-only" for="working-paper-sort">Sort working papers</label>
+    <select class="rapid-policy-control" id="working-paper-sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select>
+  </div>
+</div>
+<div class="mb-5 flex flex-wrap items-center justify-between gap-2 text-[13px] text-[#69778a]"><span aria-live="polite" id="working-paper-count" role="status">Loading working papers…</span><a class="font-semibold text-[#20409A] hover:underline" href="https://www.rapidbd.org/category/publications/" rel="noopener noreferrer" target="_blank">Original RAPID archive ↗</a></div>
+<div aria-label="All working papers" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3" id="working-paper-archive-grid"></div>
+<p class="hidden rounded-xl bg-white px-6 py-16 text-center text-[15px] text-[#64748b]" id="working-paper-empty">No working papers match this search.</p>
+<div class="mt-11 text-center"><button id="working-paper-more" type="button" class="hidden rounded-full border border-[#20409A] px-8 py-3 text-[14px] font-semibold text-[#20409A] transition-colors hover:bg-[#20409A] hover:text-white">Load More Working Papers</button></div>
+</section>
+</main></div>
+<script defer src="./js/data.js"></script>
+<script defer src="./js/navbar.js"></script>
+<script defer src="./js/archives.js"></script>
+<script defer src="./js/working-paper-details-data.js"></script>
+<script defer src="./js/team-data.js"></script><script defer src="./js/author-directory.js"></script>
+<script defer src="./js/working-archive.js"></script>
+<script defer src="./js/app.js"></script>
+
+  <!-- RAPID institutional footer: mounted automatically on every page -->
+  <script src="./footer.js" defer></script>
+<script defer src="./js/rapid-archive-gap.js"></script>
+</body></html>

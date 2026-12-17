@@ -1,0 +1,12 @@
+RAPID WEBSITE — PROFILE + ARCHIVE UPDATES (2026-11-26)
+
+1. Homepage: index.html — RAPID Profile mobile links updated; Publications directly links to archive.
+2. Shared navbar: navbar.html — At a Glance > Our Team > Policies > Contact Us.
+3. Publications: title opens publications/index.html; separate chevron retains category dropdown. "All Publications" is removed only from the dropdown.
+4. Policies: policies/index.html — all 13 policy descriptions originally visible at rapidbd.org/policies/, plus bullet points, on one page. Links to separate full PDF policies intentionally omitted per requested design.
+5. Contact Us: contact/index.html — office details + Google Maps interactive embed using the official address. Search pin should be verified against the exact building.
+6. Policy Briefs & Working Papers: js/rapid-archive-gap.js calculates the actual white gap between fixed header and banner and corrects only that gap; the original cover artwork and search/filter/cards are untouched.
+7. Previous At a Glance page & thematic image assets unchanged. Monthly Newsletter and all other files unchanged.
+
+VS Code: open the RAPID Website folder, launch Live Server on index.html, then Ctrl+Shift+R.
+A public internet connection is necessary to display embedded Google Maps.

@@ -1,0 +1,45 @@
+/* RAPID author pages — restrained white/navy, matches approved publication aesthetic. */
+:root{--author-navy:#09264d;--author-blue:#164c9e;--author-soft:#e6eef8;--author-border:#dce5f1}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#fafcff;color:#162942;font-family:Inter,Arial,sans-serif}
+.author-site-shell{max-width:1240px;margin:auto;padding:25px 24px 90px}
+.author-breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:13px;color:#5f718a;margin-bottom:32px}
+.author-breadcrumb a{color:#365477;text-decoration:none}
+.author-breadcrumb a:hover{text-decoration:underline}
+.author-heading{display:flex;align-items:end;justify-content:space-between;gap:22px;border-bottom:1px solid var(--author-border);padding:0 0 24px}
+.author-eyebrow{display:inline-block;color:var(--author-blue);font-size:11px;letter-spacing:.15em;font-weight:800;margin-bottom:9px}
+.author-heading h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(30px,4vw,45px);line-height:1.16;color:var(--author-navy);margin:0 0 9px}
+.author-heading p{color:#566d85;font-size:14px;line-height:1.5;margin:0}
+.author-team-link{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid var(--author-blue);border-radius:7px;padding:12px 16px;color:var(--author-blue);font-weight:700;font-size:13px;text-decoration:none;background:white}
+.author-team-link:hover{background:#f0f6ff}
+.author-stats{font-size:13px;color:#567192;padding:20px 0 11px}
+.author-section{margin-top:25px}
+.author-section-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:15px}
+.author-section h2{border-left:5px solid var(--author-blue);padding-left:15px;margin:0;color:var(--author-navy);font-size:24px;font-weight:800}
+.author-section-head a{color:var(--author-blue);font-size:13px;font-weight:700;text-decoration:none}
+.author-section-head a:hover{text-decoration:underline}
+.author-publications-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.author-paper-card{background:#fff;border:1px solid var(--author-border);border-radius:11px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s ease,transform .2s ease}
+.author-paper-card:hover{box-shadow:0 12px 25px rgba(11,43,92,.08);transform:translateY(-2px)}
+.author-paper-cover{display:block;aspect-ratio:650/380;background:#f2f5f9;overflow:hidden}
+.author-paper-cover img{display:block;width:100%;height:100%;object-fit:cover}
+.author-paper-content{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.author-paper-meta{margin:0 0 10px;text-transform:uppercase;letter-spacing:.07em;color:#6880a4;font-size:11px;font-weight:700}
+.author-paper-meta span{margin:0 3px}
+.author-paper-content h3{font-size:16px;line-height:1.45;color:var(--author-navy);margin:0 0 22px}
+.author-paper-content h3 a{color:inherit;text-decoration:none}
+.author-paper-content h3 a:hover{text-decoration:underline;color:var(--author-blue)}
+.author-paper-open{margin-top:auto;color:var(--author-blue);font-size:13px;font-weight:700;text-decoration:none}
+.author-paper-open:hover{text-decoration:underline}
+.author-directory-intro{font-size:14px;color:#607187}
+.author-directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:15px}
+.author-directory-name{display:flex;flex-direction:column;gap:7px;justify-content:space-between;background:#fff;border:1px solid var(--author-border);padding:14px 16px;border-radius:9px;text-decoration:none;color:var(--author-navy);font-weight:700;font-size:14px}
+.author-directory-name small{color:var(--author-blue);font-size:12px;font-weight:500}
+.author-directory-name:hover{background:#f2f7ff}
+.author-no-results{border:1px solid var(--author-border);background:white;border-radius:10px;padding:25px;color:#5e6d7f;margin-top:18px}
+.author-return-links{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:44px}
+.author-return-links a{color:var(--author-blue);text-decoration:none;font-size:13px;font-weight:700}
+.author-return-links a:hover{text-decoration:underline}
+[hidden]{display:none!important}
+@media(max-width:850px){.author-publications-grid,.author-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:610px){.author-site-shell{padding:20px 16px 60px}.author-heading{align-items:start;flex-direction:column}.author-publications-grid,.author-directory-grid{grid-template-columns:minmax(0,1fr)}.author-section h2{font-size:22px}}

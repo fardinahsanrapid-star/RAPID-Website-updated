@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="../">
+  <link rel="stylesheet" href="./css/tailwind.css">
+<link rel="stylesheet" href="./css/rapid-new-site-bridge.css">
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Author Publications | RAPID</title>
+  <meta name="description" content="Policy briefs and working papers by RAPID publication authors.">
+    <link rel="stylesheet" href="./css/author-publications.css">
+</head>
+<body data-page="author">
+  <div id="navbar-root"></div>
+  <main class="author-site-shell">
+    <nav class="author-breadcrumb" aria-label="Breadcrumb">
+      <a href="./index.html">Home</a><span aria-hidden="true">›</span>
+      <a href="./policy-briefs/index.html">Publications</a><span aria-hidden="true">›</span>
+      <span id="author-breadcrumb-title" aria-current="page">Author</span>
+    </nav>
+    <header class="author-heading">
+      <div>
+        <span class="author-eyebrow">RAPID PUBLICATIONS</span>
+        <h1 id="author-heading-name">Author Publications</h1>
+        <p id="author-heading-description">Browse research published by this author.</p>
+      </div>
+      <a id="author-team-link" class="author-team-link" href="./our-team/index.html" hidden>View Team Profile <span aria-hidden="true">↗</span></a>
+    </header>
+    <div class="author-stats" id="author-stats" role="status" aria-live="polite"></div>
+    <section class="author-section" id="author-policy-section" hidden>
+      <div class="author-section-head"><h2>Policy Briefs</h2><a href="./policy-briefs/index.html">All Policy Briefs →</a></div>
+      <div class="author-publications-grid" id="author-policy-grid"></div>
+    </section>
+    <section class="author-section" id="author-working-section" hidden>
+      <div class="author-section-head"><h2>Working Papers</h2><a href="./working-papers/index.html">All Working Papers →</a></div>
+      <div class="author-publications-grid" id="author-working-grid"></div>
+    </section>
+    <section class="author-section" id="author-directory-section" hidden>
+      <h2>RAPID Team Authors</h2>
+      <p class="author-directory-intro">Only members listed in the RAPID Team directory appear here. External coauthors remain credited in individual papers.</p>
+      <div class="author-directory-grid" id="author-directory-grid"></div>
+    </section>
+    <p id="author-no-results" class="author-no-results" hidden>No publications are currently listed under this author name in the website archive.</p>
+    <div class="author-return-links"><a href="./policy-briefs/index.html">← Policy Briefs</a><a href="./working-papers/index.html">Working Papers →</a></div>
+  </main>
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/navbar.js"></script>
+  <script defer src="./js/team-data.js"></script>
+  <script defer src="./js/policy-archive-data.js"></script>
+  <script defer src="./js/policy-brief-details-data.js"></script>
+  <script defer src="./js/working-paper-details-data.js"></script>
+  <script defer src="./js/author-directory.js"></script>
+  <script defer src="./js/author-publications.js"></script>
+  <script defer src="./js/app.js"></script>
+
+  <!-- RAPID institutional footer: mounted automatically on every page -->
+  <script src="./footer.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="../">
+  <link rel="stylesheet" href="./css/tailwind.css">
+<link rel="stylesheet" href="./css/rapid-new-site-bridge.css">
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read the professional profile of a RAPID team member.">
+  <title>Team Member Profile | RAPID</title>
+    <link rel="stylesheet" href="./css/team-profile.css?v=20261217-responsive">
+</head>
+<body data-page="team-profile">
+  <div id="navbar-root"></div>
+
+  <main id="rapid-member-profile" class="rapid-profile-shell">
+    <nav class="rapid-profile-breadcrumb" aria-label="Breadcrumb">
+      <a href="./index.html" aria-label="RAPID Home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"></path></svg>
+      </a>
+      <span aria-hidden="true">›</span>
+      <a href="./index.html">RAPID Profile</a>
+      <span aria-hidden="true">›</span>
+      <a href="./our-team/index.html">Our Team</a>
+      <span aria-hidden="true">›</span>
+      <span id="profile-breadcrumb-name" aria-current="page">Member Profile</span>
+    </nav>
+
+    <section id="profile-not-found" class="rapid-profile-not-found" hidden>
+      <h1>Team member not found</h1>
+      <p>We could not find that person in the current RAPID team directory.</p>
+      <a href="./our-team/index.html" class="rapid-profile-button is-primary">Back to RAPID Team</a>
+    </section>
+
+    <article id="profile-article" hidden>
+      <section class="rapid-profile-hero" aria-labelledby="profile-name">
+        <div class="rapid-profile-photo-panel">
+          <img id="profile-photo" class="rapid-profile-photo" src="" alt="" decoding="async">
+        </div>
+
+        <div class="rapid-profile-overview">
+          <h1 id="profile-name"></h1>
+          <p id="profile-role" class="rapid-profile-role"></p>
+          <p id="profile-affiliation" class="rapid-profile-affiliation" hidden></p>
+          <div id="profile-biography" class="rapid-profile-biography" aria-label="Short biography"></div>
+          <button type="button" id="profile-read-more" class="rapid-profile-read-more" aria-expanded="false" hidden>Read more <span aria-hidden="true">›</span></button>
+          <div id="profile-actions" class="rapid-profile-actions"></div>
+        </div>
+      </section>
+
+      <section class="rapid-profile-records" aria-label="Member information">
+        <div id="profile-tabs" class="rapid-profile-tabs" role="tablist" aria-label="Profile information sections"></div>
+        <div id="profile-tab-panel" class="rapid-profile-panel" role="tabpanel" tabindex="0"></div>
+      </section>
+
+      <div class="rapid-profile-footer">
+        <a href="./our-team/index.html">← Back to RAPID Team</a>
+      </div>
+    </article>
+  </main>
+
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/navbar.js"></script>
+  <script defer src="./js/team-data.js"></script>
+  <script defer src="./js/team-profile-data.js"></script>
+  <script defer src="./js/team-profile.js?v=20261217-no-official"></script>
+  <script defer src="./js/app.js"></script>
+
+  <!-- RAPID institutional footer: mounted automatically on every page -->
+  <script src="./footer.js" defer></script>
+</body>
+</html>

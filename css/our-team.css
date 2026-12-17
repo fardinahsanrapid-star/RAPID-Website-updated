@@ -1,0 +1,607 @@
+/* ==========================================
+   RAPID TEAM — FULL UPDATED CSS
+   4 COLUMN GRID
+   RAPID BLUE HEADING / SEARCH
+   POLICY BRIEFS STYLE HOVER
+   30PX HORIZONTAL SPACING
+========================================== */
+
+body[data-page="team"] {
+    background: #ffffff !important;
+}
+
+#rapid-team-page {
+    --team-teal: #07878e;
+    --team-teal-dark: #00636a;
+    --team-ink: #103149;
+    --team-muted: #647d8d;
+    --team-gold: #e8b238;
+
+    /* RAPID BRAND COLORS */
+    --rapid-blue: #234a9e;
+    --rapid-blue-dark: #183a82;
+    --rapid-blue-light: #edf3ff;
+    --rapid-blue-line: #cfddf3;
+
+    width: min(980px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 22px 0 55px;
+
+    background: #ffffff;
+    color: var(--team-ink);
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+#rapid-team-page *,
+#rapid-team-page *::before,
+#rapid-team-page *::after {
+    box-sizing: border-box;
+}
+
+#rapid-team-page button,
+#rapid-team-page input,
+#rapid-team-page a {
+    font: inherit;
+}
+
+/* ==========================================
+   RAPID TEAM HEADING
+========================================== */
+
+#rapid-team-page .team-page__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 17px;
+}
+
+#rapid-team-page .team-page__title {
+    margin: 0;
+
+    color: var(--rapid-blue-dark);
+    font-size: clamp(35px, 3vw, 42px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+}
+
+#rapid-team-page .title-dark {
+    color: var(--rapid-blue-dark);
+}
+
+#rapid-team-page .title-teal {
+    color: var(--rapid-blue);
+    margin-left: 5px;
+}
+
+/* ==========================================
+   SEARCH
+========================================== */
+
+#rapid-team-page .team-page__controls {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+
+
+
+
+
+
+
+/* ==========================================
+   SEARCH BAR
+========================================== */
+
+#rapid-team-page .team-search-wrap {
+    position: relative;
+    display: block;
+
+    width: min(245px, 100%);
+    flex-shrink: 0;
+}
+
+#rapid-team-page .team-search-wrap svg {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+
+    width: 17px;
+    height: 17px;
+
+    transform: translateY(-50%);
+    pointer-events: none;
+
+    color: #6787bf;
+}
+
+#rapid-team-page .team-search {
+    display: block;
+
+    width: 100%;
+    height: 41px;
+
+    padding: 9px 12px 9px 41px;
+
+    border: 1px solid var(--rapid-blue-line);
+    border-radius: 999px;
+
+    outline: none;
+
+    background: #ffffff;
+    color: var(--rapid-blue-dark);
+    font-size: 12px;
+
+    transition:
+        border-color 220ms ease,
+        box-shadow 220ms ease;
+}
+
+#rapid-team-page .team-search::placeholder {
+    color: #7992be;
+}
+
+#rapid-team-page .team-search:focus {
+    border-color: var(--rapid-blue);
+
+    box-shadow:
+        0 0 0 3px rgba(35, 74, 158, 0.12);
+}
+
+/* ==========================================
+   4 COLUMN GRID
+   30PX HORIZONTAL SPACING
+========================================== */
+
+#rapid-team-page .team-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    row-gap: 16px;
+    column-gap: 30px;
+
+    overflow: visible;
+}
+
+/* ==========================================
+   MEMBER CARD
+   POLICY BRIEFS STYLE ANIMATION
+========================================== */
+
+#rapid-team-page .team-card {
+    position: relative;
+    z-index: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    height: 294px;
+
+    overflow: hidden;
+
+    border: none !important;
+    outline: none !important;
+    border-radius: 14px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 5px 20px rgba(22, 53, 68, 0.055);
+
+    transform: scale(1);
+    transform-origin: center center;
+
+    filter: none !important;
+
+    transition:
+        transform 560ms ease-in-out,
+        box-shadow 560ms ease-in-out;
+}
+
+/* ==========================================
+   POLICY BRIEFS HOVER
+   NO HOVER BORDER
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+    #rapid-team-page .team-card:hover {
+        position: relative;
+        z-index: 20;
+
+        transform: scale(1.04);
+
+        box-shadow:
+            0 18px 40px rgba(22, 53, 68, 0.16);
+
+        border: none !important;
+        outline: none !important;
+    }
+}
+
+/* PREVENT STUCK HOVER AFTER CLICK */
+
+#rapid-team-page .team-card:focus-within:not(:hover) {
+    z-index: 0;
+    transform: scale(1);
+}
+
+/* ==========================================
+   MEMBER PHOTO
+========================================== */
+
+#rapid-team-page .team-card__media {
+    padding: 8px 8px 0;
+}
+
+#rapid-team-page .team-card__image-shell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 185px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+/* FULL PHOTO WITHOUT CROPPING */
+
+#rapid-team-page .team-card__image,
+#rapid-team-page .team-card:hover .team-card__image {
+    display: block;
+
+    width: auto !important;
+    max-width: 100% !important;
+    height: 100% !important;
+
+    object-fit: contain !important;
+    object-position: center center;
+
+    filter: none !important;
+    opacity: 1 !important;
+
+    transition: none !important;
+
+    image-rendering: auto;
+}
+
+/* ==========================================
+   MEMBER NAME AND DESIGNATION
+========================================== */
+
+#rapid-team-page .team-card__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+
+    min-height: 0;
+
+    padding: 7px 10px 8px;
+}
+
+#rapid-team-page .team-card__name {
+    margin: 0;
+
+    color: #102f49;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+
+    overflow-wrap: anywhere;
+}
+
+#rapid-team-page .team-card__role {
+    margin: 3px 0 0;
+
+    color: var(--team-muted);
+    font-size: 10px;
+    line-height: 1.28;
+}
+
+/* GOLD UNDERLINE */
+
+#rapid-team-page .team-card__rule {
+    display: block;
+
+    width: 35px;
+    height: 2px;
+    flex-shrink: 0;
+
+    margin: 6px 0 0;
+    border-radius: 2px;
+
+    background: var(--team-gold);
+}
+
+/* ==========================================
+   SOCIAL ICON SECTION
+========================================== */
+
+#rapid-team-page .team-card__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+    margin-top: auto;
+
+    padding-top: 7px;
+
+    border-top: 1px solid #e8eff2;
+}
+
+#rapid-team-page .team-card__links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 6px;
+}
+
+/* EMAIL / LINKEDIN / PROFILE */
+
+#rapid-team-page .team-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 27px;
+    height: 27px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #e9f7f7;
+    color: #00828a;
+
+    text-decoration: none;
+
+    transition:
+        background-color 230ms ease,
+        color 230ms ease;
+}
+
+#rapid-team-page .team-icon svg {
+    width: 14px;
+    height: 14px;
+}
+
+#rapid-team-page a.team-icon:hover {
+    background: #007d84;
+    color: #ffffff;
+}
+
+/* UNAVAILABLE LINK */
+
+#rapid-team-page .team-icon.is-disabled {
+    background: #f1f5f6;
+    color: #afc3c9;
+
+    pointer-events: none;
+}
+
+/* ==========================================
+   PROFILE ARROW
+========================================== */
+
+#rapid-team-page .team-card__arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 30px;
+    height: 30px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #07878e;
+    color: #ffffff;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 3px 9px rgba(0, 125, 132, 0.14);
+
+    transition:
+        background-color 250ms ease,
+        box-shadow 250ms ease;
+}
+
+#rapid-team-page .team-card__arrow svg {
+    width: 15px;
+    height: 15px;
+}
+
+#rapid-team-page .team-card:hover a.team-card__arrow {
+    background: #00616b;
+
+    box-shadow:
+        0 5px 13px rgba(0, 89, 99, 0.20);
+}
+
+/* DISABLED PROFILE ARROW */
+
+#rapid-team-page .team-card__arrow.is-disabled {
+    opacity: 0.4;
+    box-shadow: none;
+    pointer-events: none;
+}
+
+/* ==========================================
+   EMPTY SEARCH STATE
+========================================== */
+
+#rapid-team-page .team-empty {
+    margin-top: 20px;
+    padding: 35px 15px;
+
+    text-align: center;
+
+    border: 1px dashed #d2e1e5;
+    border-radius: 12px;
+
+    color: var(--team-muted);
+}
+
+#rapid-team-page .team-empty[hidden] {
+    display: none;
+}
+
+/* ==========================================
+   KEYBOARD FOCUS
+========================================== */
+
+#rapid-team-page a:focus-visible,
+#rapid-team-page button:focus-visible {
+    outline: 2px solid #007d84;
+    outline-offset: 3px;
+}
+
+
+#rapid-team-page .team-search:focus-visible {
+    outline: 2px solid var(--rapid-blue);
+    outline-offset: 2px;
+}
+
+/* ==========================================
+   RESPONSIVE LAPTOP
+   3 COLUMNS
+========================================== */
+
+@media (max-width: 1060px) {
+
+    #rapid-team-page {
+        width: min(740px,
+                calc(100% - 30px));
+    }
+
+    #rapid-team-page .team-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+    #rapid-team-page .team-search-wrap {
+        width: min(300px, 100%);
+    }
+}
+
+/* ==========================================
+   RESPONSIVE TABLET
+   2 COLUMNS
+========================================== */
+
+@media (max-width: 800px) {
+
+    #rapid-team-page {
+        width: min(510px,
+                calc(100% - 30px));
+    }
+
+    #rapid-team-page .team-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    #rapid-team-page .team-card {
+        height: 304px;
+    }
+
+    #rapid-team-page .team-card__image-shell {
+        height: 182px;
+    }
+}
+
+/* ==========================================
+   MOBILE
+   1 COLUMN
+========================================== */
+
+@media (max-width: 550px) {
+
+    #rapid-team-page {
+        width: min(290px,
+                calc(100% - 26px));
+
+        padding: 20px 0 48px;
+    }
+
+    #rapid-team-page .team-page__top {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    #rapid-team-page .team-page__title {
+        font-size: 33px;
+    }
+
+
+    #rapid-team-page .team-search-wrap {
+        width: 100%;
+    }
+
+    #rapid-team-page .team-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    #rapid-team-page .team-card {
+        height: 313px;
+    }
+
+    #rapid-team-page .team-card__image-shell {
+        height: 205px;
+    }
+
+    #rapid-team-page .team-card__name {
+        font-size: 14px;
+    }
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #rapid-team-page *,
+    #rapid-team-page *::before,
+    #rapid-team-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    #rapid-team-page .team-card:hover {
+        transform: none !important;
+    }
+}
+/* Individual profile navigation: retain all existing card styles/hover/spacing. */
+#rapid-team-page .team-card { cursor: pointer; }
+#rapid-team-page .team-card__portrait-link {
+  width: 100%; height: 100%; display: flex; align-items: center;
+  justify-content: center; text-decoration: none;
+}
+#rapid-team-page .team-card__name-link { color: inherit; text-decoration: none; }
+#rapid-team-page .team-card__name-link:hover { color: #20409a; text-decoration: underline; }
+#rapid-team-page .team-card__portrait-link:focus-visible,
+#rapid-team-page .team-card__name-link:focus-visible { outline: 2px solid #20409a; outline-offset: 2px; }

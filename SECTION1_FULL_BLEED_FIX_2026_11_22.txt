@@ -1,0 +1,3 @@
+RAPID Section 1 image correction (22 November 2026)
+
+All five added event photos now use the same full-width object-fit: cover behavior as the original four slides. The special contain/backdrop/blue side-fill markup is removed. The existing navy headline panel stays BELOW the photo. Total slides: 9. Existing Latest News additions and detail pages remain unchanged. Because the viewport height is fixed to show the panel without scrolling, cover intentionally crops a small or substantial portion of photos with mismatched aspect ratios; that is physically necessary to avoid side bars while filling the frame.

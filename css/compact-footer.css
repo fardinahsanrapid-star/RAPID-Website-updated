@@ -1,0 +1,143 @@
+/* RAPID COMPACT FOOTER — DESIGN UNCHANGED */
+
+#rapid-site-footer {
+    font-size: 13px !important;
+}
+
+
+/* Footer overall spacing */
+
+#rapid-site-footer .rf-wrap {
+    padding: 20px clamp(20px, 3.5vw, 58px) 12px !important;
+}
+
+
+/* White RAPID logo */
+
+#rapid-site-footer .rf-logo {
+    width: min(100%, 216px) !important;
+    height: auto !important;
+}
+
+
+/* Thin teal line */
+
+#rapid-site-footer .rf-brand-title-rule {
+    height: 1px !important;
+    margin: 10px 0 8px !important;
+}
+
+
+/* Stay Updated */
+
+#rapid-site-footer .rf-stay {
+    font-size: 22px !important;
+    margin-bottom: 9px !important;
+}
+
+#rapid-site-footer .rf-signup {
+    gap: 6px !important;
+}
+
+
+/* Email box */
+
+#rapid-site-footer .rf-email-box {
+    height: 35px !important;
+    padding: 0 10px !important;
+}
+
+#rapid-site-footer .rf-email-box input {
+    font-size: 12px !important;
+}
+
+
+/* Subscribe button */
+
+#rapid-site-footer .rf-subscribe {
+    height: 35px !important;
+    font-size: 16px !important;
+    gap: 8px !important;
+}
+
+
+/* Social icons */
+
+#rapid-site-footer .rf-social {
+    gap: 8px !important;
+    margin-top: 12px !important;
+}
+
+#rapid-site-footer .rf-social a,
+#rapid-site-footer .rf-social-inactive {
+    width: 31px !important;
+    height: 31px !important;
+}
+
+
+/* About, Research, Publications, Contact */
+
+#rapid-site-footer .rf-heading {
+    font-size: 24px !important;
+    margin-top: 3px !important;
+}
+
+#rapid-site-footer .rf-heading-line {
+    width: 38px !important;
+    height: 3px !important;
+    margin: 9px 0 14px !important;
+}
+
+
+/* Footer links */
+
+#rapid-site-footer .rf-links {
+    font-size: 13px !important;
+    gap: 9px !important;
+}
+
+
+/* Contact information */
+
+#rapid-site-footer .rf-contact-item {
+    font-size: 11.5px !important;
+    gap: 8px !important;
+    margin-bottom: 9px !important;
+}
+
+#rapid-site-footer .rf-contact-item strong {
+    font-size: 12.5px !important;
+}
+
+#rapid-site-footer .rf-contact-item svg {
+    width: 17px !important;
+    height: 17px !important;
+    flex-basis: 17px !important;
+}
+
+
+/* Google Map */
+
+#rapid-site-footer .rf-map {
+    height: 78px !important;
+    margin-top: 10px !important;
+}
+
+
+/* Copyright area */
+
+#rapid-site-footer .rf-bottom {
+    margin-top: 16px !important;
+    padding-top: 10px !important;
+    font-size: 11px !important;
+    border-top-width: 2px !important;
+}
+
+
+/* Mobile */
+
+@media (max-width: 670px) {
+    #rapid-site-footer .rf-wrap {
+        padding: 22px 18px 14px !important;
+    }
+}

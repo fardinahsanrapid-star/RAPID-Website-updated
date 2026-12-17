@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <base href="../">
+  <link rel="stylesheet" href="./css/tailwind.css">
+<link rel="stylesheet" href="./css/rapid-new-site-bridge.css">
+<link rel="stylesheet" href="./css/rapid-publication-cover.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<title>Other Research of RAPID Professionals | RAPID</title><style>
+        /* =====================================
+       RAPID POLICY BRIEF FILTER
+       Full-width alignment with cards
+    ===================================== */
+
+        .rapid-policy-filters {
+            width: 100%;
+            max-width: none;
+            margin: 0 0 24px;
+
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1fr) 140px 215px 165px;
+
+            gap: 10px;
+            padding: 10px;
+
+            background: #ffffff;
+            border-radius: 15px;
+
+            box-shadow:
+                0 8px 26px rgba(28, 54, 95, 0.05);
+
+            align-items: center;
+        }
+
+        .rapid-policy-control {
+            width: 100%;
+            min-width: 0;
+            height: 43px;
+
+            border: 1px solid #dfe7f0;
+            border-radius: 9px;
+
+            background: #fbfcff;
+
+            padding: 0 13px;
+
+            color: #233e66;
+            font-size: 13px;
+
+            outline: none;
+            transition:
+                border-color 0.2s ease,
+                box-shadow 0.2s ease;
+        }
+
+        .rapid-policy-control:focus {
+            border-color: #20409a;
+            box-shadow:
+                0 0 0 2px rgba(32, 64, 154, 0.08);
+        }
+
+        .rapid-policy-search {
+            position: relative;
+            width: 100%;
+            min-width: 0;
+        }
+
+        .rapid-policy-search input {
+            padding-left: 42px;
+        }
+
+        .rapid-policy-search-icon {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            color: #74849a;
+            pointer-events: none;
+        }
+
+        /* Tablet */
+
+        @media (max-width: 900px) {
+
+            .rapid-policy-filters {
+                grid-template-columns:
+                    repeat(3, minmax(0, 1fr));
+            }
+
+            .rapid-policy-search {
+                grid-column: 1 / -1;
+            }
+        }
+
+        /* Mobile */
+
+        @media (max-width: 600px) {
+
+            .rapid-policy-filters {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+
+                gap: 8px;
+                padding: 9px;
+            }
+
+            .rapid-policy-search {
+                grid-column: 1 / -1;
+            }
+
+            .rapid-policy-control {
+                font-size: 12px;
+            }
+
+            .rapid-policy-author {
+                grid-column: 1 / -1;
+            }
+        }
+
+        .rapid-publication-cover--research h1 { max-width: 13ch; }
+        .rapid-research-card { transition: transform 560ms ease-in-out, box-shadow 560ms ease-in-out; }
+        .rapid-research-card:hover, .rapid-research-card:focus-within {
+            z-index: 20; transform: scale(1.04); box-shadow: 0 18px 40px rgba(22,53,68,.16);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .rapid-research-card { transition: none; }
+            .rapid-research-card:hover, .rapid-research-card:focus-within { transform: none; }
+        }
+        @media (max-width: 380px) {
+
+            .rapid-policy-filters {
+                grid-template-columns: 1fr;
+            }
+
+            .rapid-policy-search,
+            .rapid-policy-author {
+                grid-column: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+<div id="navbar-root"></div>
+<main class="min-h-[calc(100vh-60px)] bg-[#f8fafc] pb-24">
+<section class="rapid-publication-cover rapid-publication-cover--research">
+    <div class="rapid-publication-cover__art" aria-hidden="true"><img src="./assets/images/img-07.webp" alt="" width="900" height="517" fetchpriority="high"></div>
+    <div class="rapid-publication-cover__inner"><h1>Other Research of RAPID Professionals</h1></div>
+</section>
+<section class="mx-auto max-w-[1200px] px-5 pt-9" aria-label="Other research catalogue">
+<div class="rapid-policy-filters">
+  <div class="rapid-policy-search">
+    <label class="sr-only" for="other-research-search">Search research</label>
+    <svg aria-hidden="true" class="rapid-policy-search-icon" fill="none" height="17" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="17"><circle cx="10.8" cy="10.8" r="7"></circle><path d="m16 16 5 5"></path></svg>
+    <input class="rapid-policy-control" id="other-research-search" placeholder="Search title or topic…" type="search">
+  </div>
+  <div>
+    <label class="sr-only" for="other-research-topic">Filter research by topic</label>
+    <select class="rapid-policy-control" id="other-research-topic"><option value="all">All topics</option></select>
+  </div>
+  <div class="rapid-policy-author">
+    <label class="sr-only" for="other-research-type">Filter research by type</label>
+    <select class="rapid-policy-control" id="other-research-type"><option value="all">All publication types</option></select>
+  </div>
+  <div>
+    <label class="sr-only" for="other-research-sort">Sort research</label>
+    <select class="rapid-policy-control" id="other-research-sort"><option value="archive">Archive order</option><option value="title">Title A–Z</option></select>
+  </div>
+</div>
+<p class="mb-5 text-[13px] text-[#69778a]" id="other-research-count" role="status"></p>
+<div aria-label="Research publications" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3" id="other-research-grid"></div>
+<p class="hidden rounded-xl bg-white px-6 py-16 text-center text-[15px] text-[#64748b]" id="other-research-empty">No research matches your filters.</p>
+<div class="mt-11 text-center"><button id="other-research-more" type="button" class="hidden rounded-full border border-[#20409A] px-8 py-3 text-[14px] font-semibold text-[#20409A] transition-colors hover:bg-[#20409A] hover:text-white">Load More</button></div>
+</section></main>
+<script defer src="./navbar.js?v=20261215-site-search"></script>
+<script defer src="./js/other-research-data.js"></script>
+<script defer src="./js/other-research.js?v=20261215-details"></script>
+<script defer src="./footer.js"></script>
+</body></html>

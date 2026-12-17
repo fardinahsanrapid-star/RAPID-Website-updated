@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-clip">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RAPID — Research and Policy Integration for Development">
+    <title>Home | RAPID</title>
+
+    <!-- TAILWIND CSS V4 - LOCAL PREVIEW -->
+    <link rel="stylesheet" href="./css/tailwind.css">
+    <link rel="stylesheet" href="./css/dispatch-home.css?v=20261214-newsletter-gallery">
+
+    <!-- SECTION 1 ONLY: match the approved reference layout without changing other sections. -->
+    <style id="rapid-hero-reference-layout">
+        /* Keep the photo full-width and the navy copy panel directly below it.
+           Desktop JavaScript sizes both to fit beneath the navbar; mobile keeps 16:9. */
+        
+        #section1.rh-hero {
+            display: flex !important;
+            flex-direction: column !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            height: auto !important;
+            min-height: 0 !important;
+            max-height: none !important;
+            overflow: visible !important;
+            background: #08295b !important;
+        }
+        
+        #section1.rh-hero>[data-rh-photo-area] {
+            position: relative !important;
+            display: block !important;
+            flex: 0 0 auto !important;
+            width: 100% !important;
+            height: auto !important;
+            min-height: 0 !important;
+            max-height: none !important;
+            aspect-ratio: 16 / 9 !important;
+            margin: 0 !important;
+            overflow: hidden !important;
+            background: #08295b !important;
+        }
+        /* Fill edge-to-edge without white bars. The first image is framed slightly
+           above centre so the people and workshop banner remain visible after cropping. */
+        
+        #section1 [data-rh-photo-area]>img[data-rapid-photo] {
+            position: absolute !important;
+            inset: 0 !important;
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+            max-width: none !important;
+            max-height: none !important;
+            object-fit: cover !important;
+            object-position: center center !important;
+            transform: none !important;
+            background: transparent !important;
+        }
+        
+        #section1 [data-rh-photo-area]>img[data-rapid-photo="0"] {
+            object-position: center 22% !important;
+        }
+        
+        #section1 [data-rh-photo-area]>img[data-rapid-photo="2"] {
+            object-position: center 56% !important;
+        }
+        
+        #section1 [data-rh-photo-area]>img[data-rapid-photo="3"] {
+            object-position: center 55% !important;
+        }
+        /* Prevent horizontal overflow without disabling normal vertical page scrolling. */
+        
+        html,
+        body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden !important;
+        }
+        
+        @supports (overflow-x: clip) {
+            html,
+            body {
+                overflow-x: clip !important;
+            }
+        }
+        
+        html::-webkit-scrollbar:horizontal {
+            height: 0;
+        }
+        /* Navy information panel remains directly below the full-width photo. */
+        
+        #section1.rh-hero>[data-rh-text-panel] {
+            position: relative !important;
+            display: grid !important;
+            grid-template-columns: minmax(0, 1fr) auto;
+            grid-template-rows: minmax(0, 1fr);
+            align-items: center;
+            column-gap: clamp(18px, 3vw, 48px);
+            width: 100%;
+            min-height: 188px !important;
+            padding: 17px clamp(24px, 4.6vw, 76px) 43px !important;
+            background: #08295b !important;
+            color: #ffffff !important;
+        }
+        
+        #section1 [data-rh-text-panel]>div:first-child {
+            grid-column: 1;
+            grid-row: 1;
+            width: 100%;
+            max-width: none !important;
+            min-width: 0;
+            align-self: center;
+        }
+        
+        #section1 [data-rh-text-panel] [data-rapid-slide]>p:first-child {
+            margin: 0 0 6px !important;
+            color: rgba(255, 255, 255, .86) !important;
+            font-size: 11px !important;
+            font-weight: 700;
+            line-height: 1.2 !important;
+            letter-spacing: .17em;
+            text-transform: uppercase;
+        }
+        
+        #section1 [data-rh-text-panel] [data-rapid-slide] h1,
+        #section1 [data-rh-text-panel] [data-rapid-slide] h2 {
+            max-width: 1120px;
+            margin: 0 !important;
+            color: #ffffff !important;
+            font-family: Georgia, 'Times New Roman', serif !important;
+            font-size: clamp(27px, 2.35vw, 40px) !important;
+            font-weight: 700 !important;
+            line-height: 1.06 !important;
+            letter-spacing: -.025em !important;
+        }
+        
+        #section1 [data-rh-text-panel] [data-rapid-slide]>p:last-child {
+            display: block;
+            max-width: 900px;
+            margin: 9px 0 0 !important;
+            color: rgba(255, 255, 255, .91) !important;
+            font-size: clamp(13px, .95vw, 16px) !important;
+            line-height: 1.35 !important;
+        }
+        
+        #section1 [data-rh-text-panel]>div:nth-child(2) {
+            grid-column: 2;
+            grid-row: 1;
+            display: flex;
+            align-items: center;
+            align-self: stretch;
+            min-width: max-content;
+            margin-left: 4px;
+            padding-left: clamp(18px, 2.8vw, 44px);
+            border-left: 1px solid rgba(255, 255, 255, .42);
+        }
+        
+        #section1 [data-rapid-cta] {
+            display: inline-flex;
+            min-height: 46px;
+            align-items: center;
+            justify-content: center;
+            gap: 13px;
+            padding: 10px 22px;
+            border: 1px solid rgba(255, 255, 255, .92);
+            border-radius: 7px;
+            background: transparent;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background-color .2s ease, color .2s ease;
+        }
+        
+        #section1 [data-rapid-cta]:hover,
+        #section1 [data-rapid-cta]:focus-visible {
+            background: #ffffff;
+            color: #08295b;
+        }
+        
+        #section1 [data-rh-text-panel]>div[role="group"] {
+            position: absolute !important;
+            left: 50% !important;
+            right: auto !important;
+            bottom: 5px !important;
+            top: auto !important;
+            transform: translateX(-50%) !important;
+            translate: none !important;
+            /* Cancel Tailwind translate to avoid double-centering with 9 dots. */
+            z-index: 20;
+        }
+        
+        #section1 [data-rh-photo-area]>button[data-rapid-prev],
+        #section1 [data-rh-photo-area]>button[data-rapid-next] {
+            z-index: 30;
+        }
+        /* Keep the vertical browser scrollbar in its normal position. */
+        
+        html {
+            scrollbar-width: auto !important;
+            -ms-overflow-style: auto !important;
+        }
+        
+        html::-webkit-scrollbar {
+            display: block;
+            width: 12px;
+            height: 12px;
+        }
+        
+        html::-webkit-scrollbar-track {
+            background: #f1f3f6;
+        }
+        
+        html::-webkit-scrollbar-thumb {
+            border: 3px solid #f1f3f6;
+            border-radius: 20px;
+            background: #aeb7c3;
+        }
+        
+        html::-webkit-scrollbar-thumb:hover {
+            background: #778497;
+        }
+        
+        @media (max-width: 900px) {
+            #section1.rh-hero>[data-rh-text-panel] {
+                grid-template-columns: minmax(0, 1fr);
+                grid-template-rows: auto auto;
+                row-gap: 13px;
+                min-height: 0 !important;
+                padding: 17px 24px 45px !important;
+            }
+            #section1 [data-rh-text-panel]>div:first-child {
+                grid-column: 1;
+                grid-row: 1;
+            }
+            #section1 [data-rh-text-panel]>div:nth-child(2) {
+                grid-column: 1;
+                grid-row: 2;
+                min-width: 0;
+                margin-left: 0;
+                padding-left: 0;
+                border-left: 0;
+            }
+            #section1 [data-rh-text-panel] [data-rapid-slide] h1,
+            #section1 [data-rh-text-panel] [data-rapid-slide] h2 {
+                font-size: clamp(25px, 4.2vw, 36px) !important;
+            }
+        }
+        
+        @media (max-width: 640px) {
+            #section1.rh-hero>[data-rh-text-panel] {
+                padding: 15px 18px 44px !important;
+            }
+            #section1 [data-rh-text-panel] [data-rapid-slide] h1,
+            #section1 [data-rh-text-panel] [data-rapid-slide] h2 {
+                font-size: clamp(23px, 6vw, 30px) !important;
+                line-height: 1.08 !important;
+            }
+            #section1 [data-rh-text-panel] [data-rapid-slide]>p:last-child {
+                font-size: 13px !important;
+            }
+            #section1 [data-rapid-cta] {
+                min-height: 41px;
+                padding: 8px 17px;
+                font-size: 12px;
+            }
+        }
+        
+        @media (prefers-reduced-motion: reduce) {
+            #section1 [data-rapid-cta] {
+                transition: none;
+            }
+        }
+    </style>
+
+    <!-- SECTION 3 ONLY: clean white editorial news cards with thin borders and even spacing. -->
+    <style id="rapid-latest-news-editorial-cards">
+        #section3 {
+            background: #ffffff;
+            color: #10284c;
+        }
+        
+        #section3 .rapid-news-feature-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr);
+            gap: 16px;
+            align-items: stretch;
+        }
+        /* Main featured story: image above, editorial copy below. */
+        
+        #section3 .rapid-news-feature-grid>article:first-child {
+            display: flex;
+            min-width: 0;
+            min-height: 0;
+            flex-direction: column;
+            overflow: hidden;
+            border: 1px solid #cfd5de;
+            border-radius: 10px;
+            background: #ffffff;
+            color: #10284c;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:first-child>a {
+            display: block;
+            flex: 0 0 54%;
+            height: 54%;
+            min-height: 0;
+            overflow: hidden;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:first-child>a img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            min-height: 0;
+            aspect-ratio: auto;
+            object-fit: cover;
+            object-position: center 52%;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:first-child>div {
+            display: flex;
+            min-height: 0;
+            flex: 1 1 auto;
+            flex-direction: column;
+            overflow: hidden;
+            padding: 14px clamp(16px, 1.45vw, 24px);
+            background: #ffffff;
+            color: #10284c;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:first-child>div>p:first-child {
+            color: #46536a;
+            font-size: clamp(12px, .86vw, 15px);
+            line-height: 1.2;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:first-child>div>h3 {
+            display: -webkit-box;
+            overflow: hidden;
+            margin-top: 7px;
+            color: #10284c;
+            font-size: clamp(23px, 1.85vw, 32px);
+            line-height: 1.08;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 3;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:first-child>div>h3 a {
+            color: #10284c;
+            text-decoration: none;
+            transition: color 180ms ease;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:first-child>div>h3 a:hover,
+        #section3 .rapid-news-feature-grid>article:first-child>div>h3 a:focus-visible {
+            color: #087d83;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:first-child>div>p:last-child {
+            display: -webkit-box;
+            overflow: hidden;
+            margin-top: 8px;
+            color: #344258;
+            font-size: clamp(13px, .98vw, 16px);
+            line-height: 1.32;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+        }
+        /* Three separate right-side cards. The gap remains visible between every border. */
+        
+        #section3 #section3-news-list {
+            display: grid;
+            height: 100%;
+            min-width: 0;
+            min-height: 0;
+            grid-template-rows: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+        }
+        
+        #section3 #section3-news-list>article {
+            display: grid;
+            min-width: 0;
+            min-height: 0 !important;
+            height: 100%;
+            grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
+            align-items: stretch;
+            gap: 0;
+            overflow: hidden;
+            border: 1px solid #cfd5de;
+            border-radius: 10px;
+            background: #ffffff;
+            color: #10284c;
+        }
+        
+        #section3 #section3-news-list>article>a {
+            display: block;
+            width: 100%;
+            height: 100%;
+            min-width: 0;
+            min-height: 0;
+            overflow: hidden;
+            background: #ffffff;
+        }
+        
+        #section3 #section3-news-list>article>a img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            min-height: 0 !important;
+            object-fit: cover;
+            object-position: center;
+            background: #ffffff;
+        }
+        /* Keep the complete staff graphic visible, including both portraits and captions. */
+        
+        #section3 #section3-news-list>article:nth-child(3)>a img {
+            object-fit: contain;
+            padding: 7px;
+        }
+        
+        #section3 #section3-news-list>article>div {
+            display: flex;
+            min-width: 0;
+            min-height: 0;
+            flex-direction: column;
+            justify-content: center;
+            overflow: hidden;
+            padding: 10px clamp(12px, 1vw, 17px);
+            background: #ffffff;
+            color: #10284c;
+        }
+        
+        #section3 #section3-news-list>article>div>p:first-child {
+            color: #46536a;
+            font-size: clamp(11px, .78vw, 13px);
+            line-height: 1.18;
+        }
+        
+        #section3 #section3-news-list>article>div>h3 {
+            display: -webkit-box;
+            overflow: hidden;
+            margin-top: 5px;
+            color: #10284c;
+            font-size: clamp(15px, 1.08vw, 19px);
+            line-height: 1.12;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 3;
+        }
+        
+        #section3 #section3-news-list>article>div>h3 a {
+            color: #10284c;
+            text-decoration: none;
+            transition: color 180ms ease;
+        }
+        
+        #section3 #section3-news-list>article>div>h3 a:hover,
+        #section3 #section3-news-list>article>div>h3 a:focus-visible {
+            color: #087d83;
+        }
+        
+        #section3 #section3-news-list>article>div>h3 {
+            font-size: clamp(14px, .96vw, 17px);
+            -webkit-line-clamp: 2;
+        }
+        
+        #section3 #section3-news-list>article>div>p:last-child {
+            margin-top: 5px;
+            font-size: clamp(10px, .72vw, 12px);
+            line-height: 1.2;
+            -webkit-line-clamp: 1;
+        }
+        
+        #section3 #section3-news-list>article>div>p:last-child {
+            display: -webkit-box;
+            overflow: hidden;
+            margin-top: 6px;
+            color: #344258;
+            font-size: clamp(11px, .78vw, 13px);
+            line-height: 1.25;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+        }
+        /* Lower row: three individually bordered publication/news cards. */
+        
+        #section3 .rapid-news-extra-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            align-items: stretch;
+            column-gap: 16px;
+            row-gap: 16px;
+            margin-top: 18px;
+            padding: 0;
+            border: 0;
+        }
+        
+        #section3 .rapid-news-extra-grid>article {
+            display: grid;
+            min-width: 0;
+            min-height: 160px;
+            grid-template-columns: minmax(0, .41fr) minmax(0, .59fr);
+            align-items: center;
+            gap: 12px !important;
+            overflow: hidden;
+            padding: 10px !important;
+            border: 1px solid #cfd5de !important;
+            border-radius: 10px;
+            background: #ffffff;
+            color: #10284c;
+        }
+        
+        #section3 .rapid-news-extra-grid>article>a {
+            display: block;
+            width: 100%;
+            min-width: 0;
+            overflow: hidden;
+            border-radius: 6px;
+        }
+        
+        #section3 .rapid-news-extra-grid>article>a img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1.46 / 1;
+            object-fit: cover;
+            background: #f5f7fb;
+        }
+        
+        #section3 .rapid-news-extra-grid>article>div {
+            display: flex;
+            min-width: 0;
+            flex-direction: column;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        #section3 .rapid-news-extra-grid>article>div>p:first-child {
+            color: #46536a;
+            font-size: clamp(11px, .78vw, 13px);
+            line-height: 1.2;
+        }
+        
+        #section3 .rapid-news-extra-grid>article>div>h3 {
+            display: -webkit-box;
+            overflow: hidden;
+            margin-top: 5px;
+            color: #10284c;
+            font-size: clamp(15px, 1.08vw, 19px);
+            line-height: 1.12;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 3;
+        }
+        
+        #section3 .rapid-news-extra-grid>article>div>h3 a {
+            color: #10284c;
+            text-decoration: none;
+            transition: color 180ms ease;
+        }
+        
+        #section3 .rapid-news-extra-grid>article>div>h3 a:hover,
+        #section3 .rapid-news-extra-grid>article>div>h3 a:focus-visible {
+            color: #087d83;
+        }
+        
+        #section3 .rapid-news-extra-grid>article>div>p:last-child {
+            display: -webkit-box;
+            overflow: hidden;
+            margin-top: 6px;
+            color: #344258;
+            font-size: clamp(11px, .78vw, 13px);
+            line-height: 1.25;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 3;
+        }
+        
+        @media (min-width: 1024px) {
+            #section3 .rapid-news-feature-grid {
+                height: clamp(440px, 48vh, 490px);
+            }
+        }
+        /* Tablet layout: stack the feature and the three supporting stories. */
+        
+        @media (max-width: 1023px) {
+            #section3 .rapid-news-feature-grid {
+                grid-template-columns: minmax(0, 1fr);
+                height: auto !important;
+            }
+            #section3 .rapid-news-feature-grid>article:first-child>a {
+                flex: none;
+                height: auto;
+                aspect-ratio: 1.9 / 1;
+            }
+            #section3 .rapid-news-feature-grid>article:first-child>div {
+                padding: 16px 18px 18px;
+            }
+            #section3 #section3-news-list {
+                height: auto;
+                grid-template-rows: none;
+                grid-auto-rows: minmax(150px, auto);
+                gap: 12px;
+            }
+            #section3 #section3-news-list>article {
+                height: auto;
+                min-height: 150px !important;
+            }
+            #section3 #section3-news-list>article>a img {
+                min-height: 150px !important;
+            }
+            #section3 .rapid-news-extra-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        
+        @media (max-width: 639px) {
+            #section3 .rapid-news-extra-grid {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 12px;
+            }
+            #section3 .rapid-news-extra-grid>article {
+                min-height: 150px;
+                grid-template-columns: minmax(0, .39fr) minmax(0, .61fr);
+                gap: 12px !important;
+                padding: 10px !important;
+            }
+            #section3 #section3-news-list>article {
+                grid-template-columns: minmax(0, .39fr) minmax(0, .61fr);
+            }
+            #section3 .rapid-news-feature-grid>article:first-child>div>h3 {
+                font-size: clamp(22px, 6vw, 28px);
+            }
+        }
+    </style>
+
+    <!-- RAPID BLUE HOVER EFFECT — HOMEPAGE CARDS ONLY -->
+    <style id="rapid-blue-hover-cards">
+        /* Smooth, consistent motion for RAPID homepage cards */
+        
+         :root {
+            --rapid-hover-blue: #20409A;
+            --rapid-hover-ease: cubic-bezier(.22, 1, .36, 1);
+            --rapid-hover-duration: 560ms;
+            --rapid-hover-color-duration: 460ms;
+        }
+        /* Featured news: main feature and three compact cards */
+        
+        #section3 .rapid-news-feature-grid>article,
+        #section3 #section3-news-list>article {
+            transition: background-color var(--rapid-hover-duration) var(--rapid-hover-ease), transform var(--rapid-hover-duration) var(--rapid-hover-ease), box-shadow var(--rapid-hover-duration) var(--rapid-hover-ease);
+            transform: translate3d(0, 0, 0);
+            backface-visibility: hidden;
+        }
+        
+        #section3 .rapid-news-feature-grid>article>div,
+        #section3 #section3-news-list>article>div {
+            transition: background-color var(--rapid-hover-duration) var(--rapid-hover-ease), color var(--rapid-hover-color-duration) ease-in-out;
+        }
+        
+        #section3 .rapid-news-feature-grid>article>div p,
+        #section3 .rapid-news-feature-grid>article>div h3,
+        #section3 .rapid-news-feature-grid>article>div h3 a,
+        #section3 #section3-news-list>article>div p,
+        #section3 #section3-news-list>article>div h3,
+        #section3 #section3-news-list>article>div h3 a {
+            transition: color var(--rapid-hover-color-duration) ease-in-out;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:hover,
+        #section3 .rapid-news-feature-grid>article:focus-within,
+        #section3 #section3-news-list>article:hover,
+        #section3 #section3-news-list>article:focus-within {
+            background-color: var(--rapid-hover-blue) !important;
+            transform: translate3d(0, -3px, 0);
+            box-shadow: 0 16px 34px rgba(13, 37, 91, .18);
+            z-index: 2;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:hover>div,
+        #section3 .rapid-news-feature-grid>article:focus-within>div,
+        #section3 #section3-news-list>article:hover>div,
+        #section3 #section3-news-list>article:focus-within>div {
+            background-color: var(--rapid-hover-blue) !important;
+        }
+        
+        #section3 .rapid-news-feature-grid>article:hover>div p,
+        #section3 .rapid-news-feature-grid>article:hover>div h3,
+        #section3 .rapid-news-feature-grid>article:hover>div h3 a,
+        #section3 .rapid-news-feature-grid>article:focus-within>div p,
+        #section3 .rapid-news-feature-grid>article:focus-within>div h3,
+        #section3 .rapid-news-feature-grid>article:focus-within>div h3 a,
+        #section3 #section3-news-list>article:hover>div p,
+        #section3 #section3-news-list>article:hover>div h3,
+        #section3 #section3-news-list>article:hover>div h3 a,
+        #section3 #section3-news-list>article:focus-within>div p,
+        #section3 #section3-news-list>article:focus-within>div h3,
+        #section3 #section3-news-list>article:focus-within>div h3 a {
+            color: #ffffff !important;
+        }
+        /* Keep existing image framing; only ease the image zoom more gently */
+        
+        #section3 .rapid-news-feature-grid>article img,
+        #section3 #section3-news-list>article img,
+        #section3 .rapid-news-extra-grid>article img,
+        #section4-publications .space-y-4>a img,
+        #section-spotlight article img {
+            transition: transform 680ms var(--rapid-hover-ease) !important;
+        }
+        /* All event/news cards in both lower grids */
+        
+        #section3 .rapid-news-extra-grid>article {
+            transition: background-color var(--rapid-hover-duration) var(--rapid-hover-ease), border-color var(--rapid-hover-duration) var(--rapid-hover-ease), color var(--rapid-hover-color-duration) ease-in-out, transform var(--rapid-hover-duration) var(--rapid-hover-ease), box-shadow var(--rapid-hover-duration) var(--rapid-hover-ease);
+            transform: translate3d(0, 0, 0);
+            backface-visibility: hidden;
+        }
+        
+        #section3 .rapid-news-extra-grid>article>div,
+        #section3 .rapid-news-extra-grid>article>div * {
+            transition: color var(--rapid-hover-color-duration) ease-in-out;
+        }
+        
+        #section3 .rapid-news-extra-grid>article:hover,
+        #section3 .rapid-news-extra-grid>article:focus-within {
+            background-color: var(--rapid-hover-blue) !important;
+            border-color: var(--rapid-hover-blue) !important;
+            color: #ffffff !important;
+            transform: translate3d(0, -3px, 0);
+            box-shadow: 0 16px 34px rgba(13, 37, 91, .16);
+            z-index: 2;
+        }
+        
+        #section3 .rapid-news-extra-grid>article:hover>div,
+        #section3 .rapid-news-extra-grid>article:focus-within>div,
+        #section3 .rapid-news-extra-grid>article:hover>div *,
+        #section3 .rapid-news-extra-grid>article:focus-within>div * {
+            color: #ffffff !important;
+        }
+        /* Policy Brief and Working Paper publication cards */
+        
+        #section4-publications .space-y-4>a {
+            transition: background-color var(--rapid-hover-duration) var(--rapid-hover-ease), border-color var(--rapid-hover-duration) var(--rapid-hover-ease), transform var(--rapid-hover-duration) var(--rapid-hover-ease), box-shadow var(--rapid-hover-duration) var(--rapid-hover-ease);
+            transform: translate3d(0, 0, 0);
+            backface-visibility: hidden;
+        }
+        
+        #section4-publications .space-y-4>a h4,
+        #section4-publications .space-y-4>a p {
+            transition: color var(--rapid-hover-color-duration) ease-in-out;
+        }
+        
+        #section4-publications .space-y-4>a:hover,
+        #section4-publications .space-y-4>a:focus-visible {
+            background-color: var(--rapid-hover-blue) !important;
+            border-color: var(--rapid-hover-blue) !important;
+            transform: translate3d(0, -3px, 0);
+            box-shadow: 0 16px 34px rgba(13, 37, 91, .16) !important;
+        }
+        
+        #section4-publications .space-y-4>a:hover h4,
+        #section4-publications .space-y-4>a:hover p,
+        #section4-publications .space-y-4>a:focus-visible h4,
+        #section4-publications .space-y-4>a:focus-visible p {
+            color: #ffffff !important;
+        }
+        /* RAPID Spotlight video cards */
+        
+        #section-spotlight article {
+            transition: background-color var(--rapid-hover-duration) var(--rapid-hover-ease), border-color var(--rapid-hover-duration) var(--rapid-hover-ease), transform var(--rapid-hover-duration) var(--rapid-hover-ease), box-shadow var(--rapid-hover-duration) var(--rapid-hover-ease);
+            transform: translate3d(0, 0, 0);
+            backface-visibility: hidden;
+        }
+        
+        #section-spotlight article:hover,
+        #section-spotlight article:focus-within {
+            background-color: var(--rapid-hover-blue) !important;
+            border-color: var(--rapid-hover-blue) !important;
+            transform: translate3d(0, -4px, 0);
+            box-shadow: 0 17px 35px rgba(8, 41, 91, .18) !important;
+        }
+        
+        #section-spotlight article button>span:last-child,
+        #section-spotlight article button>span:last-child>span:first-child,
+        #section-spotlight article button>span:last-child>span:last-child {
+            transition: background-color var(--rapid-hover-duration) var(--rapid-hover-ease), color var(--rapid-hover-color-duration) ease-in-out;
+        }
+        
+        #section-spotlight article:hover button>span:last-child>span:first-child,
+        #section-spotlight article:focus-within button>span:last-child>span:first-child {
+            color: #ffffff !important;
+        }
+        
+        #section-spotlight article:hover button>span:last-child>span:last-child,
+        #section-spotlight article:focus-within button>span:last-child>span:last-child {
+            color: #E5ECFF !important;
+        }
+        
+        @media (prefers-reduced-motion: reduce) {
+            #section3 .rapid-news-feature-grid>article,
+            #section3 #section3-news-list>article,
+            #section3 .rapid-news-extra-grid>article,
+            #section4-publications .space-y-4>a,
+            #section-spotlight article,
+            #section3 .rapid-news-feature-grid>article img,
+            #section3 #section3-news-list>article img,
+            #section3 .rapid-news-extra-grid>article img,
+            #section4-publications .space-y-4>a img,
+            #section-spotlight article img {
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+    </style>
+
+</head>
+
+<body class="m-0 w-full max-w-full overflow-x-clip bg-white font-sans">
+
+    <!-- ==========================================
+         NAVBAR START
+    ========================================== -->
+
+    <div id="navbar-mount"></div>
+
+    <!-- NAVBAR END -->
+
+    <main id="top" class="w-full">
+
+        <!-- ==========================================
+             SECTION 1 START
+             RAPID HERO SLIDER - 9 SLIDES | FULL-BLEED PHOTOGRAPHS
+        ========================================== -->
+
+        <!-- ========================================== SECTION 1 START - IMAGE + BOTTOM NAVY PANEL ========================================== -->
+        <section id="section1" aria-roledescription="carousel" aria-label="RAPID Featured Highlights" class="rh-hero relative isolate w-full overflow-hidden bg-[#08295b]">
+
+            <!-- SECTION 1.1 - FULL-WIDTH WORKSHOP PHOTOS. Text never covers faces. -->
+            <div data-rh-photo-area class="relative h-[290px] w-full overflow-hidden bg-[#e9edf4] min-[641px]:h-[380px] min-[901px]:h-full min-[901px]:min-h-0">
+                <img data-rapid-photo="0" src="./images/rapid-research-workshop-hero.jpg" alt="" width="2048" height="1556" fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover object-[center_52%] opacity-100 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                <img data-rapid-photo="1" src="./images/session-1.png" alt="" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover object-center opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                <img data-rapid-photo="2" src="./images/workshop-1.png" alt="" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover object-[center_56%] opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                <img data-rapid-photo="3" src="./images/workshop-2.png" alt="" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover object-[center_55%] opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                <!-- NEW SLIDE 6: full-bleed photo, exactly like the original four slides. -->
+                <img data-rapid-photo="4" src="./images/news/financial-inclusion-survey-2025.png" alt="Bangladesh National Financial Inclusion Survey 2025 — RAPID event photograph" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover object-center opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                <!-- NEW SLIDE 7: full-bleed photo, exactly like the original four slides. -->
+                <img data-rapid-photo="5" src="./images/news/social-protection-ending-child-marriage.png" alt="Leveraging Social Protection for Ending Child Marriage — RAPID event photograph" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover object-center opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                <!-- NEW SLIDE 8: full-bleed photo, exactly like the original four slides. -->
+                <img data-rapid-photo="6" src="./images/news/competitiveness-dpp-consultation.png" alt="Draft Development Project Proposal (DPP) — RAPID event photograph" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover object-center opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                <!-- NEW SLIDE 9: full-bleed photo, exactly like the original four slides. -->
+                <img data-rapid-photo="7" src="./images/news/budget-fy27-discussion.png" alt="Reform Signals, Macroeconomic Strains and Implementation Risks — RAPID event photograph" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover object-center opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+
+                <!-- Previous/next arrows remain over photo, always visible and without hover movement. -->
+                <button type="button" data-rapid-prev aria-label="Previous slide" class="absolute left-0 top-1/2 z-20 flex h-[48px] w-[40px] -translate-y-1/2 items-center justify-center rounded-r-[4px] border border-white/30 bg-[#08295b]/85 text-white focus-visible:outline-2 focus-visible:outline-white"><svg class="h-[21px] w-[21px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button>
+                <button type="button" data-rapid-next aria-label="Next slide" class="absolute right-0 top-1/2 z-20 flex h-[48px] w-[40px] -translate-y-1/2 items-center justify-center rounded-l-[4px] border border-white/30 bg-[#08295b]/85 text-white focus-visible:outline-2 focus-visible:outline-white"><svg class="h-[21px] w-[21px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+            </div>
+
+            <!-- SECTION 1.2 - SEPARATE NAVY TEXT PANEL. Fixed position, no hover reveal. -->
+            <div data-rh-text-panel class="relative w-full bg-[#08295b] px-[24px] pb-[58px] pt-[18px] text-white min-[641px]:px-[clamp(30px,4.6vw,76px)] min-[641px]:pb-[57px] min-[641px]:pt-[20px]">
+                <!-- Slide copy shares one grid position, so fades stay aligned. -->
+                <div class="grid w-full max-w-[1120px]">
+
+                    <!-- SLIDE 1 - Fieldwork -->
+                    <div data-rapid-slide="0" data-rapid-href="./rapid-projects/index.html" data-rapid-cta-text="Explore Our Work" class="relative [grid-area:1/1] opacity-100 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                        <p class="mb-[6px] text-[11px] font-bold uppercase tracking-[0.18em] text-white/85 min-[641px]:text-[13px]">Research &amp; Policy</p>
+                        <h1 id="rh-hero-title" class="m-0 max-w-[1080px] font-[Georgia] text-[clamp(28px,6.4vw,38px)] font-bold leading-[1.08] tracking-[-0.022em] text-white min-[901px]:text-[clamp(36px,2.65vw,46px)]">Evidence for Inclusive and<br class="hidden min-[901px]:block"> Resilient Development</h1>
+                        <p class="mb-[12px] mt-[10px] max-w-[770px] text-[13px] leading-[1.45] text-white/90 min-[641px]:text-[16px]">Research, analysis and policy solutions for a more equitable, climate-resilient and prosperous Bangladesh.</p>
+                    </div>
+
+                    <!-- SLIDE 2 - Jack Lovell Fellowship -->
+                    <div data-rapid-slide="1" data-rapid-href="./rapid-projects/index.html" data-rapid-cta-text="Explore More" aria-hidden="true" inert class="relative [grid-area:1/1] pointer-events-none opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                        <p class="mb-[6px] text-[11px] font-bold uppercase tracking-[0.18em] text-white/85 min-[641px]:text-[13px]">RAPID Research &amp; Learning</p>
+                        <h2 class="m-0 max-w-[1080px] font-[Georgia] text-[clamp(27px,6vw,37px)] font-bold leading-[1.08] tracking-[-0.022em] text-white min-[901px]:text-[clamp(35px,2.55vw,44px)]">Learning and Professional Growth:<br class="hidden min-[901px]:block"> Inspired by the Jack Lovell Fellowship</h2>
+                        <p class="mb-[12px] mt-[10px] text-[13px] leading-[1.45] text-white/90 min-[641px]:text-[16px]">Research, Evidence and Writing in the Age of AI</p>
+                    </div>
+
+                    <!-- SLIDE 3 - Women Entrepreneurs; two lines on desktop -->
+                    <div data-rapid-slide="2" data-rapid-href="./rapid-projects/index.html" data-rapid-cta-text="Explore More" aria-hidden="true" inert class="relative [grid-area:1/1] pointer-events-none opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                        <p class="mb-[6px] text-[11px] font-bold uppercase tracking-[0.18em] text-white/85 min-[641px]:text-[13px]">Workshop</p>
+                        <h2 class="m-0 max-w-[1120px] font-[Georgia] text-[clamp(27px,6vw,37px)] font-bold leading-[1.08] tracking-[-0.022em] text-white min-[901px]:text-[clamp(35px,2.55vw,44px)]">Empowering Women Entrepreneurs through<br class="hidden min-[901px]:block"> Financial Literacy and Business Management</h2>
+                        <p class="mb-[12px] mt-[12px] inline-flex items-center gap-[10px] text-[14px] leading-[1.4] text-white/90 min-[641px]:text-[17px]"><svg class="h-[19px] w-[19px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg>18
+                            October 2026</p>
+                    </div>
+
+                    <!-- SLIDE 4 - Textile Recycling; two lines on desktop -->
+                    <div data-rapid-slide="3" data-rapid-href="./rapid-projects/index.html" data-rapid-cta-text="Explore More" aria-hidden="true" inert class="relative [grid-area:1/1] pointer-events-none opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                        <p class="mb-[6px] text-[11px] font-bold uppercase tracking-[0.18em] text-white/85 min-[641px]:text-[13px]">Workshop</p>
+                        <h2 class="m-0 max-w-[1080px] font-[Georgia] text-[clamp(27px,6vw,37px)] font-bold leading-[1.08] tracking-[-0.022em] text-white min-[901px]:text-[clamp(35px,2.55vw,44px)]">Workers in the Textile Recycling<br class="hidden min-[901px]:block"> Value Chain, Bangladesh</h2>
+                        <p class="mb-[12px] mt-[12px] inline-flex items-center gap-[10px] text-[14px] leading-[1.4] text-white/90 min-[641px]:text-[17px]"><svg class="h-[19px] w-[19px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg>20
+                            August 2026</p>
+                    </div>
+
+                    <!-- NEW SLIDE 6 - Dissemination Event -->
+                    <div data-rapid-slide="4" data-rapid-href="./news/financial-inclusion-survey-2025/index.html" data-rapid-cta-text="Explore More" aria-hidden="true" inert class="relative [grid-area:1/1] pointer-events-none opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                        <p class="mb-[6px] text-[11px] font-bold uppercase tracking-[0.18em] text-white/85 min-[641px]:text-[13px]">Dissemination Event</p>
+                        <h2 class="m-0 max-w-[1080px] font-[Georgia] text-[clamp(27px,6vw,37px)] font-bold leading-[1.08] tracking-[-0.022em] text-white min-[901px]:text-[clamp(35px,2.55vw,44px)]">Bangladesh National Financial Inclusion Survey 2025</h2>
+                        <p class="mb-[12px] mt-[10px] max-w-[870px] text-[13px] leading-[1.45] text-white/90 min-[641px]:text-[16px]">Dissemination event on Bangladesh’s National Financial Inclusion Survey 2025.</p>
+                    </div>
+
+                    <!-- NEW SLIDE 7 - Consultation Workshop -->
+                    <div data-rapid-slide="5" data-rapid-href="./news/social-protection-ending-child-marriage/index.html" data-rapid-cta-text="Explore More" aria-hidden="true" inert class="relative [grid-area:1/1] pointer-events-none opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                        <p class="mb-[6px] text-[11px] font-bold uppercase tracking-[0.18em] text-white/85 min-[641px]:text-[13px]">Consultation Workshop</p>
+                        <h2 class="m-0 max-w-[1080px] font-[Georgia] text-[clamp(27px,6vw,37px)] font-bold leading-[1.08] tracking-[-0.022em] text-white min-[901px]:text-[clamp(35px,2.55vw,44px)]">Leveraging Social Protection for Ending Child Marriage</h2>
+                        <p class="mb-[12px] mt-[10px] max-w-[870px] text-[13px] leading-[1.45] text-white/90 min-[641px]:text-[16px]">Consultation workshop on how social protection can help address child marriage.</p>
+                    </div>
+
+                    <!-- NEW SLIDE 8 - Consultation Workshop -->
+                    <div data-rapid-slide="6" data-rapid-href="./news/competitiveness-dpp-consultation/index.html" data-rapid-cta-text="Explore More" aria-hidden="true" inert class="relative [grid-area:1/1] pointer-events-none opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                        <p class="mb-[6px] text-[11px] font-bold uppercase tracking-[0.18em] text-white/85 min-[641px]:text-[13px]">Consultation Workshop</p>
+                        <h2 class="m-0 max-w-[1080px] font-[Georgia] text-[clamp(27px,6vw,37px)] font-bold leading-[1.08] tracking-[-0.022em] text-white min-[901px]:text-[clamp(35px,2.55vw,44px)]">Draft Development Project Proposal (DPP)</h2>
+                        <p class="mb-[12px] mt-[10px] max-w-[870px] text-[13px] leading-[1.45] text-white/90 min-[641px]:text-[16px]">Prepared on the basis of the Competitiveness Study of Potential Private Sectors in Bangladesh.</p>
+                    </div>
+
+                    <!-- NEW SLIDE 9 - Budget FY27 Discussion -->
+                    <div data-rapid-slide="7" data-rapid-href="./news/budget-fy27-discussion/index.html" data-rapid-cta-text="Explore More" aria-hidden="true" inert class="relative [grid-area:1/1] pointer-events-none opacity-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none">
+                        <p class="mb-[6px] text-[11px] font-bold uppercase tracking-[0.18em] text-white/85 min-[641px]:text-[13px]">Budget FY27 Discussion</p>
+                        <h2 class="m-0 max-w-[1080px] font-[Georgia] text-[clamp(27px,6vw,37px)] font-bold leading-[1.08] tracking-[-0.022em] text-white min-[901px]:text-[clamp(35px,2.55vw,44px)]">Reform Signals, Macroeconomic Strains and Implementation Risks</h2>
+                        <p class="mb-[12px] mt-[10px] max-w-[870px] text-[13px] leading-[1.45] text-white/90 min-[641px]:text-[16px]">Discussion on Budget FY27 and its reform signals, macroeconomic strains and implementation risks.</p>
+                    </div>
+                </div>
+
+                <!-- Existing CTA link and JavaScript integration retained. No hover effect. -->
+                <div class="relative z-10 flex items-center">
+                    <a data-rapid-cta href="./rapid-projects/index.html" class="inline-flex min-h-[48px] items-center justify-center gap-[14px] rounded-[7px] border border-white bg-transparent px-[26px] py-[11px] text-[14px] font-bold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Explore Our Work <span aria-hidden="true">→</span></a>
+                </div>
+
+                <!-- Centered carousel dots, placed below the text and CTA. -->
+                <div class="absolute bottom-[10px] left-1/2 z-20 flex -translate-x-1/2 items-center gap-[3px]" role="group" aria-label="Choose a featured slide">
+                    <button type="button" data-rapid-dot="0" aria-label="Show slide 1" aria-current="true" class="flex h-[29px] w-[29px] items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-white"><span class="block h-[10px] w-[10px] rounded-full bg-white transition-colors duration-200"></span></button>
+                    <button type="button" data-rapid-dot="1" aria-label="Show slide 2" aria-current="false" class="flex h-[29px] w-[29px] items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-white"><span class="block h-[10px] w-[10px] rounded-full bg-white/40 transition-colors duration-200"></span></button>
+                    <button type="button" data-rapid-dot="2" aria-label="Show slide 3" aria-current="false" class="flex h-[29px] w-[29px] items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-white"><span class="block h-[10px] w-[10px] rounded-full bg-white/40 transition-colors duration-200"></span></button>
+                    <button type="button" data-rapid-dot="3" aria-label="Show slide 4" aria-current="false" class="flex h-[29px] w-[29px] items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-white"><span class="block h-[10px] w-[10px] rounded-full bg-white/40 transition-colors duration-200"></span></button>
+
+                    <button type="button" data-rapid-dot="4" aria-label="Show slide 5: Bangladesh National Financial Inclusion Survey 2025" aria-current="false" class="flex h-[29px] w-[29px] items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-white"><span class="block h-[10px] w-[10px] rounded-full bg-white/40 transition-colors duration-200"></span></button>
+
+                    <button type="button" data-rapid-dot="5" aria-label="Show slide 6: Leveraging Social Protection for Ending Child Marriage" aria-current="false" class="flex h-[29px] w-[29px] items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-white"><span class="block h-[10px] w-[10px] rounded-full bg-white/40 transition-colors duration-200"></span></button>
+
+                    <button type="button" data-rapid-dot="6" aria-label="Show slide 7: Draft Development Project Proposal (DPP)" aria-current="false" class="flex h-[29px] w-[29px] items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-white"><span class="block h-[10px] w-[10px] rounded-full bg-white/40 transition-colors duration-200"></span></button>
+
+                    <button type="button" data-rapid-dot="7" aria-label="Show slide 8: Reform Signals, Macroeconomic Strains and Implementation Risks" aria-current="false" class="flex h-[29px] w-[29px] items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-white"><span class="block h-[10px] w-[10px] rounded-full bg-white/40 transition-colors duration-200"></span></button>
+                </div>
+            </div>
+        </section>
+        <!-- ========================================== SECTION 1 END ========================================== -->
+
+        <!-- ==========================================
+             SECTION 1 END
+        ========================================== -->
+
+
+        <!-- ==========================================
+             SECTION 2 - RAPID NEWS TICKER
+             Original ticker is still #section4 for JavaScript compatibility.
+        ========================================== -->
+
+        <!-- ===================================SECTION 4 STARTRAPID NEWS - CONTINUOUS SCROLLING TICKER========================= -->
+
+        <section id="section4" aria-label="RAPID News ticker" class="mt-0 mb-[24px] w-full bg-white">
+
+            <div id="latest-news-ticker" class="group w-full overflow-hidden bg-[#171717] text-[#d1d5db]" aria-label="Latest RAPID news">
+
+                <div class="flex min-h-[38px] w-full items-stretch">
+
+                    <!-- FIXED LEFT LABEL -->
+                    <div class="flex shrink-0 items-center border-r border-[#666666] px-[16px] max-[640px]:px-[12px]">
+                        <span class="whitespace-nowrap text-[12px] font-semibold text-[#cbd5e1] max-[640px]:text-[10px]">RAPID
+                            News</span>
+                    </div>
+
+                    <!-- RIGHT TO LEFT MOVING NEWS -->
+                    <div id="latest-news-window" class="min-w-0 flex-1 overflow-hidden">
+
+                        <div id="latest-news-track" class="flex w-max items-center will-change-transform">
+
+                            <!-- ORIGINAL NEWS ITEMS -->
+                            <div id="latest-news-list" class="flex w-max shrink-0 items-center"></div>
+
+                            <!-- DUPLICATE FOR INFINITE SCROLL -->
+                            <div id="latest-news-list-copy" aria-hidden="true" class="pointer-events-none flex w-max shrink-0 items-center"></div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================SECTION 4 END========================================== -->
+
+
+
+
+
+        <!-- ========================================== SECTION 3 START - LATEST NEWS ========================================== -->
+        <!-- Approved editorial format: 1 feature on left, 3 stacked items on right, 3 extra items below. -->
+        <!-- Tailwind v4 utilities only; no custom stylesheet or slider JavaScript required. -->
+        <section id="section3" aria-label="RAPID news and updates" class="w-full bg-white pt-[6px] pb-[12px] text-[#071a42] sm:pt-[8px] sm:pb-[14px] lg:pt-[10px] lg:pb-[16px]">
+            <div class="mx-auto w-full max-w-[1900px] px-[18px] sm:px-[25px] lg:px-[clamp(28px,2.5vw,48px)]">
+
+                <!-- SECTION 3.1 - VIEW-ALL LINK -->
+                <div class="mb-[12px] flex items-center justify-end gap-4 sm:mb-[14px]">
+                    <a href="https://www.rapidbd.org/category/events/" class="inline-flex shrink-0 items-center gap-[10px] border-b-[2px] border-[#001744] pb-[5px] font-[Georgia] text-[clamp(16px,1.1vw,19px)] font-semibold leading-none text-[#071a42] no-underline transition-colors duration-200 hover:text-[#008b94] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#071a42]">View All News <span aria-hidden="true" class="font-sans text-[23px] font-normal leading-[.8]">→</span></a>
+                </div>
+
+                <!-- SECTION 3.2 - FEATURED NEWS LEFT + THREE SEPARATE BORDERED CARDS RIGHT -->
+                <div class="rapid-news-feature-grid grid grid-cols-1 items-stretch gap-[18px] lg:grid-cols-[minmax(0,1.06fr)_minmax(0,1fr)] lg:gap-[18px] xl:gap-[20px]">
+                    <article class="group flex min-w-0 flex-col overflow-hidden bg-[#001744] text-white">
+                        <a href="./rapid-projects/index.html" aria-label="Read about the women entrepreneurs workshop" class="block overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#071a42]"><img src="./images/workshop-1.png" alt="Group at RAPID's workshop on empowering women entrepreneurs through financial literacy and business management" loading="lazy" decoding="async" class="block aspect-[1.86/1] w-full object-cover object-[center_52%] transition-transform duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover:scale-[1.025]"></a>
+                        <div class="flex flex-1 flex-col bg-[#001744] px-[18px] py-[18px] text-white sm:px-[24px] sm:py-[20px] lg:px-[clamp(20px,2vw,32px)] lg:py-[20px] xl:px-[30px]">
+                            <p class="m-0 inline-flex items-center gap-[8px] font-[Georgia] text-[clamp(14px,1.05vw,18px)] leading-[1.25] text-white/90"><svg aria-hidden="true" class="h-[17px] w-[17px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg>
+                                <time datetime="2026-10-18">18 October 2026</time>
+                            </p>
+                            <h3 class="mb-0 mt-[8px] font-[Georgia] text-[clamp(27px,2.12vw,38px)] font-bold leading-[1.08] tracking-[-.02em] text-white"><a href="./rapid-projects/index.html" class="text-white no-underline transition-colors duration-200 ease-out motion-reduce:transition-none group-hover:text-[#b8e8e8] group-focus-within:text-[#b8e8e8] focus-visible:underline">Empowering Women Entrepreneurs through Financial Literacy and Business Management</a></h3>
+                            <p class="mb-0 mt-[9px] max-w-[900px] font-[Georgia] text-[clamp(15px,1.13vw,19px)] leading-[1.3] text-white/95">RAPID organised a training and awareness-building workshop focused on financial literacy and business management for women entrepreneurs in Bangladesh.</p>
+                        </div>
+                    </article>
+
+                    <div id="section3-news-list" class="grid min-w-0 grid-cols-1 gap-[13px] lg:grid-rows-3">
+                        <article class="group grid min-h-[190px] min-w-0 grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)] items-stretch overflow-hidden bg-[#001744] text-white lg:min-h-0">
+                            <a href="./rapid-projects/index.html" aria-label="Read: Group photograph from the textile recycling validation workshop" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c285d]"><img src="./images/workshop-2.png" alt="Group photograph from the textile recycling validation workshop" loading="lazy" decoding="async" class="h-full min-h-[190px] w-full object-cover object-center transition-transform duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover:scale-[1.025] lg:min-h-0"></a>
+                            <div class="flex min-w-0 flex-col justify-center bg-[#001744] px-[13px] py-[15px] text-white sm:px-[18px] lg:px-[clamp(14px,1.2vw,20px)] lg:py-[14px]">
+                                <p class="m-0 inline-flex items-center gap-[7px] font-[Georgia] text-[clamp(12px,.94vw,16px)] leading-[1.2] text-white/90"><svg aria-hidden="true" class="h-[16px] w-[16px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg>
+                                    <time datetime="2026-08-20">20 August 2026</time>
+                                </p>
+                                <h3 class="mb-0 mt-[6px] font-[Georgia] text-[clamp(18px,1.45vw,25px)] font-bold leading-[1.11] text-white"><a href="./rapid-projects/index.html" class="text-white no-underline transition-colors duration-200 ease-out motion-reduce:transition-none group-hover:text-[#b8e8e8] group-focus-within:text-[#b8e8e8] focus-visible:underline">Workers in the Textile Recycling Value Chain, Bangladesh</a></h3>
+                                <p class="mb-0 mt-[7px] font-[Georgia] text-[clamp(13px,1.0vw,17px)] leading-[1.27] text-white/95">A validation workshop explored opportunities and challenges in Bangladesh’s textile recycling sector.</p>
+                            </div>
+                        </article>
+                        <article class="group grid min-h-[190px] min-w-0 grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)] items-stretch overflow-hidden bg-[#001744] text-white lg:min-h-0">
+                            <a href="./policy-briefs/index.html?id=rap-004" aria-label="Read: RAPID policy brief alert" class="block min-w-0 overflow-hidden bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c285d]"><img src="./images/rapid-policy-brief-alert.png" style="object-fit:contain!important;object-position:center center;background-color:#ffffff;" alt="RAPID policy brief alert" loading="lazy" decoding="async" class="h-full min-h-[190px] w-full object-cover object-center transition-transform duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover:scale-[1.025] lg:min-h-0"></a>
+                            <div class="flex min-w-0 flex-col justify-center bg-[#001744] px-[13px] py-[15px] text-white sm:px-[18px] lg:px-[clamp(14px,1.2vw,20px)] lg:py-[14px]">
+                                <p class="m-0 inline-flex items-center gap-[7px] font-[Georgia] text-[clamp(12px,.94vw,16px)] leading-[1.2] text-white/90"><svg aria-hidden="true" class="h-[16px] w-[16px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg>
+                                    <time datetime="2026-08">August 2026</time>
+                                </p>
+                                <h3 class="mb-0 mt-[6px] font-[Georgia] text-[clamp(18px,1.45vw,25px)] font-bold leading-[1.11] text-white"><a href="./policy-briefs/index.html?id=rap-004" class="text-white no-underline transition-colors duration-200 ease-out motion-reduce:transition-none group-hover:text-[#b8e8e8] group-focus-within:text-[#b8e8e8] focus-visible:underline">RAPID Policy Brief: Untapped Revenue Potential in Bangladesh</a></h3>
+                                <p class="mb-0 mt-[7px] font-[Georgia] text-[clamp(13px,1.0vw,17px)] leading-[1.27] text-white/95">Explore RAPID research and policy recommendations on revenue mobilisation in Bangladesh.</p>
+                            </div>
+                        </article>
+                        <article class="group grid min-h-[190px] min-w-0 grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)] items-stretch overflow-hidden bg-[#001744] text-white lg:min-h-0">
+                            <a href="./our-team/index.html" aria-label="Read: RAPID Staff Members of the Month, August 2026" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c285d]"><img src="./images/img-04.png" alt="RAPID Staff Members of the Month, August 2026" loading="lazy" decoding="async" class="h-full min-h-[190px] w-full object-cover object-center transition-transform duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover:scale-[1.025] lg:min-h-0"></a>
+                            <div class="flex min-w-0 flex-col justify-center bg-[#001744] px-[13px] py-[15px] text-white sm:px-[18px] lg:px-[clamp(14px,1.2vw,20px)] lg:py-[14px]">
+                                <p class="m-0 inline-flex items-center gap-[7px] font-[Georgia] text-[clamp(12px,.94vw,16px)] leading-[1.2] text-white/90"><svg aria-hidden="true" class="h-[16px] w-[16px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg>
+                                    <time datetime="2026-08">August 2026</time>
+                                </p>
+                                <h3 class="mb-0 mt-[6px] font-[Georgia] text-[clamp(18px,1.45vw,25px)] font-bold leading-[1.11] text-white"><a href="./our-team/index.html" class="text-white no-underline transition-colors duration-200 ease-out motion-reduce:transition-none group-hover:text-[#b8e8e8] group-focus-within:text-[#b8e8e8] focus-visible:underline">RAPID Staff Members of the Month</a></h3>
+                                <p class="mb-0 mt-[7px] font-[Georgia] text-[clamp(13px,1.0vw,17px)] leading-[1.27] text-white/95">Recognising the contributions of RAPID colleagues to research, teamwork and policy engagement.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+
+                <!-- SIX USER-SUPPLIED RAPID EVENT PHOTOS / TITLES (2026-11-23 UPDATE) -->
+                <div id="rapid-events-added" class="rapid-news-extra-grid rapid-added-events-grid grid grid-cols-1 gap-[14px] md:grid-cols-2 xl:grid-cols-3" aria-label="Six additional RAPID events">
+                    <article class="group grid min-w-0 grid-cols-[minmax(0,0.41fr)_minmax(0,0.59fr)] items-start gap-[15px] lg:gap-[17px] xl:border-r xl:border-[#d2d7e1] xl:pr-[16px] xl:last:border-r-0 xl:last:pr-0">
+                        <a href="./news/fes-rapid-lecture-series/index.html" aria-label="Read: Bangladesh’s Development Trajectory: Revenue Mobilisation and Employment Generation" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#071a42]"><img src="./images/news/fes-rapid-lecture-series.png" alt="Bangladesh’s Development Trajectory: Revenue Mobilisation and Employment Generation — RAPID event group photograph" loading="lazy" decoding="async" style="object-fit:contain"
+                                class="block aspect-[1.46/1] w-full bg-[#f5f7fb] object-contain transition-transform duration-300 ease-out group-hover:scale-[1.025] motion-reduce:transition-none motion-reduce:transform-none"></a>
+                        <div class="min-w-0">
+                            <p class="m-0 font-[Georgia] text-[clamp(12px,.91vw,15px)] leading-[1.2] text-[#46536a]">FES–RAPID Lecture Series</p>
+                            <h3 class="mb-0 mt-[5px] font-[Georgia] text-[clamp(18px,1.3vw,23px)] font-bold leading-[1.12] text-[#10284c]"><a href="./news/fes-rapid-lecture-series/index.html" class="text-[#10284c] no-underline hover:text-[#087d83] focus-visible:underline">Bangladesh’s Development Trajectory: Revenue Mobilisation and Employment Generation</a></h3>
+                            <p class="mb-0 mt-[5px] font-[Georgia] text-[clamp(13px,.96vw,16px)] leading-[1.26] text-[#344258]">FES–RAPID Lecture Series on Bangladesh’s development trajectory, with a focus on revenue mobilisation and employment generation.</p>
+                            <a href="./news/fes-rapid-lecture-series/index.html" class="mt-[8px] inline-flex w-fit items-center gap-[6px] border-b border-[#10284c] pb-[2px] text-[13px] font-semibold text-[#10284c] no-underline transition-colors duration-200 hover:text-[#008b94]"
+                                aria-label="Read more about Bangladesh’s Development Trajectory: Revenue Mobilisation and Employment Generation">Read More <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="group grid min-w-0 grid-cols-[minmax(0,0.41fr)_minmax(0,0.59fr)] items-start gap-[15px] lg:gap-[17px] xl:border-r xl:border-[#d2d7e1] xl:pr-[16px] xl:last:border-r-0 xl:last:pr-0">
+                        <a href="./news/financial-inclusion-survey-2025/index.html" aria-label="Read: Bangladesh National Financial Inclusion Survey 2025" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#071a42]"><img src="./images/news/financial-inclusion-survey-2025.png" alt="Bangladesh National Financial Inclusion Survey 2025 — RAPID event group photograph" loading="lazy" decoding="async" style="object-fit:contain" class="block aspect-[1.46/1] w-full bg-[#f5f7fb] object-contain transition-transform duration-300 ease-out group-hover:scale-[1.025] motion-reduce:transition-none motion-reduce:transform-none"></a>
+                        <div class="min-w-0">
+                            <p class="m-0 font-[Georgia] text-[clamp(12px,.91vw,15px)] leading-[1.2] text-[#46536a]">Dissemination Event</p>
+                            <h3 class="mb-0 mt-[5px] font-[Georgia] text-[clamp(18px,1.3vw,23px)] font-bold leading-[1.12] text-[#10284c]"><a href="./news/financial-inclusion-survey-2025/index.html" class="text-[#10284c] no-underline hover:text-[#087d83] focus-visible:underline">Bangladesh National Financial Inclusion Survey 2025</a></h3>
+                            <p class="mb-0 mt-[5px] font-[Georgia] text-[clamp(13px,.96vw,16px)] leading-[1.26] text-[#344258]">A dissemination event on the Bangladesh National Financial Inclusion Survey 2025.</p>
+                            <a href="./news/financial-inclusion-survey-2025/index.html" class="mt-[8px] inline-flex w-fit items-center gap-[6px] border-b border-[#10284c] pb-[2px] text-[13px] font-semibold text-[#10284c] no-underline transition-colors duration-200 hover:text-[#008b94]"
+                                aria-label="Read more about Bangladesh National Financial Inclusion Survey 2025">Read More <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="group grid min-w-0 grid-cols-[minmax(0,0.41fr)_minmax(0,0.59fr)] items-start gap-[15px] lg:gap-[17px] xl:border-r xl:border-[#d2d7e1] xl:pr-[16px] xl:last:border-r-0 xl:last:pr-0">
+                        <a href="./news/social-protection-ending-child-marriage/index.html" aria-label="Read: Leveraging Social Protection for Ending Child Marriage" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#071a42]"><img src="./images/news/social-protection-ending-child-marriage.png" alt="Leveraging Social Protection for Ending Child Marriage — RAPID event group photograph" loading="lazy" decoding="async" style="object-fit:contain" class="block aspect-[1.46/1] w-full bg-[#f5f7fb] object-contain transition-transform duration-300 ease-out group-hover:scale-[1.025] motion-reduce:transition-none motion-reduce:transform-none"></a>
+                        <div class="min-w-0">
+                            <p class="m-0 font-[Georgia] text-[clamp(12px,.91vw,15px)] leading-[1.2] text-[#46536a]">Consultation Workshop</p>
+                            <h3 class="mb-0 mt-[5px] font-[Georgia] text-[clamp(18px,1.3vw,23px)] font-bold leading-[1.12] text-[#10284c]"><a href="./news/social-protection-ending-child-marriage/index.html" class="text-[#10284c] no-underline hover:text-[#087d83] focus-visible:underline">Leveraging Social Protection for Ending Child Marriage</a></h3>
+                            <p class="mb-0 mt-[5px] font-[Georgia] text-[clamp(13px,.96vw,16px)] leading-[1.26] text-[#344258]">Consultation workshop focused on leveraging social protection to address child marriage.</p>
+                            <a href="./news/social-protection-ending-child-marriage/index.html" class="mt-[8px] inline-flex w-fit items-center gap-[6px] border-b border-[#10284c] pb-[2px] text-[13px] font-semibold text-[#10284c] no-underline transition-colors duration-200 hover:text-[#008b94]"
+                                aria-label="Read more about Leveraging Social Protection for Ending Child Marriage">Read More <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="group grid min-w-0 grid-cols-[minmax(0,0.41fr)_minmax(0,0.59fr)] items-start gap-[15px] lg:gap-[17px] xl:border-r xl:border-[#d2d7e1] xl:pr-[16px] xl:last:border-r-0 xl:last:pr-0">
+                        <a href="./news/competitiveness-dpp-consultation/index.html" aria-label="Read: Draft Development Project Proposal (DPP) Based on the Competitiveness Study of Potential Private Sectors in Bangladesh" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#071a42]"><img src="./images/news/competitiveness-dpp-consultation.png" alt="Draft Development Project Proposal (DPP) Based on the Competitiveness Study of Potential Private Sectors in Bangladesh — RAPID event group photograph" loading="lazy"
+                                decoding="async" style="object-fit:contain" class="block aspect-[1.46/1] w-full bg-[#f5f7fb] object-contain transition-transform duration-300 ease-out group-hover:scale-[1.025] motion-reduce:transition-none motion-reduce:transform-none"></a>
+                        <div class="min-w-0">
+                            <p class="m-0 font-[Georgia] text-[clamp(12px,.91vw,15px)] leading-[1.2] text-[#46536a]">Consultation Workshop</p>
+                            <h3 class="mb-0 mt-[5px] font-[Georgia] text-[clamp(18px,1.3vw,23px)] font-bold leading-[1.12] text-[#10284c]"><a href="./news/competitiveness-dpp-consultation/index.html" class="text-[#10284c] no-underline hover:text-[#087d83] focus-visible:underline">Draft Development Project Proposal (DPP) Based on the Competitiveness Study of Potential Private Sectors in Bangladesh</a></h3>
+                            <p class="mb-0 mt-[5px] font-[Georgia] text-[clamp(13px,.96vw,16px)] leading-[1.26] text-[#344258]">Consultation workshop on the draft Development Project Proposal (DPP) prepared on the basis of the Competitiveness Study of Potential Private Sectors in Bangladesh.</p>
+                            <a href="./news/competitiveness-dpp-consultation/index.html" class="mt-[8px] inline-flex w-fit items-center gap-[6px] border-b border-[#10284c] pb-[2px] text-[13px] font-semibold text-[#10284c] no-underline transition-colors duration-200 hover:text-[#008b94]"
+                                aria-label="Read more about Draft Development Project Proposal (DPP) Based on the Competitiveness Study of Potential Private Sectors in Bangladesh">Read More <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="group grid min-w-0 grid-cols-[minmax(0,0.41fr)_minmax(0,0.59fr)] items-start gap-[15px] lg:gap-[17px] xl:border-r xl:border-[#d2d7e1] xl:pr-[16px] xl:last:border-r-0 xl:last:pr-0">
+                        <a href="./news/budget-fy27-discussion/index.html" aria-label="Read: Reform Signals, Macroeconomic Strains and Implementation Risks" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#071a42]"><img src="./images/news/budget-fy27-discussion.png" alt="Reform Signals, Macroeconomic Strains and Implementation Risks — RAPID event group photograph" loading="lazy" decoding="async" style="object-fit:contain" class="block aspect-[1.46/1] w-full bg-[#f5f7fb] object-contain transition-transform duration-300 ease-out group-hover:scale-[1.025] motion-reduce:transition-none motion-reduce:transform-none"></a>
+                        <div class="min-w-0">
+                            <p class="m-0 font-[Georgia] text-[clamp(12px,.91vw,15px)] leading-[1.2] text-[#46536a]">Budget FY27 Discussion</p>
+                            <h3 class="mb-0 mt-[5px] font-[Georgia] text-[clamp(18px,1.3vw,23px)] font-bold leading-[1.12] text-[#10284c]"><a href="./news/budget-fy27-discussion/index.html" class="text-[#10284c] no-underline hover:text-[#087d83] focus-visible:underline">Reform Signals, Macroeconomic Strains and Implementation Risks</a></h3>
+                            <p class="mb-0 mt-[5px] font-[Georgia] text-[clamp(13px,.96vw,16px)] leading-[1.26] text-[#344258]">Budget FY27 discussion focusing on reform signals, macroeconomic strains and implementation risks.</p>
+                            <a href="./news/budget-fy27-discussion/index.html" class="mt-[8px] inline-flex w-fit items-center gap-[6px] border-b border-[#10284c] pb-[2px] text-[13px] font-semibold text-[#10284c] no-underline transition-colors duration-200 hover:text-[#008b94]" aria-label="Read more about Reform Signals, Macroeconomic Strains and Implementation Risks">Read More <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="group grid min-w-0 grid-cols-[minmax(0,0.41fr)_minmax(0,0.59fr)] items-start gap-[15px] lg:gap-[17px] xl:border-r xl:border-[#d2d7e1] xl:pr-[16px] xl:last:border-r-0 xl:last:pr-0">
+                        <a href="./news/missing-revenues-bangladesh/index.html" aria-label="Read: Missing Revenues in Bangladesh: Tax Potential, Gaps, and Distributional Consequences" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#071a42]"><img src="./images/news/missing-revenues-bangladesh-thumb.jpg" alt="RAPID and Friedrich-Ebert-Stiftung Bangladesh dissemination event on Missing Revenues in Bangladesh, 21 November 2026" loading="lazy" decoding="async" class="block aspect-[1.46/1] w-full bg-[#f5f7fb] object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.025] motion-reduce:transition-none motion-reduce:transform-none"></a>
+                        <div class="min-w-0">
+                            <p class="m-0 font-[Georgia] text-[clamp(12px,.91vw,15px)] leading-[1.2] text-[#46536a]">Dissemination Event <span class="mx-[4px] text-[#9aa3b2]">|</span> 21 November 2026</p>
+                            <h3 class="mb-0 mt-[5px] font-[Georgia] text-[clamp(18px,1.3vw,23px)] font-bold leading-[1.12] text-[#10284c]"><a href="./news/missing-revenues-bangladesh/index.html" class="text-[#10284c] no-underline hover:text-[#087d83] focus-visible:underline">Missing Revenues in Bangladesh: Tax Potential, Gaps, and Distributional Consequences</a></h3>
+                            <p class="mb-0 mt-[5px] font-[Georgia] text-[clamp(13px,.96vw,16px)] leading-[1.26] text-[#344258]">RAPID and FES Bangladesh brought together policymakers, academics and media representatives to discuss Bangladesh’s untapped tax potential, revenue mobilisation challenges and distributional implications.</p>
+                            <a href="./news/missing-revenues-bangladesh/index.html" class="mt-[8px] inline-flex w-fit items-center gap-[6px] border-b border-[#10284c] pb-[2px] text-[13px] font-semibold text-[#10284c] no-underline transition-colors duration-200 hover:text-[#008b94]"
+                                aria-label="Read more about Missing Revenues in Bangladesh">Read More <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                </div>
+                <!-- END USER-SUPPLIED RAPID EVENTS -->
+
+                <!-- SECTION 3.3 - THREE SEPARATE BORDERED PUBLICATION AND NEWS CARDS -->
+                <div class="rapid-news-extra-grid mt-[18px] grid grid-cols-1 gap-[14px] border-y border-[#b9c3d5] py-[14px] md:grid-cols-2 xl:grid-cols-3">
+                    <article class="group grid min-w-0 grid-cols-[minmax(0,0.41fr)_minmax(0,0.59fr)] items-start gap-[15px] lg:gap-[17px] xl:border-r xl:border-[#d2d7e1] xl:pr-[16px] xl:last:border-r-0 xl:last:pr-0">
+                        <a href="https://www.rapidbd.org/learning-and-professional-growth-inspired-by-the-jack-lovell-fellowship/" aria-label="Read: RAPID workshop group photograph from the project image collection" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c285d]"><img src="./images/lecture-1.png" alt="RAPID workshop group photograph from the project image collection" loading="lazy" decoding="async" class="block aspect-[1.46/1] w-full object-cover object-center transition-transform duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover:scale-[1.025]"></a>
+                        <div class="min-w-0">
+                            <p class="m-0 inline-flex items-center gap-[7px] font-[Georgia] text-[clamp(12px,.91vw,15px)] leading-[1.2] text-[#303950]"><svg aria-hidden="true" class="h-[17px] w-[17px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg>
+                                <time datetime="2026-09-26">26 September 2026</time>
+                            </p>
+                            <h3 class="mb-0 mt-[5px] font-[Georgia] text-[clamp(18px,1.3vw,23px)] font-bold leading-[1.12] text-black"><a href="https://www.rapidbd.org/learning-and-professional-growth-inspired-by-the-jack-lovell-fellowship/" class="text-black no-underline transition-colors duration-200 ease-out motion-reduce:transition-none group-hover:text-[#008b94] group-focus-within:text-[#008b94] focus-visible:underline">Learning and Professional Growth: The Jack Lovell Fellowship</a></h3>
+                            <p class="mb-0 mt-[5px] font-[Georgia] text-[clamp(13px,.96vw,16px)] leading-[1.26] text-[#283146]">A RAPID workshop explored research, responsible AI and lessons from the Jack Lovell Fellowship.</p>
+                        </div>
+                    </article>
+                    <article class="group grid min-w-0 grid-cols-[minmax(0,0.41fr)_minmax(0,0.59fr)] items-start gap-[15px] lg:gap-[17px] xl:border-r xl:border-[#d2d7e1] xl:pr-[16px] xl:last:border-r-0 xl:last:pr-0">
+                        <a href="./rapid-monthly-newsletter/index.html" aria-label="Read: RAPID DISPATCH September 2026 newsletter cover" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c285d]"><img src="./images/dispatch-september-2026-original.webp" alt="RAPID DISPATCH September 2026 newsletter cover" loading="lazy" decoding="async" class="block aspect-[1.46/1] w-full object-contain bg-[#f5f7fb] p-[4px] transition-transform duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover:scale-[1.025]"></a>
+                        <div class="min-w-0">
+                            <p class="m-0 inline-flex items-center gap-[7px] font-[Georgia] text-[clamp(12px,.91vw,15px)] leading-[1.2] text-[#303950]"><svg aria-hidden="true" class="h-[17px] w-[17px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg>
+                                <time datetime="2026-09">September 2026</time>
+                            </p>
+                            <h3 class="mb-0 mt-[5px] font-[Georgia] text-[clamp(18px,1.3vw,23px)] font-bold leading-[1.12] text-black"><a href="./rapid-monthly-newsletter/index.html" class="text-black no-underline transition-colors duration-200 ease-out motion-reduce:transition-none group-hover:text-[#008b94] group-focus-within:text-[#008b94] focus-visible:underline">RAPID DISPATCH — September 2026 Edition</a></h3>
+                            <p class="mb-0 mt-[5px] font-[Georgia] text-[clamp(13px,.96vw,16px)] leading-[1.26] text-[#283146]">Explore the September edition featuring RAPID research, events and policy engagement.</p>
+                        </div>
+                    </article>
+                    <article class="group grid min-w-0 grid-cols-[minmax(0,0.41fr)_minmax(0,0.59fr)] items-start gap-[15px] lg:gap-[17px] xl:border-r xl:border-[#d2d7e1] xl:pr-[16px] xl:last:border-r-0 xl:last:pr-0">
+                        <a href="./policy-briefs/index.html?id=rap-001" aria-label="Read: RAPID November 2026 policy brief cover on the banking sector crisis" class="block min-w-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c285d]"><img src="./images/Policy Brief/policy november 2026.png" alt="RAPID November 2026 policy brief cover on the banking sector crisis" loading="lazy" decoding="async" class="block aspect-[1.46/1] w-full object-contain bg-[#f5f7fb] p-[4px] transition-transform duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover:scale-[1.025]"></a>
+                        <div class="min-w-0">
+                            <p class="m-0 inline-flex items-center gap-[7px] font-[Georgia] text-[clamp(12px,.91vw,15px)] leading-[1.2] text-[#303950]"><svg aria-hidden="true" class="h-[17px] w-[17px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg>
+                                <time datetime="2026-11">November 2026</time>
+                            </p>
+                            <h3 class="mb-0 mt-[5px] font-[Georgia] text-[clamp(18px,1.3vw,23px)] font-bold leading-[1.12] text-black"><a href="./policy-briefs/index.html?id=rap-001" class="text-black no-underline transition-colors duration-200 ease-out motion-reduce:transition-none group-hover:text-[#008b94] group-focus-within:text-[#008b94] focus-visible:underline">Banking Sector Crisis: From Recognition to Resolution</a></h3>
+                            <p class="mb-0 mt-[5px] font-[Georgia] text-[clamp(13px,.96vw,16px)] leading-[1.26] text-[#283146]">RAPID’s latest policy brief examines banking-sector challenges and directions for reform.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- ========================================== SECTION 3 END - LATEST NEWS ========================================== -->
+
+
+
+
+
+
+
+        <!-- ========================================== SECTION 4 START - LATEST PUBLICATIONS (EDITORIAL TWO-COLUMN) ========================================== -->
+        <section id="section4-publications" class="w-full bg-white pt-[16px] pb-[32px] md:pt-[20px] md:pb-[42px]">
+            <div class="mx-auto max-w-[1600px] px-5 md:px-8 xl:px-10">
+                <div class="mx-auto max-w-[1100px] text-center">
+                    <h2 id="rapid-publications-title" class="font-[Georgia] text-[42px] font-bold leading-none tracking-[-0.02em] text-[#08295b] md:text-[58px]">Publications</h2>
+
+                </div>
+
+                <div class="mt-[25px] grid grid-cols-1 gap-10 lg:grid-cols-[1fr_1px_1fr] xl:gap-12 md:mt-[30px]">
+                    <div>
+                        <div class="mb-6">
+                            <div class="flex items-center gap-4">
+                                <h3 class="font-[Georgia] text-[34px] font-bold leading-none text-[#08295b] md:text-[38px]">Policy Brief</h3>
+                                <span class="mt-1 h-[4px] flex-1 bg-[#1fa4a8]"></span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <a href="./policy-briefs/details.html?id=rap-001" class="group flex gap-5 rounded-xl border border-transparent px-3 py-3 transition duration-300 hover:-translate-y-1 hover:border-[#d9e4f2] hover:bg-[#f8fbff] hover:shadow-[0_14px_32px_rgba(8,41,91,0.10)]">
+                                <div class="w-[104px] shrink-0 overflow-hidden rounded-md border border-[#e4e7ec] bg-white shadow-sm">
+                                    <img src="./images/publications-portrait/policy-november-2026.png" alt="Bangladesh’s Banking Sector Crisis: From Recognition to Resolution" class="h-[132px] w-full bg-white object-contain transition duration-300 group-hover:scale-[1.04]">
+                                </div>
+                                <div class="flex min-w-0 flex-1 flex-col justify-center">
+                                    <h4 class="font-[Georgia] text-[22px] font-bold leading-[1.25] text-[#08295b] transition duration-300 group-hover:text-[#0f4c81]">Bangladesh’s Banking Sector Crisis: From Recognition to Resolution</h4>
+                                    <p class="mt-2 text-[14px] font-medium leading-[1.45] text-[#475467]">Md Deen Islam</p>
+                                    <p class="mt-1 text-[14px] font-medium text-[#667085]">November 2026</p>
+                                </div>
+                            </a>
+
+                            <div class="h-px w-full bg-[#e4e7ec]"></div>
+
+                            <a href="./policy-briefs/details.html?id=rap-002" class="group flex gap-5 rounded-xl border border-transparent px-3 py-3 transition duration-300 hover:-translate-y-1 hover:border-[#d9e4f2] hover:bg-[#f8fbff] hover:shadow-[0_14px_32px_rgba(8,41,91,0.10)]">
+                                <div class="w-[104px] shrink-0 overflow-hidden rounded-md border border-[#e4e7ec] bg-white shadow-sm">
+                                    <img src="./images/publications-portrait/policy-october-2026.png" alt="A Decade of Social Protection Reform in Bangladesh: What Did the NSSS Achieve?" class="h-[132px] w-full bg-white object-contain transition duration-300 group-hover:scale-[1.04]">
+                                </div>
+                                <div class="flex min-w-0 flex-1 flex-col justify-center">
+                                    <h4 class="font-[Georgia] text-[22px] font-bold leading-[1.25] text-[#08295b] transition duration-300 group-hover:text-[#0f4c81]">A Decade of Social Protection Reform in Bangladesh: What Did the NSSS Achieve?</h4>
+                                    <p class="mt-2 text-[14px] font-medium leading-[1.45] text-[#475467]">Mohammad Abdur Razzaque, Abu Eusuf</p>
+                                    <p class="mt-1 text-[14px] font-medium text-[#667085]">October 2026</p>
+                                </div>
+                            </a>
+
+                            <div class="h-px w-full bg-[#e4e7ec]"></div>
+
+                            <a href="./policy-briefs/details.html?id=rap-004" class="group flex gap-5 rounded-xl border border-transparent px-3 py-3 transition duration-300 hover:-translate-y-1 hover:border-[#d9e4f2] hover:bg-[#f8fbff] hover:shadow-[0_14px_32px_rgba(8,41,91,0.10)]">
+                                <div class="w-[104px] shrink-0 overflow-hidden rounded-md border border-[#e4e7ec] bg-white shadow-sm">
+                                    <img src="./images/publications-portrait/policy-july-2026.png" alt="Untapped Revenue Potential in Bangladesh: Tax Compliance, Equity and Reform" class="h-[132px] w-full bg-white object-contain transition duration-300 group-hover:scale-[1.04]">
+                                </div>
+                                <div class="flex min-w-0 flex-1 flex-col justify-center">
+                                    <h4 class="font-[Georgia] text-[22px] font-bold leading-[1.25] text-[#08295b] transition duration-300 group-hover:text-[#0f4c81]">Untapped Revenue Potential in Bangladesh: Tax Compliance, Equity and Reform</h4>
+                                    <p class="mt-2 text-[14px] font-medium leading-[1.45] text-[#475467]">Mohammad Abdur Razzaque, Md. Deen Islam, Tahsin Rifat</p>
+                                    <p class="mt-1 text-[14px] font-medium text-[#667085]">July 2026</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hidden lg:block w-px bg-[#d0d5dd]"></div>
+
+                    <div>
+                        <div class="mb-6">
+                            <div class="flex items-center gap-4">
+                                <h3 class="font-[Georgia] text-[34px] font-bold leading-none text-[#08295b] md:text-[38px]">Working Paper</h3>
+                                <span class="mt-1 h-[4px] flex-1 bg-[#f79009]"></span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <a href="./working-papers/details.html?id=wp-missing-revenues-june-2026" class="group flex gap-5 rounded-xl border border-transparent px-3 py-3 transition duration-300 hover:-translate-y-1 hover:border-[#d9e4f2] hover:bg-[#f8fbff] hover:shadow-[0_14px_32px_rgba(8,41,91,0.10)]">
+                                <div class="w-[104px] shrink-0 overflow-hidden rounded-md border border-[#e4e7ec] bg-white shadow-sm">
+                                    <img src="./images/publications-working-previews/wp-june-2026.png" alt="Missing Revenues in Bangladesh" class="h-[132px] w-full object-cover transition duration-300 group-hover:scale-[1.04]">
+                                </div>
+                                <div class="flex min-w-0 flex-1 flex-col justify-center">
+                                    <h4 class="font-[Georgia] text-[22px] font-bold leading-[1.25] text-[#08295b] transition duration-300 group-hover:text-[#0f4c81]">Missing Revenues in Bangladesh</h4>
+                                    <p class="mt-2 text-[14px] font-medium leading-[1.45] text-[#475467]">Mohammad Abdur Razzaque, Md. Deen Islam, Tahsin Rifat</p>
+                                    <p class="mt-1 text-[14px] font-medium text-[#667085]">June 2026</p>
+                                </div>
+                            </a>
+
+                            <div class="h-px w-full bg-[#e4e7ec]"></div>
+
+                            <a href="./working-papers/details.html?id=wp-export-pricing-may-2026" class="group flex gap-5 rounded-xl border border-transparent px-3 py-3 transition duration-300 hover:-translate-y-1 hover:border-[#d9e4f2] hover:bg-[#f8fbff] hover:shadow-[0_14px_32px_rgba(8,41,91,0.10)]">
+                                <div class="w-[104px] shrink-0 overflow-hidden rounded-md border border-[#e4e7ec] bg-white shadow-sm">
+                                    <img src="./images/publications-working-previews/wp-may-2026.png" alt="Export Pricing in Preferential and Non-Preferential Markets" class="h-[132px] w-full object-cover transition duration-300 group-hover:scale-[1.04]">
+                                </div>
+                                <div class="flex min-w-0 flex-1 flex-col justify-center">
+                                    <h4 class="font-[Georgia] text-[22px] font-bold leading-[1.25] text-[#08295b] transition duration-300 group-hover:text-[#0f4c81]">Export Pricing in Preferential and Non-Preferential Markets</h4>
+                                    <p class="mt-2 text-[14px] font-medium leading-[1.45] text-[#475467]">Mohammad Abdur Razzaque, Jillur Rahman, Syful Islam, Ashfaqul Chowdhury</p>
+                                    <p class="mt-1 text-[14px] font-medium text-[#667085]">May 2026</p>
+                                </div>
+                            </a>
+
+                            <div class="h-px w-full bg-[#e4e7ec]"></div>
+
+                            <a href="./working-papers/details.html?id=wp-rcep-april-2026" class="group flex gap-5 rounded-xl border border-transparent px-3 py-3 transition duration-300 hover:-translate-y-1 hover:border-[#d9e4f2] hover:bg-[#f8fbff] hover:shadow-[0_14px_32px_rgba(8,41,91,0.10)]">
+                                <div class="w-[104px] shrink-0 overflow-hidden rounded-md border border-[#e4e7ec] bg-white shadow-sm">
+                                    <img src="./images/publications-working-previews/wp-april-2026.png" alt="Assessing the Potential Economic Impact of RCEP Accession on Bangladesh" class="h-[132px] w-full object-cover transition duration-300 group-hover:scale-[1.04]">
+                                </div>
+                                <div class="flex min-w-0 flex-1 flex-col justify-center">
+                                    <h4 class="font-[Georgia] text-[22px] font-bold leading-[1.25] text-[#08295b] transition duration-300 group-hover:text-[#0f4c81]">Assessing the Potential Economic Impact of RCEP Accession on Bangladesh</h4>
+                                    <p class="mt-2 text-[14px] font-medium leading-[1.45] text-[#475467]">Mohammad Abdur Razzaque, Syful Islam, Rakin Uz Zaman</p>
+                                    <p class="mt-1 text-[14px] font-medium text-[#667085]">April 2026</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-[32px] text-center md:mt-[38px]">
+                    <a href="./publications/index.html" class="inline-flex items-center justify-center gap-3 rounded-md bg-[#08295b] px-8 py-4 font-[Georgia] text-[18px] font-bold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-[#0c3979] hover:shadow-[0_14px_26px_rgba(8,41,91,0.18)]">
+                        <span>Explore Publications</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- ========================================== SECTION 4 END - LATEST PUBLICATIONS ========================================== -->
+
+        <!-- HOMEPAGE DEVELOPMENT LETTERS: FEATURED ISSUE -->
+        <section id="section-development-letters-home" class="rapid-dl-home" aria-labelledby="rapid-dlh-title">
+            <div class="rapid-dl-home__feature">
+                <div class="rapid-dl-home__copy">
+                    <h2 id="rapid-dlh-title">Development Letters</h2>
+                    <div class="rapid-dl-home__issue">
+                        <p class="rapid-dl-home__eyebrow">Latest issue / Volume 7, Issue 2</p>
+                        <p class="rapid-dl-home__date"><time datetime="2026-10">October 2026</time></p>
+                    </div>
+                    <div class="rapid-dl-home__actions">
+                        <a class="rapid-dl-home__primary" href="./development-letters/index.html#current-issue">View latest issue <span aria-hidden="true">→</span></a>
+                        <a class="rapid-dl-home__secondary" href="./development-letters/index.html#all-issues">Browse all issues <span aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+                <div class="rapid-dl-home__art">
+                    <a href="./development-letters/index.html#current-issue" aria-label="Read Development Letters, October 2026 issue">
+                        <img src="./assets/development-letters/2026-2.png" width="725" height="1024" alt="Development Letters, volume 7, issue 2 cover" loading="lazy" decoding="async">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== DEVELOPMENT PARTNERS START ========================================== -->
+        <!-- Original RAPID partner logos; Tailwind CSS v4 and Vanilla JS only. -->
+        <section id="section-development-partners" aria-labelledby="development-partners-title" class="relative w-full overflow-hidden border-y border-[#e1e7ef] bg-white py-[9px] sm:py-[11px]">
+            <div class="mx-auto flex w-full max-w-[1900px] flex-col items-center gap-[9px] px-[18px] sm:px-[25px] lg:flex-row lg:gap-[22px] lg:px-[clamp(28px,2.5vw,48px)]">
+                <div class="w-full shrink-0 text-center lg:w-[285px] lg:text-left">
+                    <p class="mb-[4px] text-[10px] font-bold uppercase tracking-[0.14em] text-[#008b94]">PROGRESS THROUGH PARTNERSHIP</p>
+                    <h2 id="development-partners-title" class="m-0 font-[Georgia] text-[clamp(18px,1.45vw,23px)] font-bold leading-[1.17] tracking-[-0.02em] text-[#08295b]">Development Partners &amp; Collaborators</h2>
+                </div>
+                <div id="rapid-partners-window" aria-label="Development partner logos scrolling continuously from right to left" class="relative h-[62px] w-full min-w-0 flex-1 overflow-hidden [mask-image:linear-gradient(to_right,transparent_0%,black_7%,black_93%,transparent_100%)] [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_7%,black_93%,transparent_100%)]"
+                    tabindex="0">
+                    <div id="rapid-partners-track" class="flex h-full w-max items-center [will-change:transform]">
+                        <div data-partners-first class="flex h-full shrink-0 items-center gap-[16px] pr-[16px]">
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="Friedrich Ebert Stiftung">
+                                <img src="./assets/images/partner-fes-clear.png" alt="Friedrich Ebert Stiftung" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[48px] max-w-[71px] select-none object-contain">
+                            </div>
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="International Labour Organization">
+                                <img src="./assets/images/partner-ilo-clear.png" alt="International Labour Organization" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[48px] max-w-[145px] select-none object-contain">
+                            </div>
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="United Nations Development Programme">
+                                <img src="./assets/images/img-29.webp" alt="United Nations Development Programme" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[50px] max-w-[55px] select-none object-contain">
+                            </div>
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="UNICEF">
+                                <img src="./assets/images/img-30.webp" alt="UNICEF" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[49px] max-w-[133px] select-none object-contain">
+                            </div>
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="World Bank">
+                                <img src="./assets/images/img-31.webp" alt="World Bank" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[45px] max-w-[155px] select-none object-contain">
+                            </div>
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="Government of Bangladesh">
+                                <img src="./assets/images/img-32.webp" alt="Government of Bangladesh" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[53px] max-w-[58px] select-none object-contain">
+                            </div>
+                        </div>
+                        <div aria-hidden="true" class="flex h-full shrink-0 items-center gap-[16px] pr-[16px]">
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="Friedrich Ebert Stiftung">
+                                <img src="./assets/images/partner-fes-clear.png" alt="" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[48px] max-w-[71px] select-none object-contain">
+                            </div>
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="International Labour Organization">
+                                <img src="./assets/images/partner-ilo-clear.png" alt="" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[48px] max-w-[145px] select-none object-contain">
+                            </div>
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="United Nations Development Programme">
+                                <img src="./assets/images/img-29.webp" alt="" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[50px] max-w-[55px] select-none object-contain">
+                            </div>
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="UNICEF">
+                                <img src="./assets/images/img-30.webp" alt="" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[49px] max-w-[133px] select-none object-contain">
+                            </div>
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="World Bank">
+                                <img src="./assets/images/img-31.webp" alt="" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[45px] max-w-[155px] select-none object-contain">
+                            </div>
+                            <div class="flex h-[62px] w-[166px] shrink-0 items-center justify-center px-[9px]" role="img" aria-label="Government of Bangladesh">
+                                <img src="./assets/images/img-32.webp" alt="" loading="eager" decoding="async" draggable="false" class="block h-auto w-auto max-h-[53px] max-w-[58px] select-none object-contain">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ========================================== DEVELOPMENT PARTNERS END ========================================== -->
+
+
+
+        <!-- ==========================================
+             RAPID DISPATCH — INTERACTIVE HOME FEATURE
+             Placed directly before RAPID Spotlight.
+        ========================================== -->
+        <!-- ========================================== MONTHLY NEWSLETTER START ========================================== -->
+        <section id="section-dispatch-home" class="rapid-dispatch-home" aria-labelledby="rdh-section-title">
+            <div class="rdh-shell">
+                <header class="rdh-heading">
+                    <h2 id="rdh-section-title">Monthly Newsletter</h2>
+                    <a class="rdh-view-all" href="./rapid-monthly-newsletter/index.html">
+                        View all issues <svg class="rdh-arrow" viewBox="0 0 22 16" width="20" height="16" fill="none" aria-hidden="true"><path d="M2 8h17m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </header>
+                <div class="rdh-gallery">
+                    <article class="rdh-card">
+                        <a href="./RAPID_Newsletter_PDFs/DISPATCH_2026-09.pdf" class="rdh-issue-link" target="_blank" rel="noopener noreferrer" aria-label="View Issue: September 2026 (PDF, opens in a new tab)">
+                            <div class="rdh-cover-frame">
+                                <img src="./assets/images/dispatch-september-2026-original.webp" alt="" width="1300" height="1839" loading="lazy" decoding="async">
+                            </div>
+                            <div class="rdh-issue-copy">
+                                <h3><time datetime="2026-09">September 2026</time></h3>
+                                <span class="rdh-issue-cta">View Issue <svg class="rdh-arrow" viewBox="0 0 22 16" width="20" height="16" fill="none" aria-hidden="true"><path d="M2 8h17m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="rdh-card">
+                        <a href="./RAPID_Newsletter_PDFs/DISPATCH_2026-08.pdf" class="rdh-issue-link" target="_blank" rel="noopener noreferrer" aria-label="View Issue: August 2026 (PDF, opens in a new tab)">
+                            <div class="rdh-cover-frame">
+                                <img src="./assets/images/img-09.webp" alt="" width="637" height="900" loading="lazy" decoding="async">
+                            </div>
+                            <div class="rdh-issue-copy">
+                                <h3><time datetime="2026-08">August 2026</time></h3>
+                                <span class="rdh-issue-cta">View Issue <svg class="rdh-arrow" viewBox="0 0 22 16" width="20" height="16" fill="none" aria-hidden="true"><path d="M2 8h17m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="rdh-card">
+                        <a href="./RAPID_Newsletter_PDFs/DISPATCH_2026-07.pdf" class="rdh-issue-link" target="_blank" rel="noopener noreferrer" aria-label="View Issue: July 2026 (PDF, opens in a new tab)">
+                            <div class="rdh-cover-frame">
+                                <img src="./assets/images/img-10.webp" alt="" width="637" height="900" loading="lazy" decoding="async">
+                            </div>
+                            <div class="rdh-issue-copy">
+                                <h3><time datetime="2026-07">July 2026</time></h3>
+                                <span class="rdh-issue-cta">View Issue <svg class="rdh-arrow" viewBox="0 0 22 16" width="20" height="16" fill="none" aria-hidden="true"><path d="M2 8h17m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="rdh-card">
+                        <a href="./RAPID_Newsletter_PDFs/DISPATCH_2026-06.pdf" class="rdh-issue-link" target="_blank" rel="noopener noreferrer" aria-label="View Issue: June 2026 (PDF, opens in a new tab)">
+                            <div class="rdh-cover-frame">
+                                <img src="./assets/images/img-11.webp" alt="" width="637" height="900" loading="lazy" decoding="async">
+                            </div>
+                            <div class="rdh-issue-copy">
+                                <h3><time datetime="2026-06">June 2026</time></h3>
+                                <span class="rdh-issue-cta">View Issue <svg class="rdh-arrow" viewBox="0 0 22 16" width="20" height="16" fill="none" aria-hidden="true"><path d="M2 8h17m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- ========================================== MONTHLY NEWSLETTER END ========================================== -->
+
+        <!-- ========================================== RAPID SPOTLIGHT START ========================================== -->
+        <!-- Four real RAPID Watch videos; click a card to open the embedded player. -->
+        <section id="section-spotlight" aria-labelledby="rapid-spotlight-title" class="w-full bg-[#F0F0F8] px-[18px] py-[38px] sm:px-[28px] sm:py-[48px] lg:px-[46px] lg:py-[54px]">
+            <div class="mx-auto w-full max-w-[1520px]">
+                <div class="mb-[27px] flex flex-col gap-[10px] sm:mb-[32px] sm:flex-row sm:items-end sm:justify-between sm:gap-[22px]">
+                    <div class="min-w-0">
+                        <h2 id="rapid-spotlight-title" class="m-0 font-[Georgia] text-[clamp(32px,3vw,47px)] font-bold leading-[1.1] tracking-[-0.025em] text-[#08295b]">RAPID Spotlight</h2>
+                    </div>
+                    <a href="./rapid-spotlight/index.html#spotlight-library" class="inline-flex shrink-0 items-center gap-[9px] self-start border-b border-[#b8c3d5] pb-[6px] font-[Georgia] text-[15px] font-bold text-[#08295b] no-underline transition-colors duration-300 hover:border-[#008b94] hover:text-[#008b94] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008b94] sm:mb-[4px] sm:self-end">View All Spotlight <span aria-hidden="true" class="font-sans text-[21px] leading-none">→</span></a>
+                </div>
+                <div class="grid grid-cols-1 items-stretch gap-[16px] sm:grid-cols-2 sm:gap-[18px] lg:grid-cols-4 lg:gap-[18px]">
+                    <article class="group flex h-full min-w-0 flex-col overflow-hidden rounded-[10px] border border-[#dfe4ec] bg-white shadow-[0_7px_20px_rgba(11,30,64,0.055)] transition-all duration-300 ease-out hover:-translate-y-[5px] hover:border-[#b8d9db] hover:shadow-[0_17px_35px_rgba(8,41,91,0.15)]">
+                        <button type="button" class="rapid-spotlight-video-trigger flex h-full w-full flex-col text-left focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-[#008b94]" data-video-url="https://www.facebook.com/reel/1041458458842973"
+                            data-video-title="Can Bangladesh Protect Its Urban Poor?" aria-label="Play video: Can Bangladesh Protect Its Urban Poor?">
+                        <span class="relative block aspect-video w-full shrink-0 overflow-hidden bg-[#e5ebf2]">
+                            <img src="./images/img-48.webp" alt="RAPID Watch video on urban poverty in Bangladesh" loading="lazy" decoding="async" class="block h-full w-full object-cover object-center transition-transform duration-500 ease-out motion-reduce:transition-none group-hover:scale-[1.045]">
+                            <span aria-hidden="true" class="absolute inset-0 bg-[#031b39]/[0.04] transition-colors duration-300 group-hover:bg-[#031b39]/[0.17]"></span>
+                            <span aria-hidden="true" class="absolute left-1/2 top-1/2 grid h-[54px] w-[54px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/80 bg-white/90 text-[#08295b] shadow-[0_5px_20px_rgba(0,0,0,0.17)] transition-all duration-300 group-hover:scale-[1.10] group-hover:bg-[#008b94] group-hover:text-white">
+                                <svg class="h-[21px] w-[21px] translate-x-[2px]" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l10.7-6.5z"/></svg>
+                            </span>
+                        </span>
+                        <span class="flex w-full flex-1 flex-col px-[18px] pb-[22px] pt-[19px]">
+                            <span class="block font-[Georgia] text-[clamp(18px,1.36vw,22px)] font-bold leading-[1.2] text-[#092758] transition-colors duration-300 group-hover:text-[#008b94]">Can Bangladesh Protect Its Urban Poor?</span>
+                            <span class="mt-[13px] block text-[13px] leading-[1.6] text-[#536071] sm:text-[14px]">A closer look at urban poverty, social protection, and the challenges facing vulnerable families.</span>
+                        </span>
+                    </button>
+                    </article>
+                    <article class="group flex h-full min-w-0 flex-col overflow-hidden rounded-[10px] border border-[#dfe4ec] bg-white shadow-[0_7px_20px_rgba(11,30,64,0.055)] transition-all duration-300 ease-out hover:-translate-y-[5px] hover:border-[#b8d9db] hover:shadow-[0_17px_35px_rgba(8,41,91,0.15)]">
+                        <button type="button" class="rapid-spotlight-video-trigger flex h-full w-full flex-col text-left focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-[#008b94]" data-video-url="https://www.facebook.com/share/v/19WYdpn9hX/"
+                            data-video-title="Digital Product Passport: Bangladesh RMG Ready?" aria-label="Play video: Digital Product Passport: Bangladesh RMG Ready?">
+                        <span class="relative block aspect-video w-full shrink-0 overflow-hidden bg-[#e5ebf2]">
+                            <img src="./images/img-45.webp" alt="RAPID Watch video about Digital Product Passport and Bangladesh" loading="lazy" decoding="async" class="block h-full w-full object-cover object-center transition-transform duration-500 ease-out motion-reduce:transition-none group-hover:scale-[1.045]">
+                            <span aria-hidden="true" class="absolute inset-0 bg-[#031b39]/[0.04] transition-colors duration-300 group-hover:bg-[#031b39]/[0.17]"></span>
+                            <span aria-hidden="true" class="absolute left-1/2 top-1/2 grid h-[54px] w-[54px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/80 bg-white/90 text-[#08295b] shadow-[0_5px_20px_rgba(0,0,0,0.17)] transition-all duration-300 group-hover:scale-[1.10] group-hover:bg-[#008b94] group-hover:text-white">
+                                <svg class="h-[21px] w-[21px] translate-x-[2px]" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l10.7-6.5z"/></svg>
+                            </span>
+                        </span>
+                        <span class="flex w-full flex-1 flex-col px-[18px] pb-[22px] pt-[19px]">
+                            <span class="block font-[Georgia] text-[clamp(18px,1.36vw,22px)] font-bold leading-[1.2] text-[#092758] transition-colors duration-300 group-hover:text-[#008b94]">Digital Product Passport: Bangladesh RMG Ready?</span>
+                            <span class="mt-[13px] block text-[13px] leading-[1.6] text-[#536071] sm:text-[14px]">What new European product requirements could mean for Bangladesh’s apparel industry.</span>
+                        </span>
+                    </button>
+                    </article>
+                    <article class="group flex h-full min-w-0 flex-col overflow-hidden rounded-[10px] border border-[#dfe4ec] bg-white shadow-[0_7px_20px_rgba(11,30,64,0.055)] transition-all duration-300 ease-out hover:-translate-y-[5px] hover:border-[#b8d9db] hover:shadow-[0_17px_35px_rgba(8,41,91,0.15)]">
+                        <button type="button" class="rapid-spotlight-video-trigger flex h-full w-full flex-col text-left focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-[#008b94]" data-video-url="https://www.facebook.com/reel/4531319243747218"
+                            data-video-title="Inflation vs Wages: What Happened to Purchasing Power?" aria-label="Play video: Inflation vs Wages: What Happened to Purchasing Power?">
+                        <span class="relative block aspect-video w-full shrink-0 overflow-hidden bg-[#e5ebf2]">
+                            <img src="./images/img-46.webp" alt="RAPID Watch video about inflation and wage growth" loading="lazy" decoding="async" class="block h-full w-full object-cover object-center transition-transform duration-500 ease-out motion-reduce:transition-none group-hover:scale-[1.045]">
+                            <span aria-hidden="true" class="absolute inset-0 bg-[#031b39]/[0.04] transition-colors duration-300 group-hover:bg-[#031b39]/[0.17]"></span>
+                            <span aria-hidden="true" class="absolute left-1/2 top-1/2 grid h-[54px] w-[54px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/80 bg-white/90 text-[#08295b] shadow-[0_5px_20px_rgba(0,0,0,0.17)] transition-all duration-300 group-hover:scale-[1.10] group-hover:bg-[#008b94] group-hover:text-white">
+                                <svg class="h-[21px] w-[21px] translate-x-[2px]" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l10.7-6.5z"/></svg>
+                            </span>
+                        </span>
+                        <span class="flex w-full flex-1 flex-col px-[18px] pb-[22px] pt-[19px]">
+                            <span class="block font-[Georgia] text-[clamp(18px,1.36vw,22px)] font-bold leading-[1.2] text-[#092758] transition-colors duration-300 group-hover:text-[#008b94]">Inflation vs Wages: What Happened to Purchasing Power?</span>
+                            <span class="mt-[13px] block text-[13px] leading-[1.6] text-[#536071] sm:text-[14px]">Research insights on rising prices, wage growth, and household purchasing power.</span>
+                        </span>
+                    </button>
+                    </article>
+                    <article class="group flex h-full min-w-0 flex-col overflow-hidden rounded-[10px] border border-[#dfe4ec] bg-white shadow-[0_7px_20px_rgba(11,30,64,0.055)] transition-all duration-300 ease-out hover:-translate-y-[5px] hover:border-[#b8d9db] hover:shadow-[0_17px_35px_rgba(8,41,91,0.15)]">
+                        <button type="button" class="rapid-spotlight-video-trigger flex h-full w-full flex-col text-left focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-[#008b94]" data-video-url="https://www.facebook.com/reel/1010670564931966"
+                            data-video-title="Rural vs Urban: Escaping Poverty at Different Speeds" aria-label="Play video: Rural vs Urban: Escaping Poverty at Different Speeds">
+                        <span class="relative block aspect-video w-full shrink-0 overflow-hidden bg-[#e5ebf2]">
+                            <img src="./images/img-49.webp" alt="RAPID Watch video comparing rural and urban poverty trends" loading="lazy" decoding="async" class="block h-full w-full object-cover object-center transition-transform duration-500 ease-out motion-reduce:transition-none group-hover:scale-[1.045]">
+                            <span aria-hidden="true" class="absolute inset-0 bg-[#031b39]/[0.04] transition-colors duration-300 group-hover:bg-[#031b39]/[0.17]"></span>
+                            <span aria-hidden="true" class="absolute left-1/2 top-1/2 grid h-[54px] w-[54px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/80 bg-white/90 text-[#08295b] shadow-[0_5px_20px_rgba(0,0,0,0.17)] transition-all duration-300 group-hover:scale-[1.10] group-hover:bg-[#008b94] group-hover:text-white">
+                                <svg class="h-[21px] w-[21px] translate-x-[2px]" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l10.7-6.5z"/></svg>
+                            </span>
+                        </span>
+                        <span class="flex w-full flex-1 flex-col px-[18px] pb-[22px] pt-[19px]">
+                            <span class="block font-[Georgia] text-[clamp(18px,1.36vw,22px)] font-bold leading-[1.2] text-[#092758] transition-colors duration-300 group-hover:text-[#008b94]">Rural vs Urban: Escaping Poverty at Different Speeds</span>
+                            <span class="mt-[13px] block text-[13px] leading-[1.6] text-[#536071] sm:text-[14px]">Explore how rural and urban poverty trends compare across Bangladesh.</span>
+                        </span>
+                    </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video modal: hidden until a visitor clicks a Spotlight card. -->
+        <div id="rapid-spotlight-player-modal" class="fixed inset-0 z-[9999] hidden items-center justify-center bg-black/85 px-[14px] py-[28px] sm:px-[32px]" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="rapid-spotlight-player-title">
+            <div class="relative w-full max-w-[960px]">
+                <div class="mb-[11px] flex items-center justify-between gap-[15px]">
+                    <h3 id="rapid-spotlight-player-title" class="m-0 truncate font-[Georgia] text-[17px] font-bold text-white sm:text-[20px]">RAPID Spotlight</h3>
+                    <button id="rapid-spotlight-player-close" type="button" class="grid h-[36px] w-[36px] shrink-0 place-items-center rounded-full border border-white/50 bg-white/10 text-[26px] leading-none text-white transition-colors duration-200 hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                        aria-label="Close video player">×</button>
+                </div>
+                <div class="aspect-video w-full overflow-hidden rounded-[8px] bg-black shadow-[0_20px_80px_rgba(0,0,0,0.5)]" id="rapid-spotlight-player-frame"></div>
+                <div class="mt-[12px] flex flex-wrap items-center justify-between gap-[12px] text-[12px] text-white/80 sm:text-[13px]">
+                    <span>If the Facebook player is unavailable, you can watch the original video.</span>
+                    <a id="rapid-spotlight-player-source" class="font-semibold text-white underline underline-offset-4 transition-colors hover:text-[#66e5d7]" href="https://www.facebook.com/rapidonfb" target="_blank" rel="noopener noreferrer">Watch on Facebook ↗</a>
+                </div>
+            </div>
+        </div>
+        <!-- ========================================== RAPID SPOTLIGHT END ========================================== -->
+
+    </main>
+
+
+    <!-- ==========================================
+         LOAD EXISTING NAVBAR
+    ========================================== -->
+
+    <script>
+        document.addEventListener("DOMContentLoaded", async() => {
+            const mount = document.getElementById("navbar-mount");
+
+            if (!mount) return;
+
+            try {
+                const response = await fetch("./navbar.html?v=20261215-site-search");
+
+                if (!response.ok) {
+                    throw new Error("navbar.html could not be loaded");
+                }
+
+                const page = new DOMParser().parseFromString(await response.text(), "text/html");
+                const header = page.querySelector("#site-header");
+
+                if (!header) {
+                    throw new Error("Navbar header not found");
+                }
+
+                header.querySelectorAll('a[href="./index.html"], a[href="./index.html#top"]').forEach(link => {
+                    link.setAttribute("href", "./index.html#top");
+                });
+
+                mount.replaceWith(header);
+
+                const navScript = document.createElement("script");
+                navScript.src = "./navbar.js?v=20261215-site-search";
+                navScript.onerror = () => console.error("Could not load navbar.js");
+                document.body.appendChild(navScript);
+
+            } catch (error) {
+                console.error("RAPID Navbar:", error);
+
+                if (mount.isConnected) {
+                    mount.textContent = "Navbar could not load. Open with Live Server.";
+                }
+            }
+        });
+    </script>
+
+    <!-- SECTION 1 SLIDER JAVASCRIPT -->
+    <script src="./homepage.js" defer></script>
+
+
+    <!-- RAPID institutional footer: mounted automatically on every page -->
+    <script src="footer.js" defer></script>
+</body>
+
+</html>

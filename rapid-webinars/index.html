@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Watch recordings of RAPID monthly webinars, lectures and policy debates.">
+  <base href="../">
+  <title>RAPID Webinars | RAPID</title>
+  <link rel="stylesheet" href="./css/tailwind.css">
+  <link rel="stylesheet" href="./css/rapid-new-site-bridge.css">
+  <link rel="stylesheet" href="./css/rapid-webinars.css">
+  <script defer src="./navbar.js?v=20261215-site-search"></script>
+  <script defer src="./js/rapid-webinars.js"></script>
+  <script defer src="./footer.js"></script>
+</head>
+<body data-page="webinars">
+  <div id="navbar-root"></div>
+  <main class="rw-page">
+    <header class="rw-hero">
+      <picture>
+        <source media="(max-width: 640px)" srcset="./assets/webinars/cover-mobile.webp">
+        <img src="./assets/webinars/cover-desktop.webp" width="3072" height="488" alt="" fetchpriority="high">
+      </picture>
+      <h1>RAPID Webinars</h1>
+    </header>
+    <div class="rw-layout">
+      <details class="rw-filter" id="rw-filters" open hidden>
+        <summary>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/><circle cx="8" cy="5" r="2" fill="currentColor"/><circle cx="16" cy="12" r="2" fill="currentColor"/><circle cx="9" cy="19" r="2" fill="currentColor"/></svg>
+          Filter Webinars
+          <svg class="rw-chevron" width="17" height="17" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+        </summary>
+        <form id="rw-filter-form" class="rw-filter-form">
+          <div class="rw-sort-field">
+            <label for="rw-sort" class="rw-field">Sort by</label>
+            <select id="rw-sort">
+              <option value="latest">Latest first</option>
+              <option value="oldest">Oldest first</option>
+            </select>
+          </div>
+          <fieldset>
+            <legend>Year</legend>
+            <div id="rw-years"><label class="rw-check"><input type="checkbox" name="year" value="all" checked> All years</label></div>
+          </fieldset>
+          <div>
+            <label for="rw-month" class="rw-field">Month</label>
+            <select id="rw-month" name="month">
+              <option value="">All months</option>
+              <option value="01">January</option>
+              <option value="02">February</option>
+              <option value="03">March</option>
+              <option value="04">April</option>
+              <option value="05">May</option>
+              <option value="06">June</option>
+              <option value="07">July</option>
+              <option value="08">August</option>
+              <option value="09">September</option>
+              <option value="10">October</option>
+              <option value="11">November</option>
+              <option value="12">December</option>
+            </select>
+          </div>
+          <fieldset>
+            <legend>Category</legend>
+              <label class="rw-check"><input type="checkbox" name="category" value="all" checked> All categories</label>
+              <label class="rw-check"><input type="checkbox" name="category" value="webinar"> RAPID Monthly Webinar</label>
+              <label class="rw-check"><input type="checkbox" name="category" value="debate"> Policy Debate</label>
+              <label class="rw-check"><input type="checkbox" name="category" value="lecture"> RAPID Lecture</label>
+          </fieldset>
+          <button type="reset" class="rw-reset">Reset filters</button>
+        </form>
+      </details>
+      <section class="rw-results" aria-label="Webinar recordings">
+        <div class="rw-search-field rw-toolbar" hidden>
+          <label for="rw-search" class="rw-field">Search</label>
+          <span class="rw-search">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.7 4.7"/></svg>
+            <input id="rw-search" name="query" form="rw-filter-form" type="search" placeholder="Search title or keyword" autocomplete="off">
+          </span>
+        </div>
+        <p id="rw-status" class="rw-sr-only" role="status" aria-live="polite"></p>
+        <div id="rw-list" class="rw-list">
+        <article class="rw-card" data-rw-event data-date="2026-09-30" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2026-09-30.webp" alt="" width="620" height="349" loading="eager" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2026-09-30"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>30 September 2026</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Social Protection in Urban Bangladesh: Governance Failures, Coverage Gaps and Pathways for Reform</h2>
+            <a class="rw-watch" href="https://youtu.be/y5Uh4Ft44og" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Social Protection in Urban Bangladesh: Governance Failures, Coverage Gaps and Pathways for Reform (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2026-08-31" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2026-08-31.webp" alt="" width="620" height="349" loading="eager" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2026-08-31"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>31 August 2026</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>When Given Discretion, Teachers Did Not Shirk: Evidence from Remedial Education in Secondary Schools</h2>
+            <a class="rw-watch" href="https://www.youtube.com/watch?v=0TJXExhMlHU" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: When Given Discretion, Teachers Did Not Shirk: Evidence from Remedial Education in Secondary Schools (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2026-07-30" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2026-07-30.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2026-07-30"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>30 July 2026</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Causal Analysis of Trade Loss from Pathogens: A Global Study of Foot and Mouth Disease Impacts on Meat Exports</h2>
+            <a class="rw-watch" href="https://youtu.be/7AonYaq-8k8" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Causal Analysis of Trade Loss from Pathogens: A Global Study of Foot and Mouth Disease Impacts on Meat Exports (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2026-06-30" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2026-06-30.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2026-06-30"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>30 June 2026</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Crude Oil Prices, Currency Depreciation, and Consumer Price Dynamics in an Import-Dependent Economy: Evidence from Bangladesh</h2>
+            <a class="rw-watch" href="https://youtu.be/cFgY-tG_HYs" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Crude Oil Prices, Currency Depreciation, and Consumer Price Dynamics in an Import-Dependent Economy: Evidence from Bangladesh (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2026-05-21" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2026-05-21.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2026-05-21"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>21 May 2026</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Intergenerational Impacts of the Ultra-Poor Graduation Program: Early Findings from a 17-Year Follow-Up of an RCT in Bangladesh</h2>
+            <a class="rw-watch" href="https://youtu.be/13U70vEd1lw" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Intergenerational Impacts of the Ultra-Poor Graduation Program: Early Findings from a 17-Year Follow-Up of an RCT in Bangladesh (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2026-04-30" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2026-04-30.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2026-04-30"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>30 April 2026</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>The Impact of Disability-Targeted Job Training Programme on Labour Market Outcomes: Results from a Cluster-Randomised Control Trial in Bangladesh</h2>
+            <a class="rw-watch" href="https://youtu.be/_WJMCljSr1U" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: The Impact of Disability-Targeted Job Training Programme on Labour Market Outcomes: Results from a Cluster-Randomised Control Trial in Bangladesh (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2026-03-31" data-kind="debate">
+          <img class="rw-poster" src="./assets/webinars/posters/2026-03-31.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2026-03-31"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>31 March 2026</time><span class="rw-kind">Policy Debate</span></div>
+            <h2>Family card initiative is a sustainable solution for social safety nets in Bangladesh</h2>
+            <a class="rw-watch" href="https://youtu.be/WglmT5vOABo" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Family card initiative is a sustainable solution for social safety nets in Bangladesh (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2026-02-28" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2026-02-28.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2026-02-28"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>28 February 2026</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Tariff and Exchange Rate Pass-through for Apparel Exports from Bangladesh</h2>
+            <a class="rw-watch" href="https://youtu.be/AO2f06_VrE4" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Tariff and Exchange Rate Pass-through for Apparel Exports from Bangladesh (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2026-01-25" data-kind="lecture">
+          <img class="rw-poster" src="./assets/webinars/posters/2026-01-25.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2026-01-25"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>25 January 2026</time><span class="rw-kind">RAPID Lecture</span></div>
+            <h2>Causal Machine Learning</h2>
+            <a class="rw-watch" href="https://youtu.be/NAqeaO6YDho" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Causal Machine Learning (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-12-28" data-kind="debate">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-12-28.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-12-28"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>28 December 2025</time><span class="rw-kind">Policy Debate</span></div>
+            <h2>The only sustainable solution to Bangladesh&#x27;s Non-Performing Loan (NPL) crisis is the closure or merger of chronically weak public banks</h2>
+            <a class="rw-watch" href="https://youtu.be/xP_usqaontw" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: The only sustainable solution to Bangladesh&#x27;s Non-Performing Loan (NPL) crisis is the closure or merger of chronically weak public banks (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-11-30" data-kind="debate">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-11-30.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-11-30"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>30 November 2025</time><span class="rw-kind">Policy Debate</span></div>
+            <h2>Women&#x27;s household activities, especially caring for children and the elderly, should be counted in the GDP, and the state should compensate them through social protection programmes</h2>
+            <a class="rw-watch" href="https://youtu.be/SbEMzVnTNf8" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Women&#x27;s household activities, especially caring for children and the elderly, should be counted in the GDP, and the state should compensate them through social protection programmes (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-10-30" data-kind="debate">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-10-30.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-10-30"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>30 October 2025</time><span class="rw-kind">Policy Debate</span></div>
+            <h2>Can Industrial Policy Replace Neoliberal Reforms as a Driver of Development?</h2>
+            <a class="rw-watch" href="https://youtu.be/MeO2nDfL_n8" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Can Industrial Policy Replace Neoliberal Reforms as a Driver of Development? (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-09-30" data-kind="debate">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-09-30.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-09-30"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>30 September 2025</time><span class="rw-kind">Policy Debate</span></div>
+            <h2>Current Education System in Bangladesh Fails to Prepare the Students for the Labour Market</h2>
+            <a class="rw-watch" href="https://youtu.be/cAC7hFDUWC0" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Current Education System in Bangladesh Fails to Prepare the Students for the Labour Market (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-08-31" data-kind="debate">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-08-31.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-08-31"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>31 August 2025</time><span class="rw-kind">Policy Debate</span></div>
+            <h2>Does the current subsidy structure in agriculture make the sector less efficient and discourage local innovation?</h2>
+            <a class="rw-watch" href="https://youtu.be/pzoFNrYS0JE" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Does the current subsidy structure in agriculture make the sector less efficient and discourage local innovation? (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-07-31" data-kind="debate">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-07-31.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-07-31"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>31 July 2025</time><span class="rw-kind">Policy Debate</span></div>
+            <h2>Neo-liberal Economic Policies Have Failed to Generate Enough Decent Jobs in Bangladesh</h2>
+            <a class="rw-watch" href="https://youtu.be/Z-UN-Keqw3Y" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Neo-liberal Economic Policies Have Failed to Generate Enough Decent Jobs in Bangladesh (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-06-29" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-06-29.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-06-29"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>29 June 2025</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Mental Health Burden of Unequal Empowerment: A Study of Bangladeshi Women Using DHS 2022 Data</h2>
+            <a class="rw-watch" href="https://youtu.be/iAixdY-5yEE" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Mental Health Burden of Unequal Empowerment: A Study of Bangladeshi Women Using DHS 2022 Data (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-05-29" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-05-29.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-05-29"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>29 May 2025</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Economics of Smallholder Farms Evolutionary Mechanisation</h2>
+            <a class="rw-watch" href="https://youtu.be/eoKO0RI9j_o" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Economics of Smallholder Farms Evolutionary Mechanisation (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-04-26" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-04-26.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-04-26"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>26 April 2025</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Rural Women and Child Education in Bangladesh: Valuing Their Unpaid Contributions</h2>
+            <a class="rw-watch" href="https://youtu.be/ZzO08pnZAsQ" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Rural Women and Child Education in Bangladesh: Valuing Their Unpaid Contributions (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-03-24" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-03-24.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-03-24"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>24 March 2025</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Small Area Estimation for District and Upazila-Level Poverty Mapping</h2>
+            <a class="rw-watch" href="https://youtu.be/GaSx-iXkfdE" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Small Area Estimation for District and Upazila-Level Poverty Mapping (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-02-27" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-02-27.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-02-27"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>27 February 2025</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Labour Market Synopsis of South Asia and the Fiscal Space: An SDG Perspective</h2>
+            <a class="rw-watch" href="https://youtu.be/IH-3JT9iMes" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Labour Market Synopsis of South Asia and the Fiscal Space: An SDG Perspective (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2025-01-28" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2025-01-28.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2025-01-28"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>28 January 2025</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Application of Game Theory to Understand the Impact of Trade Sanction in Preventing Infringement of Intellectual Property Rights</h2>
+            <a class="rw-watch" href="https://youtu.be/oq9bn0QbnI8" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Application of Game Theory to Understand the Impact of Trade Sanction in Preventing Infringement of Intellectual Property Rights (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-12-26" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-12-26.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-12-26"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>26 December 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>The Impact of School Entry Age on Student Achievement: Evidence from Nebraska</h2>
+            <a class="rw-watch" href="https://youtu.be/fG9jESuEwfo" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: The Impact of School Entry Age on Student Achievement: Evidence from Nebraska (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-11-30" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-11-30.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-11-30"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>30 November 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Options and Strategic Entry Points to Address Investment Gaps through Alternative Financing for Social Protection in Bangladesh</h2>
+            <a class="rw-watch" href="https://www.youtube.com/watch?v=fkWkbvPUMB4" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Options and Strategic Entry Points to Address Investment Gaps through Alternative Financing for Social Protection in Bangladesh (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-10-31" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-10-31.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-10-31"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>31 October 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Social Networks and Peer Traits in Agricultural Technology Adoption: Evidence from Tanzania</h2>
+            <a class="rw-watch" href="https://youtu.be/Z_sem51fAz0" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Social Networks and Peer Traits in Agricultural Technology Adoption: Evidence from Tanzania (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-09-29" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-09-29.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-09-29"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>29 September 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Labour Market Effects of Alaska&#x27;s Permanent Fund Dividend Programme: Re-imagining Bangladesh with a Basic Income Policy</h2>
+            <a class="rw-watch" href="https://youtu.be/giA9fvUsvXA" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Labour Market Effects of Alaska&#x27;s Permanent Fund Dividend Programme: Re-imagining Bangladesh with a Basic Income Policy (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-08-29" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-08-29.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-08-29"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>29 August 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Bridging the Gap-Tackling Inequality for Sustainable Development in Bangladesh</h2>
+            <a class="rw-watch" href="https://youtu.be/gsE0KwoUtS0" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Bridging the Gap-Tackling Inequality for Sustainable Development in Bangladesh (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-07-31" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-07-31.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-07-31"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>31 July 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Young Economists Panel Discussion on Progressivity of the Tax Structure in Bangladesh</h2>
+            <a class="rw-watch" href="https://youtu.be/L7gJi-Arz0I" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Young Economists Panel Discussion on Progressivity of the Tax Structure in Bangladesh (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-06-30" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-06-30.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-06-30"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>30 June 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Consumer Behavior and Regulatory Challenges Insights</h2>
+            <a class="rw-watch" href="https://www.youtube.com/watch?v=Re4LS3HsiRw" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Consumer Behavior and Regulatory Challenges Insights (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-05-28" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-05-28.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-05-28"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>28 May 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Data Insights and Trade Dynamics</h2>
+            <a class="rw-watch" href="https://youtu.be/nTKep8tyvh4" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Data Insights and Trade Dynamics (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-04-28" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-04-28.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-04-28"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>28 April 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Visioning Future Economies</h2>
+            <a class="rw-watch" href="https://youtu.be/0OToJ_BvOPQ" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Visioning Future Economies (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-03-10" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-03-10.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-03-10"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>10 March 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Economic and Social Dynamics</h2>
+            <a class="rw-watch" href="https://youtu.be/I7baMZFzPvc" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Economic and Social Dynamics (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-02-28" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-02-28.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-02-28"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>28 February 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Policy Initiatives and Economic Development</h2>
+            <a class="rw-watch" href="https://www.youtube.com/watch?v=oGCsGRmUw1M" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Policy Initiatives and Economic Development (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        <article class="rw-card" data-rw-event data-date="2024-01-29" data-kind="webinar">
+          <img class="rw-poster" src="./assets/webinars/posters/2024-01-29.webp" alt="" width="620" height="349" loading="lazy" decoding="async">
+          <div class="rw-card-content">
+            <div class="rw-meta"><time class="rw-date" datetime="2024-01-29"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3.5v4m8-4v4"/></svg>29 January 2024</time><span class="rw-kind">RAPID Monthly Webinar</span></div>
+            <h2>Exploring Monetary Policy Frontiers</h2>
+            <a class="rw-watch" href="https://www.youtube.com/watch?v=jheCVxiVz9g" target="_blank" rel="noopener noreferrer" aria-label="Watch recording: Exploring Monetary Policy Frontiers (opens in a new tab)"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5 13 8l-9 5.5z"/></svg>Watch Recording</a>
+          </div>
+        </article>
+        </div>
+        <p id="rw-empty" class="rw-empty" hidden>No webinars match your filters.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

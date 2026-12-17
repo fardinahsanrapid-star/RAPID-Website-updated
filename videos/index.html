@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <base href="../">
+  <link rel="stylesheet" href="./css/tailwind.css">
+<link rel="stylesheet" href="./css/rapid-new-site-bridge.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<link rel="stylesheet" href="./css/projects.css">
+<link rel="stylesheet" href="./css/newsletter.css">
+<title>Videos &amp; Insights | RAPID</title></head>
+<body data-page="videos">
+<div id="navbar-root"></div>
+<div class="" id="videos-preview"><section aria-labelledby="all-videos-title" class="min-h-[calc(100vh-60px)] bg-[#f5f8fd] pb-20">
+<div class="bg-[linear-gradient(120deg,#e8f0ff_0%,#ffffff_85%)] px-5 py-14 sm:px-8 lg:py-16"><div class="mx-auto max-w-[1250px]"><a class="text-[13px] font-semibold text-[#20409A] hover:underline" href="./index.html#section5">← Back to homepage</a><p class="mt-8 text-[11px] font-bold uppercase tracking-[0.18em] text-[#1a6ef0]">RESEARCH &amp; ADVOCACY · RAPID SPOTLIGHT</p><h1 class="mt-3 text-[37px] font-extrabold tracking-[-0.04em] text-[#102b5d] sm:text-[51px]" id="all-videos-title">RAPID Spotlight</h1><p class="mt-3 max-w-[700px] text-[15px] leading-7 text-[#57708e]">Explore all RAPID video insights, expert discussions and research topics.</p></div></div>
+<div class="mx-auto max-w-[1250px] px-5 py-11 sm:px-8"><div class="mb-8 flex flex-wrap items-center gap-4"><label class="sr-only" for="video-search">Search videos</label><input class="w-full max-w-[430px] rounded-md border border-[#dae4f0] bg-white px-4 py-3 text-[14px] text-[#193b6d] outline-none focus:border-[#20409A]" id="video-search" placeholder="Search video topics..." type="search"/><span class="text-[13px] text-[#59708a]" id="video-count"></span></div><div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3" id="all-videos-grid"></div><p class="hidden py-14 text-center text-[#50688a]" id="video-empty">No matching videos found.</p></div>
+</section></div>
+<div class="fixed inset-0 z-[300] hidden items-center justify-center bg-[#08162f]/80 p-4 backdrop-blur-[4px]" id="rapid-video-backdrop" role="presentation">
+<div aria-labelledby="rapid-video-modal-title" aria-modal="true" class="max-h-[94dvh] w-full max-w-[860px] overflow-y-auto rounded-2xl bg-white p-4 shadow-2xl sm:p-6" id="rapid-video-dialog" role="dialog">
+<div class="mb-4 flex items-start justify-between gap-4">
+<div><p class="mb-1 text-[11px] font-bold uppercase tracking-[0.13em] text-[#20409A]" id="rapid-video-modal-category"></p><h3 class="text-[20px] font-bold leading-7 text-[#0c2857] sm:text-[24px]" id="rapid-video-modal-title"></h3></div>
+<button aria-label="Close video details" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#edf2fb] text-[23px] text-[#1c3a78] hover:bg-[#dde7f9]" id="rapid-video-close" type="button">×</button>
+</div>
+<div class="overflow-hidden rounded-lg bg-[#eef4ff]" id="rapid-video-modal-content"></div>
+</div>
+</div>
+<script defer src="./js/data.js"></script>
+<script defer src="./js/navbar.js"></script>
+<script defer src="./js/section5.js"></script>
+<script defer src="./js/archives.js"></script>
+<script defer src="./js/app.js"></script>
+
+  <!-- RAPID institutional footer: mounted automatically on every page -->
+  <script src="./footer.js" defer></script>
+</body></html>

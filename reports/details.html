@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="../">
+  <link rel="stylesheet" href="./css/tailwind.css">
+<link rel="stylesheet" href="./css/rapid-new-site-bridge.css">
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Report / Summary | RAPID</title>
+    <link rel="stylesheet" href="./css/projects.css">
+  <link rel="stylesheet" href="./css/newsletter.css">
+  <link rel="stylesheet" href="./css/policy-detail.css">
+  <link rel="stylesheet" href="./css/reports-detail.css">
+</head>
+<body data-page="report-detail" class="bg-white text-[#111827]">
+  <div id="navbar-root"></div>
+
+  <main class="rapid-detail-shell">
+    <nav class="rapid-breadcrumb" aria-label="Breadcrumb">
+      <a href="./index.html" aria-label="Home">⌂</a><span>›</span>
+      <a href="./reports/index.html">Publications</a><span>›</span>
+      <a href="./reports/index.html">Report / Summary</a><span>›</span>
+      <span id="breadcrumb-title">Publication</span>
+    </nav>
+
+    <div id="detail-not-found" class="rapid-not-found" hidden>
+      <h1>Publication not found</h1>
+      <p>The requested report could not be found in the RAPID archive.</p>
+      <a href="./reports/index.html">Back to Reports / Summaries</a>
+    </div>
+
+    <article id="report-detail" class="rapid-detail-layout" hidden>
+      <div class="rapid-detail-main">
+        <header class="rapid-publication-hero" id="publication-top">
+          <div class="rapid-cover-column">
+            <img id="detail-cover" src="" alt="Report cover" class="rapid-publication-cover">
+          </div>
+
+          <div class="rapid-hero-copy">
+            <span class="rapid-type-label" id="report-type">RESEARCH REPORT</span>
+            <h1 id="detail-title"></h1>
+            <div class="rapid-meta-row">
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></svg><span id="detail-authors"></span></span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg><span id="detail-date"></span></span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg><span id="detail-number"></span></span>
+            </div>
+            <div class="rapid-action-row">
+              <a id="download-pdf" href="#" target="_blank" rel="noopener noreferrer" class="rapid-download-button">
+                <span aria-hidden="true">▤</span> View Official Source
+              </a>
+              <button id="share-publication" class="rapid-outline-button" type="button"><span aria-hidden="true">♧</span> Share</button>
+              <button id="save-publication" class="rapid-outline-button" type="button"><span aria-hidden="true">♧</span> Save</button>
+              <span id="share-feedback" class="rapid-action-feedback" aria-live="polite"></span>
+            </div>
+          </div>
+        </header>
+
+        <section id="publication-abstract" class="rapid-content-section">
+          <h2>Abstract</h2>
+          <p id="detail-overview" class="rapid-overview-text"></p>
+          <p id="overview-source" class="rapid-overview-source"></p>
+          <p class="rapid-reading-note">Online reading view: verified overview only. The full report text has not been imported.</p>
+        </section>
+
+        <section id="publication-key-findings" class="rapid-key-findings" hidden>
+          <h2><span aria-hidden="true">▥</span> Key Findings</h2>
+          <div id="key-findings-list" class="rapid-findings-grid"></div>
+        </section>
+
+        <section id="publication-about" class="rapid-content-section rapid-about-mobile">
+          <h2>About this Publication</h2>
+          <dl class="rapid-about-list">
+            <div><dt>Type</dt><dd class="report-category-label">Research Report</dd></div>
+            <div><dt>Author</dt><dd id="about-author">See publication</dd></div>
+            <div><dt>Published</dt><dd id="about-date"></dd></div>
+            <div><dt>Archive ID</dt><dd id="about-number"></dd></div>
+          </dl>
+        </section>
+
+        <div id="article-sections" class="rapid-article-sections"></div>
+
+        <section id="read-publication" class="rapid-full-publication-link">
+          <h2>Original RAPID Source</h2>
+          <p>Consult the official RAPID source when available. A full PDF is not included in these website files.</p>
+          <a id="full-publication-download" href="#" target="_blank" rel="noopener noreferrer" class="rapid-download-button">View Official Source</a>
+        </section>
+
+        <div class="rapid-back-link-wrap">
+          <a href="./reports/index.html" class="rapid-back-link">← Back to all Reports / Summaries</a>
+        </div>
+      </div>
+
+      <aside class="rapid-detail-sidebar">
+        <section class="rapid-sidebar-block rapid-toc-block">
+          <h2><span aria-hidden="true">▣</span> Table of Contents</h2>
+          <nav id="detail-toc" class="rapid-toc-nav" aria-label="Table of contents">
+            <a href="#publication-abstract" data-toc-link="publication-abstract">Abstract</a>
+            <a href="#publication-about" data-toc-link="publication-about">About this Publication</a>
+            <a href="#read-publication" data-toc-link="read-publication">Full Publication</a>
+          </nav>
+        </section>
+        <section class="rapid-sidebar-block rapid-sidebar-about">
+          <h2><span aria-hidden="true">●</span> About this Publication</h2>
+          <dl class="rapid-about-list">
+            <div><dt>Type</dt><dd class="report-category-label">Research Report</dd></div>
+            <div><dt>Author</dt><dd id="sidebar-author">See publication</dd></div>
+            <div><dt>Published</dt><dd id="sidebar-date"></dd></div>
+            <div><dt>Archive ID</dt><dd id="sidebar-number"></dd></div>
+          </dl>
+        </section>
+        <section class="rapid-sidebar-block rapid-related-block">
+          <h2><span aria-hidden="true">▱</span> Related Publications</h2>
+          <div id="related-publications" class="rapid-related-list"></div>
+        </section>
+      </aside>
+    </article>
+  </main>
+
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/navbar.js"></script>
+  <script defer src="./js/report-data.js"></script>
+  <script defer src="./js/team-data.js"></script>
+  <script defer src="./js/author-directory.js"></script>
+  <script defer src="./js/report-details.js"></script>
+  <script defer src="./js/app.js"></script>
+
+  <!-- RAPID institutional footer: mounted automatically on every page -->
+  <script src="./footer.js" defer></script>
+</body>
+</html>

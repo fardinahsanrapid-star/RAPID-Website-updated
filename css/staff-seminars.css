@@ -1,0 +1,14 @@
+.rapid-seminar-page {width:min(1260px,calc(100% - 2 * clamp(18px,5vw,70px)));margin:auto;padding:20px 0 65px;color:#10294c}
+.rapid-seminar-page header {background:#d7e9f9;padding:26px clamp(16px,3vw,42px);margin-bottom:26px}
+.rapid-seminar-page h1 {margin:0;font:750 clamp(25px,3vw,44px)/1.19 Inter,Arial,sans-serif}
+.rapid-seminar-toolbar {display:flex;align-items:end;gap:16px;justify-content:space-between;margin-bottom:12px}
+.rapid-seminar-toolbar label {display:grid;gap:6px;width:min(100%,370px);font-weight:650}
+.rapid-seminar-toolbar input {width:100%;min-height:42px;border:1px solid #b8c9dd;border-radius:5px;background:#fff;color:#10294c;padding:6px 10px;font-weight:400}
+.rapid-seminar-toolbar input:focus-visible {outline:2px solid #183f83;outline-offset:2px}
+.rapid-seminar-toolbar p,.rapid-seminar-row p,.rapid-seminar-row time {font-size:15px;color:#495b70}
+.rapid-seminar-row {display:grid;grid-template-columns:minmax(125px,17%) 1fr;gap:10px 24px;border-top:1px solid #d9e4ec;padding:17px 0}
+.rapid-seminar-row[hidden] {display:none}
+.rapid-seminar-row h2 {margin:0;font:700 clamp(17px,1.65vw,23px)/1.27 Inter,Arial,sans-serif}
+.rapid-seminar-row p {margin:5px 0 0}
+@media(max-width:550px){.rapid-seminar-toolbar{align-items:start;flex-direction:column;gap:8px}.rapid-seminar-row{grid-template-columns:1fr;gap:4px}}
+html:has(body[data-page="staff-seminars"]) {overflow-x:clip}

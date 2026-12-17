@@ -1,0 +1,18 @@
+{
+  "name": "rapid-research-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RAPID website handover: static HTML, Tailwind CSS v4 CLI, vanilla JavaScript.",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/styles/tailwind.css -o ./css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./src/styles/tailwind.css -o ./css/tailwind.css --watch",
+    "check": "node ./scripts/verify-project.mjs",
+    "build": "npm run build:css && npm run check",
+    "preview": "python3 -m http.server 5500"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.3.0",
+    "@tailwindcss/cli": "^4.3.0"
+  }
+}

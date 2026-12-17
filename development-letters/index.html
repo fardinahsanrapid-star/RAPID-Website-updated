@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse Development Letters, RAPID’s academic periodical. Find articles by title or author, read the current issue, or explore past issues.">
+  <base href="../">
+  <title>Development Letters | RAPID</title>
+  <link rel="stylesheet" href="./css/tailwind.css">
+  <link rel="stylesheet" href="./css/rapid-new-site-bridge.css">
+  <link rel="stylesheet" href="./css/development-letters.css?v=20261217-local">
+  <script defer src="./navbar.js?v=20261215-site-search"></script>
+  <script defer src="./js/development-letters-data.js"></script>
+  <script defer src="./js/development-letters.js?v=20261217-local"></script>
+  <script defer src="./footer.js?v=20261217-local"></script>
+</head>
+<body data-page="development-letters">
+  <div id="navbar-root"></div>
+  <main class="dl">
+    <header class="dl-cover">
+      <div class="dl-wrap">
+        <p class="dl-breadcrumb"><a href="./publications/index.html">Publications</a> / Development Letters</p>
+        <div class="dl-title-row">
+          <h1>Development Letters</h1>
+          <p>ISSN 3079-7934 (Online)</p>
+        </div>
+      </div>
+    </header>
+    <nav class="dl-tabs" aria-label="Development Letters">
+      <div class="dl-wrap dl-tab-list">
+        <a href="./development-letters/index.html#about" data-dl-tab="about" aria-current="page">About</a>
+        <a href="./development-letters/index.html#all-issues" data-dl-tab="all-issues">Volume and Issue</a>
+        <a href="./development-letters/index.html#guide-for-authors" data-dl-tab="guide-for-authors">Guide for Authors</a>
+        <a href="./development-letters/index.html#submit" data-dl-tab="submit">Submit Your Article</a>
+      </div>
+    </nav>
+    <div class="dl-wrap dl-content" id="dl-view">
+      <p>Loading Development Letters…</p>
+      <noscript><p>Enable JavaScript to browse the Development Letters archive.</p></noscript>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="../">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Other Research | RAPID</title>
+  <link rel="stylesheet" href="./css/tailwind.css">
+  <link rel="stylesheet" href="./css/rapid-new-site-bridge.css">
+  <link rel="stylesheet" href="./css/policy-detail.css">
+  <link rel="stylesheet" href="./css/working-detail.css">
+  <style>
+    .rapid-publication-hero.or-no-cover { grid-template-columns: minmax(0,1fr); }
+    [hidden] { display: none !important; }
+    .or-source a { overflow-wrap: anywhere; }
+    #or-pdf iframe { display:block; width:100%; min-height: min(72vh, 740px); margin: 20px 0 13px; border: 1px solid #dbe4ef; border-radius: 6px; background: #f5f8fc; }
+  </style>
+</head>
+<body class="bg-white text-[#111827]">
+<div id="navbar-root"></div>
+<main class="rapid-detail-shell">
+  <nav class="rapid-breadcrumb" aria-label="Breadcrumb">
+    <a href="./index.html" aria-label="Home">⌂</a><span>›</span>
+    <a href="./publications/index.html">Publications</a><span>›</span>
+    <a href="./other-research/index.html">Other Research</a><span id="or-divider" hidden>›</span>
+    <span id="or-crumb" aria-current="page" hidden></span>
+  </nav>
+  <div id="or-missing" class="rapid-not-found" hidden>
+    <h1>Publication not found</h1>
+    <p>This item could not be found in the Other Research collection.</p>
+    <a href="./other-research/index.html">Back to Other Research</a>
+  </div>
+  <article id="or-detail" class="rapid-detail-layout" hidden>
+    <div class="rapid-detail-main">
+      <header id="or-hero" class="rapid-publication-hero">
+        <div id="or-cover-wrap" class="rapid-cover-column" hidden><img id="or-cover" alt="" class="rapid-publication-cover"></div>
+        <div class="rapid-hero-copy">
+          <span class="rapid-type-label" id="or-type"></span>
+          <h1 id="or-title"></h1>
+          <div class="rapid-meta-row"><span id="or-authors" hidden></span><span id="or-date" hidden></span></div>
+          <div class="rapid-action-row">
+            <button type="button" class="rapid-download-button" id="or-view-pdf" aria-controls="or-pdf" aria-expanded="false" hidden>Read PDF</button>
+            <a id="or-original" class="rapid-outline-button">Open original source <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </header>
+      <section id="or-overview" class="rapid-content-section">
+        <h2>Overview</h2><p class="rapid-overview-text" id="or-summary"></p>
+      </section>
+      <section id="or-pdf" class="rapid-content-section" hidden>
+        <h2 id="or-pdf-heading" tabindex="-1">Full publication</h2>
+        <div id="or-document"></div>
+        <a id="or-download" class="rapid-outline-button" download>Download PDF</a>
+      </section>
+      <div class="rapid-back-link-wrap"><a class="rapid-back-link" href="./other-research/index.html">← Back to Other Research</a></div>
+    </div>
+    <aside class="rapid-detail-sidebar" aria-label="Publication information">
+      <section class="rapid-sidebar-block rapid-sidebar-about">
+        <h2>About this publication</h2>
+        <dl id="or-about" class="rapid-about-list"></dl>
+      </section>
+    </aside>
+  </article>
+  <noscript><p>Enable JavaScript to view this publication, or <a href="./other-research/index.html">return to Other Research</a>.</p></noscript>
+</main>
+<script defer src="./navbar.js?v=20261215-site-search"></script>
+<script defer src="./js/other-research-data.js"></script>
+<script defer src="./js/other-research-details.js"></script>
+<script defer src="./footer.js"></script>
+</body>
+</html>

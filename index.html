@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-clip">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RAPID — Research and Policy Integration for Development">
+    <title>RAPID</title>
+
+    <!-- TAILWIND CSS V4 -->
+    <link rel="stylesheet" href="./css/tailwind.css">
+    <link rel="stylesheet" href="./css/dispatch-home.css?v=20261214-newsletter-gallery">
+    <link rel="stylesheet" href="./css/development-letters-home.css?v=20261217-final">
+
+    <!-- HORIZONTAL OVERFLOW GUARD -->
+    <style id="rapid-horizontal-overflow-guard">
+        html,
+        body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden !important;
+        }
+
+        @supports (overflow-x: clip) {
+
+            html,
+            body {
+                overflow-x: clip !important;
+            }
+        }
+
+        html::-webkit-scrollbar:horizontal {
+            height: 0;
+        }
+    </style>
+
+    <!-- ==========================================
+         RAPID COMPACT FOOTER STYLES
+    ========================================== -->
+    <style>
+        #rapid-footer,
+        #rapid-footer * {
+            box-sizing: border-box;
+        }
+
+        #rapid-footer {
+            width: 100%;
+            background: #071f49;
+            color: #ffffff;
+            font: 13px/1.42 Arial, Helvetica, sans-serif;
+        }
+
+        #rapid-footer a {
+            color: inherit;
+            text-decoration: none;
+            transition: color .25s ease;
+        }
+
+        #rapid-footer a:hover {
+            color: #23e2ce;
+        }
+
+        #rapid-footer .rf-wrap {
+            max-width: 1800px;
+            margin: 0 auto;
+            padding: 20px clamp(18px, 3.4vw, 55px) 12px;
+        }
+
+        #rapid-footer .rf-grid {
+            display: grid;
+            grid-template-columns: minmax(210px, 1.25fr) minmax(125px, .82fr) minmax(145px, .96fr) minmax(145px, .96fr) minmax(230px, 1.20fr);
+            gap: clamp(18px, 2.4vw, 36px);
+            align-items: start;
+        }
+
+        #rapid-footer .rf-col {
+            min-width: 0;
+        }
+
+        #rapid-footer .rf-brand {
+            padding-right: 18px;
+            border-right: 1px solid rgba(255, 255, 255, .3);
+        }
+
+        #rapid-footer .rf-logo {
+            display: block;
+            width: 100px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        #rapid-footer .rf-line {
+            height: 1px;
+            width: 100%;
+            background: #0bd9c6;
+            margin: 10px 0 8px;
+        }
+
+        #rapid-footer .rf-stay {
+            margin: 0 0 10px;
+            color: #ffffff;
+            font: bold 22px/1.15 Georgia, serif;
+        }
+
+        #rapid-footer .rf-form {
+            display: grid;
+            gap: 7px;
+        }
+
+        #rapid-footer .rf-input {
+            width: 100%;
+            min-width: 0;
+            height: 35px;
+            padding: 0 10px;
+            border: 1px solid #d9e4ed;
+            border-radius: 6px;
+            background: #ffffff;
+            color: #162b4a;
+            font-size: 12px;
+            outline: none;
+        }
+
+        #rapid-footer .rf-input:focus-visible {
+            outline: 2px solid #08d0bd;
+            outline-offset: 2px;
+        }
+
+        #rapid-footer .rf-subscribe {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            height: 35px;
+            width: 100%;
+            padding: 0 10px;
+            border: 0;
+            border-radius: 6px;
+            background: #008f83;
+            color: #ffffff;
+            font: bold 16px Georgia, serif;
+            cursor: pointer;
+            transition: background .25s, transform .25s;
+        }
+
+        #rapid-footer .rf-subscribe:hover {
+            background: #0aa998;
+            transform: translateY(-2px);
+        }
+
+        #rapid-footer .rf-social {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        #rapid-footer .rf-social a,
+        #rapid-footer .rf-social span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 31px;
+            height: 31px;
+            border: 1px solid rgba(255, 255, 255, .85);
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 1;
+            transition: background .25s, transform .25s;
+        }
+
+        #rapid-footer .rf-social a:hover {
+            background: #009688;
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        #rapid-footer .rf-social span {
+            opacity: .7;
+        }
+
+        #rapid-footer .rf-title {
+            margin: 3px 0 0;
+            color: #ffffff;
+            font: bold 23px/1.13 Georgia, serif;
+        }
+
+        #rapid-footer .rf-title-line {
+            height: 3px;
+            width: 38px;
+            background: #0ce3ce;
+            margin: 10px 0 15px;
+        }
+
+        #rapid-footer .rf-links {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        #rapid-footer .rf-contact {
+            border-left: 1px solid rgba(255, 255, 255, .3);
+            padding-left: 23px;
+        }
+
+        #rapid-footer .rf-contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            margin: 0 0 10px;
+            font-size: 11px;
+        }
+
+        #rapid-footer .rf-contact-item svg {
+            flex: none;
+            width: 18px;
+            height: 18px;
+        }
+
+        #rapid-footer .rf-contact-item strong {
+            display: block;
+            margin-bottom: 3px;
+            font-size: 13px;
+        }
+
+        #rapid-footer .rf-map {
+            display: block;
+            width: 100%;
+            height: 76px;
+            border: 1px solid #6887a9;
+            border-radius: 7px;
+            overflow: hidden;
+            background: #14375d;
+        }
+
+        #rapid-footer .rf-map iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        #rapid-footer .rf-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border-top: 2px solid #0be2ca;
+            margin-top: 15px;
+            padding-top: 10px;
+            font-size: 11px;
+        }
+
+        #rapid-footer .rf-bottom p {
+            margin: 0;
+        }
+
+        #rapid-footer .rf-legal {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        #rapid-footer a:focus-visible,
+        #rapid-footer button:focus-visible {
+            outline: 2px solid #0be2ca;
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 1100px) {
+            #rapid-footer .rf-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 24px;
+            }
+
+            #rapid-footer .rf-contact {
+                padding-left: 0;
+                border: 0;
+            }
+        }
+
+        @media (max-width: 680px) {
+            #rapid-footer .rf-wrap {
+                padding: 22px 18px 14px;
+            }
+
+            #rapid-footer .rf-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 24px 16px;
+            }
+
+            #rapid-footer .rf-brand,
+            #rapid-footer .rf-contact {
+                grid-column: 1 / -1;
+                border: 0;
+                padding: 0;
+                max-width: 380px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            #rapid-footer .rf-grid {
+                grid-template-columns: 1fr;
+            }
+
+            #rapid-footer .rf-brand,
+            #rapid-footer .rf-contact {
+                grid-column: auto;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            #rapid-footer *,
+            #rapid-footer *::before,
+            #rapid-footer *::after {
+                transition: none !important;
+            }
+        }
+    </style>
+
+    <!-- ==========================================
+         NAVBAR FIX — INDEPENDENT STYLES
+    ========================================== -->
+</head>
+
+<body class="m-0 w-full max-w-full overflow-x-clip bg-white font-sans text-[#0d254a]">
+
+    <!-- NAVBAR -->
+    <div id="navbar-mount"></div>
+
+    <!-- HOMEPAGE -->
+    <main id="top" class="w-full">
+
+        <!-- SECTION 1: HERO SLIDER -->
+        <div id="section1-mount"></div>
+
+        <!-- SECTION 2: RAPID NEWS TICKER -->
+        <div id="section4-mount"></div>
+
+        <!-- SECTION 3: LATEST NEWS -->
+        <div id="section3-mount"></div>
+
+        <!-- SECTION 4: LATEST PUBLICATIONS -->
+        <div id="publications-mount"></div>
+
+        <!-- DEVELOPMENT LETTERS FEATURED ISSUE -->
+        <div id="dl-home-mount"></div>
+
+        <!-- DEVELOPMENT PARTNERS -->
+        <div id="partners-mount"></div>
+
+        <!-- RAPID DISPATCH INTERACTIVE FEATURE — immediately before Spotlight -->
+        <div id="dispatch-home-mount"></div>
+
+        <!-- RAPID SPOTLIGHT -->
+        <div id="spotlight-mount"></div>
+
+    </main>
+
+    <!-- ==========================================
+         RAPID COMPACT FOOTER
+    ========================================== -->
+    <footer id="rapid-footer" aria-label="RAPID footer">
+
+        <div class="rf-wrap">
+
+            <div class="rf-grid">
+
+                <!-- COLUMN 1: LOGO + SUBSCRIPTION -->
+                <div class="rf-col rf-brand">
+
+                    <a href="./index.html" aria-label="RAPID Homepage">
+                        <img src="./images/rapid-footer-logo-white.png" alt="RAPID — Empowering Development"
+                            class="rf-logo" loading="lazy">
+                    </a>
+
+                    <div class="rf-line" aria-hidden="true"></div>
+
+                    <h2 class="rf-stay">Stay Updated</h2>
+
+                    <form id="rapid-newsletter-form" class="rf-form">
+                        <input id="rapid-newsletter-email" class="rf-input" type="email" name="email"
+                            placeholder="✉ Enter your email address" aria-label="Email address" autocomplete="email"
+                            required>
+                        <button type="submit" class="rf-subscribe">
+                            Subscribe <span aria-hidden="true">→</span>
+                        </button>
+                    </form>
+
+                    <nav class="rf-social" aria-label="Social Media">
+                        <a href="https://www.linkedin.com/company/rapidbd" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn">in</a>
+                        <a href="https://www.facebook.com/rapidonfb" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">f</a>
+                        <a href="https://www.youtube.com/c/RAPIDYT" target="_blank" rel="noopener noreferrer"
+                            aria-label="YouTube">▶</a>
+                        <span title="X profile not configured">𝕏</span>
+                        <span title="Instagram profile not configured">◎</span>
+                    </nav>
+
+                </div>
+
+                <!-- COLUMN 2: ABOUT -->
+                <div class="rf-col">
+                    <h2 class="rf-title">About</h2>
+                    <div class="rf-title-line" aria-hidden="true"></div>
+
+                    <nav class="rf-links" aria-label="About Links">
+                        <a href="./rapid-at-a-glance/index.html">RAPID At a Glance</a>
+                        <a href="./our-team/index.html">Our Team</a>
+                        <a href="./policies/index.html">Policies</a>
+                        <a href="./contact/index.html">Contact Us</a>
+                        <a href="https://www.rapidbd.org/policies/">Governance</a>
+                        <a href="./index.html#section-development-partners">Partners &amp; Collaborators</a>
+                        <span>Careers</span>
+                    </nav>
+                </div>
+
+                <!-- COLUMN 3: RESEARCH -->
+                <div class="rf-col">
+                    <h2 class="rf-title">Research</h2>
+                    <div class="rf-title-line" aria-hidden="true"></div>
+
+                    <nav class="rf-links" aria-label="Research Links">
+                        <a href="https://www.rapidbd.org/">Research Themes</a>
+                        <a href="./rapid-projects/index.html">Projects</a>
+                        <a href="./rapid-spotlight/index.html">Policy Engagement</a>
+                        <a href="https://www.rapidbd.org/category/events/">Events</a>
+                        <a href="./rapid-spotlight/index.html">RAPID Spotlight</a>
+                    </nav>
+                </div>
+
+                <!-- COLUMN 4: PUBLICATIONS -->
+                <div class="rf-col">
+                    <h2 class="rf-title">Publications</h2>
+                    <div class="rf-title-line" aria-hidden="true"></div>
+
+                    <nav class="rf-links" aria-label="Publication Links">
+                        <a href="./policy-briefs/index.html">Policy Briefs</a>
+                        <a href="./working-papers/index.html">Working Papers</a>
+                        <a href="./reports/index.html">Research Reports</a>
+                        <a href="./publications/index.html">Discussion Papers</a>
+                        <a href="./publications/index.html">All Publications</a>
+                    </nav>
+                </div>
+
+                <!-- COLUMN 5: CONTACT -->
+                <div class="rf-col rf-contact">
+
+                    <h2 class="rf-title">Contact</h2>
+                    <div class="rf-title-line" aria-hidden="true"></div>
+
+                    <div class="rf-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z" />
+                            <circle cx="12" cy="10" r="2.5" />
+                        </svg>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=House+18+Road+101+Gulshan+2+Dhaka"
+                            target="_blank" rel="noopener noreferrer">
+                            <strong>RAPID Bangladesh</strong> House 18 (Flat 504), Road 101, Gulshan-2, Dhaka 1212,
+                            Bangladesh
+                        </a>
+                    </div>
+
+                    <div class="rf-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path
+                                d="M22 16.9v3a2 2 0 0 1-2.2 2 20 20 0 0 1-17.7-17.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .8 2.9a2 2 0 0 1-.5 2.1L8 10.1a16 16 0 0 0 5.9 5.9l1.4-1.4a2 2 0 0 1 2.1-.5c.9.4 1.9.7 2.9.8a2 2 0 0 1 1.7 1.9z" />
+                        </svg>
+                        <a href="tel:+8801754994469">+880 1754-994469</a>
+                    </div>
+
+                    <div class="rf-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="2" />
+                            <path d="m3 7 9 6 9-6" />
+                        </svg>
+                        <a href="mailto:info@rapidbd.org">info@rapidbd.org</a>
+                    </div>
+
+                    <div class="rf-map">
+                        <iframe title="RAPID Office on Google Maps"
+                            src="https://www.google.com/maps?q=House%2018%20Road%20101%20Gulshan%202%20Dhaka%20Bangladesh&amp;output=embed"
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- COPYRIGHT -->
+            <div class="rf-bottom">
+                <p>© 2026 RAPID Bangladesh. All rights reserved.</p>
+
+                <nav class="rf-legal" aria-label="Legal Links">
+                    <a href="https://www.rapidbd.org/policies/">Privacy Policy</a>
+                    <span>|</span>
+                    <span>Terms of Use</span>
+                    <span>|</span>
+                    <span>Sitemap</span>
+                </nav>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- ==========================================
+         NEWSLETTER SUBSCRIPTION
+    ========================================== -->
+    <script>
+        document.getElementById("rapid-newsletter-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const input = document.getElementById("rapid-newsletter-email");
+            if (!input.reportValidity()) return;
+
+            const subject = encodeURIComponent("RAPID Newsletter Subscription Request");
+            const body = encodeURIComponent(
+                "Please subscribe this email to RAPID updates:\n\n" + input.value.trim()
+            );
+
+            window.location.href = "mailto:info@rapidbd.org?subject=" + subject + "&body=" + body;
+        });
+    </script>
+
+    <!-- ==========================================
+         HOMEPAGE COMPONENT LOADER
+         + NAVBAR INITIALIZATION
+         + RAPID DISPATCH DROPDOWN
+    ========================================== -->
+
+    <script>
+        (async function initHomepage() {
+            "use strict";
+
+            const navbarMount = document.getElementById("navbar-mount");
+            const section1Mount = document.getElementById("section1-mount");
+            const section3Mount = document.getElementById("section3-mount");
+            const section4Mount = document.getElementById("section4-mount");
+            const publicationsMount = document.getElementById("publications-mount");
+            const dlHomeMount = document.getElementById("dl-home-mount");
+            const partnersMount = document.getElementById("partners-mount");
+            const dispatchHomeMount = document.getElementById("dispatch-home-mount");
+            const spotlightMount = document.getElementById("spotlight-mount");
+
+            const websiteRoot = new URL("./", document.baseURI);
+            const dispatchURL = new URL(
+                "./rapid-monthly-newsletter/index.html",
+                websiteRoot
+            ).href;
+
+            /* ======================================
+               SCRIPT LOADER
+            ====================================== */
+
+            function loadScript(path) {
+                return new Promise((resolve, reject) => {
+                    const existing = document.querySelector(`script[src="${path}"]`);
+
+                    if (existing) {
+                        if (existing.dataset.loaded === "true") {
+                            resolve();
+                            return;
+                        }
+
+                        existing.addEventListener("load", resolve, {
+                            once: true
+                        });
+                        existing.addEventListener("error", () => reject(new Error("Could not load " + path)), {
+                            once: true
+                        });
+                        return;
+                    }
+
+                    const script = document.createElement("script");
+                    script.src = path;
+
+                    script.onload = () => {
+                        script.dataset.loaded = "true";
+                        resolve();
+                    };
+
+                    script.onerror = () => reject(new Error("Could not load " + path));
+
+                    document.body.appendChild(script);
+                });
+            }
+
+            /* ======================================
+               CLEAN NAVBAR INITIALIZATION
+
+               Does not depend on missing Search/Mobile IDs.
+            ====================================== */
+
+            function setupRAPIDNavbar(header) {
+
+                if (!header || header.dataset.indexFixed === "true") {
+                    return;
+                }
+
+                header.dataset.indexFixed = "true";
+
+                const desktop = header.querySelector("#desktop-menu") ||
+                    header.querySelector(".rapid-desktop-menu") ||
+                    header.querySelector("nav");
+
+                if (!desktop) {
+                    console.error("RAPID: Desktop navigation not found.");
+                    return;
+                }
+
+                /* NORMALIZE NAVBAR LINKS */
+                header.querySelectorAll("a[href]").forEach(link => {
+                    const href = link.getAttribute("href");
+
+                    if (href && href.startsWith("./")) {
+                        link.href = new URL(href, websiteRoot).href;
+                    }
+                });
+
+                header.querySelectorAll("img[src]").forEach(img => {
+                    const src = img.getAttribute("src");
+
+                    if (src && src.startsWith("./")) {
+                        img.src = new URL(src, websiteRoot).href;
+                    }
+                });
+
+                /* ==================================
+                   STICKY NAVBAR + GLASS
+                ================================== */
+
+                let spacer = header.previousElementSibling;
+
+                if (!spacer ||
+                    !spacer.classList.contains("rapid-navbar-spacer")) {
+                    spacer = document.createElement("div");
+                    spacer.className = "rapid-navbar-spacer";
+                    spacer.setAttribute("aria-hidden", "true");
+                    header.before(spacer);
+                }
+
+                const row = header.querySelector(".rapid-nav-inner") || header;
+
+                function updateSpacer() {
+                    spacer.style.height = row.offsetHeight + "px";
+                }
+
+                function updateGlass() {
+                    header.classList.toggle(
+                        "rapid-scrolled",
+                        window.scrollY > 30
+                    );
+                }
+
+                header.classList.add("rapid-sticky");
+
+                updateSpacer();
+                updateGlass();
+
+                window.addEventListener("scroll", updateGlass, {
+                    passive: true
+                });
+
+                window.addEventListener("resize", updateSpacer);
+
+                if ("ResizeObserver" in window) {
+                    new ResizeObserver(updateSpacer).observe(row);
+                }
+
+                /* ==================================
+                   OTHER DROPDOWNS
+                ================================== */
+
+                const dropdowns = Array.from(
+                    desktop.querySelectorAll("[data-dropdown]")
+                );
+
+                function closeDropdowns(except = null) {
+                    dropdowns.forEach(dropdown => {
+                        if (dropdown !== except) {
+                            dropdown.classList.remove("is-open");
+
+                            const button = dropdown.querySelector(
+                                "[data-dropdown-button]"
+                            );
+
+                            if (button) {
+                                button.setAttribute("aria-expanded", "false");
+                            }
+                        }
+                    });
+                }
+
+                dropdowns.forEach(dropdown => {
+                    const button = dropdown.querySelector(
+                        "[data-dropdown-button]"
+                    );
+
+                    if (!button) return;
+
+                    dropdown.addEventListener("mouseenter", () => {
+                        closeDropdowns(dropdown);
+                        dropdown.classList.add("is-open");
+                        button.setAttribute("aria-expanded", "true");
+                    });
+
+                    dropdown.addEventListener("mouseleave", () => {
+                        dropdown.classList.remove("is-open");
+                        button.setAttribute("aria-expanded", "false");
+                    });
+
+                    button.addEventListener("click", event => {
+                        event.preventDefault();
+
+                        const opening = !dropdown.classList.contains(
+                            "is-open"
+                        );
+
+                        closeDropdowns();
+                        dropdown.classList.toggle("is-open", opening);
+                        button.setAttribute(
+                            "aria-expanded",
+                            String(opening)
+                        );
+                    });
+                });
+
+                /* ==================================
+                   NEWS & EVENTS TRIGGER
+                ================================== */
+
+                const candidates = Array.from(
+                    desktop.querySelectorAll("button, a, summary")
+                );
+
+                let newsButton = candidates.find(element => {
+                    const text = element.textContent
+                        .replace(/\s+/g, " ")
+                        .trim();
+
+                    return /^News\s*(?:&|and)\s*Events\b/i.test(text);
+                });
+
+                /* Create News & Events if absent */
+                if (!newsButton) {
+                    const newsWrapper = document.createElement("div");
+
+                    newsWrapper.className =
+                        "rapid-dropdown rapid-dropdown-news";
+
+                    newsWrapper.innerHTML = `
+                        <button type="button" class="rapid-nav-button">
+                            News &amp; Events
+                            <svg class="rapid-chevron" viewBox="0 0 12 8" aria-hidden="true">
+                                <path d="M2 2.2L6 5.8L10 2.2"/>
+                            </svg>
+                        </button>
+                    `;
+
+                    desktop.appendChild(newsWrapper);
+                    newsButton = newsWrapper.querySelector("button");
+                }
+
+                const newsWrapper = newsButton.closest(
+                    "[data-dropdown]"
+                ) || newsButton.parentElement || newsButton;
+
+                /* ==================================
+                   CREATE FLOATING DISPATCH MENU
+                ================================== */
+
+                const popup = document.createElement("div");
+                popup.id = "rapid-dispatch-index-popup";
+
+                const dispatchLink = document.createElement("a");
+                dispatchLink.href = dispatchURL;
+                dispatchLink.textContent = "RAPID DISPATCH";
+
+                popup.appendChild(dispatchLink);
+                document.body.appendChild(popup);
+
+                let closeTimer = null;
+
+                function cancelClose() {
+                    if (closeTimer !== null) {
+                        clearTimeout(closeTimer);
+                        closeTimer = null;
+                    }
+                }
+
+                function positionPopup() {
+                    const buttonRect = newsButton.getBoundingClientRect();
+                    const headerRect = header.getBoundingClientRect();
+                    const width = 225;
+
+                    const left = Math.max(
+                        10,
+                        Math.min(
+                            window.innerWidth - width - 10,
+                            buttonRect.right - width
+                        )
+                    );
+
+                    const top = Math.max(
+                        buttonRect.bottom,
+                        headerRect.bottom
+                    );
+
+                    popup.style.left = Math.round(left) + "px";
+                    popup.style.top = Math.round(top) + "px";
+                }
+
+                function openDispatch() {
+                    if (!newsButton.isConnected) return;
+
+                    cancelClose();
+
+                    closeDropdowns(newsWrapper);
+                    positionPopup();
+
+                    popup.classList.add("is-visible");
+                    newsWrapper.classList.add("is-open");
+
+                    newsButton.setAttribute(
+                        "aria-expanded",
+                        "true"
+                    );
+                }
+
+                function closeDispatch() {
+                    cancelClose();
+
+                    popup.classList.remove("is-visible");
+                    newsWrapper.classList.remove("is-open");
+
+                    newsButton.setAttribute(
+                        "aria-expanded",
+                        "false"
+                    );
+                }
+
+                function scheduleClose() {
+                    cancelClose();
+
+                    closeTimer = setTimeout(() => {
+                        if (!popup.matches(":hover") &&
+                            !newsWrapper.matches(":hover") &&
+                            !newsWrapper.contains(document.activeElement) &&
+                            !popup.contains(document.activeElement)
+                        ) {
+                            closeDispatch();
+                        }
+                    }, 300);
+                }
+
+                /* Hover on entire News item */
+                newsWrapper.addEventListener(
+                    "mouseenter",
+                    openDispatch
+                );
+
+                newsWrapper.addEventListener(
+                    "mouseleave",
+                    scheduleClose
+                );
+
+                /* Click works without viewport restriction */
+                newsButton.addEventListener("click", event => {
+                    event.preventDefault();
+                    event.stopImmediatePropagation();
+                    openDispatch();
+                }, true);
+
+                /* Keyboard support */
+                newsButton.addEventListener("keydown", event => {
+                    if (event.key === "ArrowDown") {
+                        event.preventDefault();
+                        openDispatch();
+                        dispatchLink.focus();
+                    }
+                });
+
+                popup.addEventListener(
+                    "mouseenter",
+                    cancelClose
+                );
+
+                popup.addEventListener(
+                    "mouseleave",
+                    scheduleClose
+                );
+
+                document.addEventListener("click", event => {
+                    if (!header.contains(event.target) &&
+                        !popup.contains(event.target)
+                    ) {
+                        closeDispatch();
+                        closeDropdowns();
+                    }
+                });
+
+                document.addEventListener("keydown", event => {
+                    if (event.key === "Escape") {
+                        closeDispatch();
+                        closeDropdowns();
+                        newsButton.focus();
+                    }
+                });
+
+                window.addEventListener("scroll", () => {
+                    if (popup.classList.contains("is-visible")) {
+                        positionPopup();
+                    }
+                }, {
+                    passive: true
+                });
+
+                window.addEventListener("resize", () => {
+                    if (popup.classList.contains("is-visible")) {
+                        positionPopup();
+                    }
+                });
+
+                /* ==================================
+                   MOBILE NAVIGATION
+                ================================== */
+
+                let mobileMenu = header.querySelector("#mobile-menu");
+                let mobileToggle = header.querySelector("#mobile-toggle");
+
+                if (!mobileMenu || !mobileToggle) {
+                    const inner = header.querySelector(
+                        ".rapid-nav-inner"
+                    ) || header;
+
+                    let actions = header.querySelector(".rapid-actions");
+
+                    if (!actions) {
+                        actions = document.createElement("div");
+                        actions.className = "rapid-index-actions";
+                        inner.appendChild(actions);
+                    }
+
+                    mobileToggle = document.createElement("button");
+
+                    mobileToggle.id = "rapid-index-mobile-toggle";
+                    mobileToggle.className = "rapid-index-icon";
+                    mobileToggle.type = "button";
+                    mobileToggle.setAttribute(
+                        "aria-label",
+                        "Open mobile menu"
+                    );
+
+                    mobileToggle.innerHTML = `
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M4 7H20M4 12H20M4 17H20"
+                                  stroke="currentColor"
+                                  stroke-width="2"
+                                  stroke-linecap="round"/>
+                        </svg>
+                    `;
+
+                    actions.appendChild(mobileToggle);
+
+                    mobileMenu = document.createElement("nav");
+                    mobileMenu.id = "rapid-index-mobile-menu";
+                    mobileMenu.setAttribute(
+                        "aria-label",
+                        "Mobile navigation"
+                    );
+
+                    mobileMenu.innerHTML = `
+                        <a href="./index.html">Home</a>
+
+                        <button type="button" data-index-mobile>RAPID Profile +</button>
+                        <div class="rapid-index-submenu">
+                            <a href="./rapid-at-a-glance/index.html">RAPID At a Glance</a>
+                            <a href="./our-team/index.html">Our Team</a>
+                            <a href="./policies/index.html">Policies</a>
+                            <a href="./contact/index.html">Contact Us</a>
+                        </div>
+
+                        <button type="button" data-index-mobile>Research &amp; Advocacy +</button>
+                        <div class="rapid-index-submenu">
+                            <a href="./rapid-projects/index.html">RAPID Projects</a>
+                            <a href="./rapid-spotlight/index.html">RAPID Spotlight</a>
+                        </div>
+
+                        <a href="./publications/index.html">Publications</a>
+                        <button type="button" data-index-mobile>More publication categories +</button>
+                        <div class="rapid-index-submenu">
+                            <a href="./policy-briefs/index.html">Policy Briefs</a>
+                            <a href="./working-papers/index.html">Working Papers</a>
+                            <a href="./reports/index.html">Reports / Summaries</a>
+                        </div>
+
+                        <button type="button" data-index-mobile>News &amp; Events +</button>
+                        <div class="rapid-index-submenu">
+                            <a href="${dispatchURL}">RAPID DISPATCH</a>
+                        </div>
+                    `;
+
+                    header.appendChild(mobileMenu);
+                }
+
+                mobileToggle.addEventListener("click", event => {
+                    event.preventDefault();
+
+                    const opening = !mobileMenu.classList.contains(
+                        "is-open"
+                    );
+
+                    mobileMenu.classList.toggle(
+                        "is-open",
+                        opening
+                    );
+
+                    mobileToggle.setAttribute(
+                        "aria-expanded",
+                        String(opening)
+                    );
+
+                    closeDispatch();
+                });
+
+                mobileMenu.querySelectorAll(
+                    "[data-mobile-button], [data-index-mobile]"
+                ).forEach(button => {
+                    button.addEventListener("click", () => {
+                        const panel = button.nextElementSibling;
+
+                        if (!panel) return;
+
+                        const opening = !panel.classList.contains(
+                            "is-open"
+                        );
+
+                        panel.classList.toggle(
+                            "is-open",
+                            opening
+                        );
+
+                        button.setAttribute(
+                            "aria-expanded",
+                            String(opening)
+                        );
+                    });
+                });
+
+                /* ==================================
+                   SEARCH (WHEN PRESENT)
+                ================================== */
+
+                const searchToggle = header.querySelector(
+                    "#search-toggle"
+                );
+
+                const searchPanel = header.querySelector(
+                    "#search-panel"
+                );
+
+                const searchInput = header.querySelector(
+                    "#search-input"
+                );
+
+                const searchResults = header.querySelector(
+                    "#search-results"
+                );
+
+                if (
+                    searchToggle &&
+                    searchPanel &&
+                    searchInput &&
+                    searchResults
+                ) {
+                    const links = Array.from(
+                        desktop.querySelectorAll("a[href]")
+                    );
+
+                    function renderResults() {
+                        const keyword = searchInput.value
+                            .trim()
+                            .toLowerCase();
+
+                        searchResults.replaceChildren();
+
+                        const matches = links.filter(link =>
+                            link.textContent.toLowerCase()
+                                .includes(keyword)
+                        );
+
+                        matches.forEach(link => {
+                            const result = document.createElement("a");
+                            result.href = link.href;
+                            result.textContent = link.textContent.trim();
+                            searchResults.appendChild(result);
+                        });
+                    }
+
+                    searchToggle.addEventListener("click", event => {
+                        event.preventDefault();
+
+                        const opening = !searchPanel.classList.contains(
+                            "is-open"
+                        );
+
+                        searchPanel.classList.toggle(
+                            "is-open",
+                            opening
+                        );
+
+                        searchToggle.setAttribute(
+                            "aria-expanded",
+                            String(opening)
+                        );
+
+                        if (opening) {
+                            renderResults();
+                            searchInput.focus();
+                        }
+                    });
+
+                    searchInput.addEventListener(
+                        "input",
+                        renderResults
+                    );
+                }
+
+                console.log(
+                    "RAPID Navbar initialized successfully."
+                );
+
+                console.log(
+                    "News & Events → RAPID DISPATCH ready."
+                );
+            }
+
+            /* ======================================
+               LOAD HOMEPAGE COMPONENTS
+            ====================================== */
+
+            try {
+                const [navbarResponse, homepageResponse] =
+                    await Promise.all([
+                        fetch("./navbar.html?v=20261215-site-search", {
+                            cache: "no-store"
+                        }),
+
+                        fetch("./homepage.html?v=20261217-dl-final", {
+                            cache: "no-store"
+                        })
+                    ]);
+
+                if (!navbarResponse.ok) {
+                    throw new Error("Could not load navbar.html");
+                }
+
+                if (!homepageResponse.ok) {
+                    throw new Error("Could not load homepage.html");
+                }
+
+                const parser = new DOMParser();
+
+                const navbarHTML = parser.parseFromString(
+                    await navbarResponse.text(),
+                    "text/html"
+                );
+
+                const homepageHTML = parser.parseFromString(
+                    await homepageResponse.text(),
+                    "text/html"
+                );
+
+                /* FIND COMPONENTS */
+
+                const navbar = navbarHTML.querySelector("#site-header");
+                const section1 = homepageHTML.querySelector("#section1");
+                const section3 = homepageHTML.querySelector("#section3");
+                const section4 = homepageHTML.querySelector("#section4");
+                const publicationsSection = homepageHTML.querySelector("#section4-publications");
+                const dlHomeSection = homepageHTML.querySelector("#section-development-letters-home");
+                const partnersSection = homepageHTML.querySelector("#section-development-partners");
+                const dispatchHomeSection = homepageHTML.querySelector("#section-dispatch-home");
+                const spotlightSection = homepageHTML.querySelector("#section-spotlight");
+
+                if (!navbar ||
+                    !section1 ||
+                    !section3 ||
+                    !section4 ||
+                    !publicationsSection ||
+                    !dlHomeSection ||
+                    !partnersSection ||
+                    !dispatchHomeSection ||
+                    !spotlightSection
+                ) {
+                    throw new Error(
+                        "One or more RAPID Homepage components are missing"
+                    );
+                }
+
+                /* PRESERVE HOMEPAGE STYLES */
+
+                homepageHTML.querySelectorAll("head style").forEach(style => {
+                    document.head.appendChild(
+                        document.importNode(style, true)
+                    );
+                });
+
+                /* INSERT NAVBAR AND SECTIONS */
+
+                const importedNavbar = document.importNode(navbar, true);
+
+                navbarMount.replaceWith(importedNavbar);
+                section1Mount.replaceWith(document.importNode(section1, true));
+                section3Mount.replaceWith(document.importNode(section3, true));
+                section4Mount.replaceWith(document.importNode(section4, true));
+                publicationsMount.replaceWith(document.importNode(publicationsSection, true));
+                dlHomeMount.replaceWith(document.importNode(dlHomeSection, true));
+                partnersMount.replaceWith(document.importNode(partnersSection, true));
+                dispatchHomeMount.replaceWith(document.importNode(dispatchHomeSection, true));
+                spotlightMount.replaceWith(document.importNode(spotlightSection, true));
+
+                /* ==================================
+                   INITIALIZE NAVBAR DIRECTLY
+                   Avoid old navbar.js missing-elements error
+                ================================== */
+
+                await loadScript("./navbar.js?v=20261215-site-search");
+
+                /* ==================================
+                   LOAD OTHER HOMEPAGE JAVASCRIPT
+                ================================== */
+
+                await loadScript("./homepage.js?v=20261121-hero-visible-panel-fix2");
+                await loadScript("./latest-news.js");
+                await loadScript("./development-partners.js?v=20261117-seamless");
+                await loadScript("./publications-slider.js?v=20261115-2");
+                await loadScript("./rapid-spotlight-player.js?v=20261117-1");
+
+                console.log(
+                    "RAPID Homepage loaded successfully."
+                );
+
+            } catch (error) {
+                console.error("RAPID Homepage Error:", error);
+
+                const message =
+                    "Could not load RAPID Website components. Please open index.html using Live Server.";
+
+                [
+                    navbarMount,
+                    section1Mount,
+                    section3Mount,
+                    section4Mount,
+                    publicationsMount,
+                    dlHomeMount,
+                    partnersMount,
+                    dispatchHomeMount,
+                    spotlightMount
+                ].forEach(mount => {
+                    if (mount && mount.isConnected) {
+                        mount.textContent = message;
+                    }
+                });
+            }
+
+        })();
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+/* Internal-page visual alignment with current RAPID website.
+   Original page grids, newsletter, filters, detail pages remain intact. */
+:root { --rapid-site-navy: #08295b; --rapid-site-orange: #ff8d18; --rapid-site-teal: #079ca7; }
+html { scroll-behavior: smooth; }
+body { color: #0d254a; background: #fff; }
+#site-header { font-family: Arial, Helvetica, sans-serif; color: #08295b; }
+#site-header a { text-decoration: none; }
+#site-header img { max-width: none; }
+#site-header button { cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

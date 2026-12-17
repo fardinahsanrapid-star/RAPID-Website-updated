@@ -1,0 +1,13 @@
+{
+  "release": "RAPID Website Developer Handover 2026-11-26",
+  "source_archive": "RAPID_Website_2026_11_26_Full_Updated.zip",
+  "source_archive_sha256": "3a3e9d1df35a4ad393011788b946cb89874e6b014a61c144156e8485a799ad9e",
+  "type": "Complete static frontend, assets, PDFs and handover docs",
+  "static_check": "PASS: 39 HTML files, 39 JavaScript files, 502 local references",
+  "browser_check": "UNVERIFIED: local HTTP blocked by administrator",
+  "manifest_files_excluding_manifest_and_release_info": 476,
+  "deferred": [
+    "RAPID Webinars redesign"
+  ],
+  "production_deployment_approved": false
+}

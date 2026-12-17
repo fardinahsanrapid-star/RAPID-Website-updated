@@ -1,0 +1,64 @@
+/* Title-only publication archive covers. Source photographs stay unchanged. */
+.rapid-publication-cover {
+  --cover-navy: #0a2749;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: 320px;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(100deg, #092340 0%, #0a2749 42%, #104374 100%);
+}
+.rapid-publication-cover__inner {
+  position: relative;
+  width: min(1200px, calc(100% - 2 * clamp(20px, 5.6vw, 88px)));
+  margin-inline: auto;
+  padding-block: 32px;
+}
+.rapid-publication-cover h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(38px, 4.1vw, 66px);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -.035em;
+}
+.rapid-publication-cover__art {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 57%;
+  overflow: hidden;
+  z-index: -1;
+  pointer-events: none;
+  mask-image: linear-gradient(90deg, transparent, #000 14%);
+}
+.rapid-publication-cover__art img {
+  display: block;
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+.rapid-publication-cover--policy .rapid-publication-cover__art img {
+  /* Only show the artwork from the right-hand side of the original banner.
+     Its old titles and supporting copy remain outside the clipping area. */
+  width: 177%;
+  max-width: none;
+  min-width: 760px;
+  object-position: right 48%;
+}
+@media (max-width: 760px) {
+  .rapid-publication-cover { min-height: clamp(174px, 42vw, 250px); }
+  .rapid-publication-cover h1 { font-size: clamp(31px, 6.3vw, 51px); }
+  .rapid-publication-cover__art {
+    width: 69%;
+    mask-image: linear-gradient(90deg, transparent, rgba(0,0,0,.34) 36%, #000 83%);
+  }
+  .rapid-publication-cover__art img { object-position: 58% 38%; }
+}
+@media (max-width: 450px) {
+  .rapid-publication-cover__art { opacity: .65; }
+}

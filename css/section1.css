@@ -1,0 +1,604 @@
+/* =================================================
+   RAPID SECTION 1
+   FINAL APPROVED DESIGN
+   LEFT 60% / RIGHT 40%
+================================================= */
+
+#section1.rapid-s1,
+#section1.rapid-s1 * {
+    box-sizing: border-box;
+}
+
+/* Main section */
+
+#section1.rapid-s1 {
+    --rapid-navbar-height: 64px;
+
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 8px 0 0;
+    background: transparent;
+}
+
+/* Main container */
+
+#section1 .rapid-s1-inner {
+    width: 100%;
+
+    height: calc(100svh - var(--rapid-navbar-height) - 8px);
+
+    min-height: 0;
+    margin: 0;
+    padding: 0 8px 8px;
+
+    overflow: hidden;
+}
+
+/* =================================================
+   MAIN GRID
+================================================= */
+
+#section1 .rapid-s1-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 3fr) minmax(0, 2fr);
+
+    grid-template-rows: minmax(0, 1fr);
+
+    gap: 8px;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    align-items: stretch;
+}
+
+/* =================================================
+   RIGHT GRID
+   ONE TOP + TWO BOTTOM CARDS
+================================================= */
+
+#section1 .rapid-right-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) minmax(0, 1fr);
+
+    grid-template-rows:
+        minmax(0, 1.15fr) minmax(0, 0.85fr);
+
+    grid-template-areas:
+        "top top"
+        "consultation policy";
+
+    gap: 8px;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    align-self: stretch;
+}
+
+/* =================================================
+   CARD BASE
+================================================= */
+
+#section1 .rapid-card {
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #102c43;
+    color: #ffffff;
+}
+
+/* Right card image */
+
+#section1 .rapid-card:not(.rapid-card-main)>img {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 500ms ease;
+}
+
+#section1 .rapid-card:not(.rapid-card-main):hover>img {
+    transform: scale(1.025);
+}
+
+/* =================================================
+   LEFT MAIN SLIDER
+================================================= */
+
+#section1 .rapid-card-main {
+    grid-column: 1;
+    grid-row: 1;
+
+    position: relative;
+
+    background: #102c43;
+}
+
+/* Two image layers */
+
+#section1 .rapid-slide-image {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+
+    object-fit: cover;
+    object-position: center;
+
+    opacity: 0;
+
+    transform: scale(1);
+
+    transition:
+        opacity 650ms ease,
+        transform 650ms ease;
+
+    will-change: opacity;
+}
+
+#section1 .rapid-slide-image.is-visible {
+    opacity: 1;
+}
+
+#section1 .rapid-card-main:hover .rapid-slide-image {
+    transform: scale(1.025);
+}
+
+/* =================================================
+   RIGHT CARD POSITIONS
+================================================= */
+
+#section1 .rapid-card-top {
+    grid-area: top;
+}
+
+#section1 .rapid-card-consultation {
+    grid-area: consultation;
+}
+
+#section1 .rapid-card-policy {
+    grid-area: policy;
+}
+
+/* =================================================
+   GRADIENT OVERLAY
+================================================= */
+
+#section1 .rapid-overlay {
+    position: absolute;
+    inset: 0;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    background: linear-gradient(to top,
+            rgba(5, 22, 42, 0.92) 0%,
+            rgba(5, 22, 42, 0.60) 27%,
+            rgba(5, 22, 42, 0.18) 58%,
+            rgba(5, 22, 42, 0.02) 100%);
+}
+
+/* =================================================
+   CONTENT BASE
+================================================= */
+
+#section1 .rapid-content {
+    position: absolute;
+
+    z-index: 2;
+
+    left: 22px;
+    right: 22px;
+    bottom: 20px;
+
+    color: #ffffff;
+}
+
+/* =================================================
+   MAIN SLIDER CONTENT
+================================================= */
+
+#section1 .rapid-main-content {
+    left: 24px;
+    right: 24px;
+    bottom: 87px;
+
+    pointer-events: none;
+}
+
+#section1 .rapid-line {
+    display: block;
+
+    width: 48px;
+    height: 4px;
+
+    margin-bottom: 18px;
+
+    border-radius: 20px;
+
+    background: #f2c342;
+}
+
+#section1 .rapid-main-content h2 {
+    margin: 0 0 12px;
+
+    color: #ffffff;
+
+    font-size: clamp(32px, 3.2vw, 56px);
+
+    font-weight: 800;
+    line-height: 1.08;
+}
+
+#section1 .rapid-main-content p {
+    max-width: 850px;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: clamp(14px, 1.2vw, 19px);
+
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* =================================================
+   SLIDER DOTS
+================================================= */
+
+#section1 .rapid-dots {
+    position: absolute;
+
+    z-index: 5;
+
+    left: 24px;
+    bottom: 27px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+}
+
+#section1 .rapid-dot {
+    display: block;
+
+    width: 11px;
+    height: 11px;
+
+    padding: 0;
+
+    border: 0;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.8);
+
+    cursor: pointer;
+
+    transition:
+        width 250ms ease,
+        background-color 250ms ease;
+}
+
+#section1 .rapid-dot[aria-current="true"] {
+    width: 29px;
+
+    border-radius: 20px;
+
+    background: #f2c342;
+}
+
+#section1 .rapid-dot:hover {
+    background: #ffffff;
+}
+
+/* =================================================
+   SLIDER ARROWS
+================================================= */
+
+#section1 .rapid-slider-controls {
+    position: absolute;
+
+    z-index: 5;
+
+    right: 24px;
+    bottom: 18px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+#section1 .rapid-slider-arrow {
+    display: flex;
+
+    width: 44px;
+    height: 44px;
+
+    padding: 0;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1.5px solid rgba(255, 255, 255, 0.85);
+    border-radius: 50%;
+
+    background: rgba(8, 29, 49, 0.32);
+    color: #ffffff;
+
+    cursor: pointer;
+
+    transition:
+        background-color 250ms ease,
+        color 250ms ease;
+}
+
+#section1 .rapid-slider-arrow:hover {
+    background: #ffffff;
+    color: #123e76;
+}
+
+#section1 .rapid-slider-arrow svg {
+    display: block;
+
+    width: 20px;
+    height: 20px;
+}
+
+/* Keyboard accessibility */
+
+#section1 .rapid-slider-arrow:focus-visible,
+#section1 .rapid-dot:focus-visible {
+    outline: 3px solid #f2c342;
+    outline-offset: 3px;
+}
+
+/* =================================================
+   TOP RIGHT CARD TEXT
+================================================= */
+
+#section1 .rapid-card-top .rapid-content {
+    left: 22px;
+    right: 22px;
+    bottom: 20px;
+}
+
+#section1 .rapid-card-top h3 {
+    margin: 0 0 9px;
+
+    color: #ffffff;
+
+    font-size: clamp(21px, 1.8vw, 34px);
+
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+#section1 .rapid-card-top p {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: clamp(13px, 1vw, 17px);
+
+    line-height: 1.4;
+}
+
+/* =================================================
+   BOTTOM TWO CARD TEXT
+================================================= */
+
+#section1 .rapid-small-content {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+}
+
+#section1 .rapid-card-small h3 {
+    margin: 0 0 8px;
+
+    color: #ffffff;
+
+    font-size: clamp(16px, 1.25vw, 23px);
+
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+#section1 .rapid-card-small p {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: clamp(11px, 0.9vw, 14px);
+
+    line-height: 1.4;
+}
+
+/* =================================================
+   SHORT DESKTOP SCREENS
+================================================= */
+
+@media (min-width: 901px) and (max-height: 700px) {
+
+    #section1 .rapid-main-content {
+        bottom: 76px;
+    }
+
+    #section1 .rapid-main-content h2 {
+        font-size: clamp(28px, 3vw, 42px);
+    }
+
+    #section1 .rapid-line {
+        margin-bottom: 10px;
+    }
+
+    #section1 .rapid-card-top h3 {
+        font-size: 23px;
+    }
+
+}
+
+/* =================================================
+   TABLET
+================================================= */
+
+@media (max-width: 900px) {
+
+    #section1 .rapid-s1-inner {
+        height: auto;
+        min-height: 0;
+
+        padding: 0 10px 16px;
+
+        overflow: visible;
+    }
+
+    #section1 .rapid-s1-grid {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+
+        height: auto;
+    }
+
+    #section1 .rapid-card-main {
+        height: 420px;
+    }
+
+    #section1 .rapid-right-grid {
+        height: 430px;
+    }
+
+}
+
+/* =================================================
+   MOBILE
+================================================= */
+
+@media (max-width: 640px) {
+
+    #section1 .rapid-s1-inner {
+        padding: 0 10px 14px;
+    }
+
+    #section1 .rapid-s1-grid {
+        gap: 8px;
+    }
+
+    #section1 .rapid-card-main {
+        height: 340px;
+    }
+
+    #section1 .rapid-right-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        grid-template-rows:
+            200px 175px 175px;
+
+        grid-template-areas:
+            "top"
+            "consultation"
+            "policy";
+
+        height: auto;
+    }
+
+    #section1 .rapid-main-content {
+        left: 16px;
+        right: 16px;
+        bottom: 73px;
+    }
+
+    #section1 .rapid-main-content h2 {
+        font-size: clamp(24px, 6.5vw, 30px);
+    }
+
+    #section1 .rapid-main-content p {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    #section1 .rapid-line {
+        margin-bottom: 10px;
+    }
+
+    #section1 .rapid-dots {
+        left: 16px;
+        bottom: 20px;
+    }
+
+    #section1 .rapid-slider-controls {
+        right: 12px;
+        bottom: 11px;
+        gap: 8px;
+    }
+
+    #section1 .rapid-slider-arrow {
+        width: 36px;
+        height: 36px;
+    }
+
+    #section1 .rapid-card-top h3 {
+        font-size: 23px;
+    }
+
+    #section1 .rapid-card-small h3 {
+        font-size: 19px;
+    }
+
+}
+
+/* =================================================
+   REDUCED MOTION
+================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #section1 .rapid-slide-image,
+    #section1 .rapid-card:not(.rapid-card-main)>img,
+    #section1 .rapid-dot,
+    #section1 .rapid-slider-arrow {
+        transition: none;
+    }
+
+}

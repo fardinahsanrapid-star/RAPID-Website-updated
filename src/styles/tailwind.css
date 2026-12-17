@@ -1,0 +1,17 @@
+/*
+ * RAPID shared Tailwind v4 source.
+ *
+ * Run: npm install && npm run build:css
+ * Output: css/tailwind.css (checked into the project for direct static preview).
+ * Keeping @source on the entire site ensures classes in HTML fragments and
+ * JS-generated cards are included by the production compiler.
+ */
+@import "tailwindcss";
+@source "../../";
+
+@theme {
+  --color-rapid-navy: #08295b;
+  --color-rapid-blue: #20409a;
+  --color-rapid-accent: #ff921e;
+  --font-sans: Inter, Arial, Helvetica, sans-serif;
+}

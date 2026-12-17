@@ -1,0 +1,10 @@
+/* Working Papers share the RAPID Policy Brief editorial reading design. */
+.rapid-type-label { letter-spacing: .015em; }
+.rapid-publication-cover { object-fit: contain; }
+.rapid-detail-sidebar .rapid-related-item img { aspect-ratio: 650 / 380; height: auto; object-fit: contain; }
+@media (min-width: 850px) {
+ .rapid-publication-hero { grid-template-columns: 185px minmax(0,1fr); gap: 34px; }
+ .rapid-cover-column, .rapid-publication-cover { width: 185px; }
+ .rapid-cover-column { margin-top: 47px; }
+}
+@media (max-width: 600px) { .rapid-publication-hero { grid-template-columns: 112px minmax(0,1fr); } }

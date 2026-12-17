@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2040" height="496" viewBox="0 0 2040 496" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="b"><stop stop-color="#0a1b36"/><stop offset="1" stop-color="#142f55"/></linearGradient><linearGradient id="r" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#1c3b64"/><stop offset="1" stop-color="#1a4076"/></linearGradient></defs>
+<rect width="2040" height="496" fill="url(#b)"/>
+<path d="M1219 496 C1519 406 1676 170 2040 93 L2040 446 1938 496Z" fill="url(#r)"/>
+<path d="M1300 496 C1557 385 1758 201 2040 183 V448 L1937 496Z" fill="#264770" opacity=".25"/>
+<g fill="none" stroke="#638dc5" stroke-width="1.4">
+<path d="M1227 497 C1499 403 1659 120 2040 58" opacity=".38"/>
+<path d="M1291 496 C1537 392 1716 170 2040 98" opacity=".21"/>
+<path d="M1348 497 C1543 400 1759 193 2040 144" opacity=".16"/>
+<path d="M1406 497 C1630 382 1791 227 2040 193" opacity=".14"/>
+</g>
+<g fill="#718eb6" opacity=".25"><circle cx="1894" cy="95" r="1.1"/><circle cx="1930" cy="64" r="1.1"/><circle cx="1965" cy="91" r="1.1"/><circle cx="2002" cy="91" r="1.1"/><circle cx="1894" cy="124" r="1.1"/><circle cx="1930" cy="119" r="1.1"/><circle cx="1965" cy="120" r="1.1"/><circle cx="2002" cy="121" r="1.1"/><circle cx="1965" cy="148" r="1.1"/><circle cx="2002" cy="151" r="1.1"/></g>
+</svg>
